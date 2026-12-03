@@ -2,7 +2,6 @@ services:
   slp-app:
     build: .
     container_name: slp_4069
-    # ホスト側の RTX 5060 Ti をコンテナに割り当て
     deploy:
       resources:
         reservations:
@@ -10,12 +9,17 @@ services:
             - driver: nvidia
               count: all
               capabilities: [gpu]
-    # PyTorchのDataLoaderで共有メモリ不足エラーが起きるのを防ぐ
     shm_size: '8gb'
     volumes:
-      # ローカルのコード変更をビルドし直さずにコンテナへ即時反映
       - ./SLP-Dataset-and-Code:/workspace/SLP
-      # SSD内のデータセットをコンテナ内の /data/SLP に読み取り専用でマウント
       - /mnt/e/SLP:/data/SLP:ro
-    # コンテナ起動時に実行するコマンド（データパス等の引数は必要に応じて調整）
-    command: python main.py
+    # --ds_fd を /data に変更（プログラム側で /SLP/danaLab が自動連結される）
+    command: >
+      python main.py
+      --ds_fd /data
+      --SLP_set danaLab
+      --mod_src IR
+      --batch_size_pGPU 8
+      --end_epoch 2
+      --trainIter 2
+      --testIter 2

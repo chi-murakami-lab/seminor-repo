@@ -16,7 +16,7 @@ WORKDIR /workspace/SLP
 # SLPのプログラム一式をコンテナ内にコピー
 COPY ./SLP-Dataset-and-Code /workspace/SLP
 
-# 必要なPythonパッケージのインストール（既存のtorchは上書きしない）
+# プロジェクト内の全import文から抽出した必要パッケージをインストール
 RUN pip install --no-cache-dir \
     numpy \
     scipy \
@@ -25,7 +25,16 @@ RUN pip install --no-cache-dir \
     scikit-image \
     tqdm \
     pyyaml \
-    yacs
+    yacs \
+    plotly \
+    pandas \
+    seaborn \
+    imageio \
+    pillow \
+    dominate \
+    configargparse \
+    beautifulsoup4 \
+    requests
 
 # デフォルトの実行コマンド
 CMD ["python", "main.py"]

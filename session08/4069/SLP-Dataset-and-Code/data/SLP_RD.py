@@ -194,7 +194,7 @@ class SLP_RD:  # slp reader
 		# right lower arm,
 		# righ upper leg,
 		# right lower leg
-		self.phys_arr = phys_arr.astype(np.float)  # all list
+		self.phys_arr = phys_arr.astype(float)  # all list
 
 		pthDesc_li = []  # pth descriptor, make abs from 1,  ds_phase list
 		self.li_joints_gt_RGB = []  # for list generation
