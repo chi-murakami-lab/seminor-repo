@@ -8,7 +8,7 @@
 
 ### 次回再開時のコマンド
 
-'''ruby:bash
+```bash
 cd ~/projects/SLP-Dataset-and-Code
 ls /mnt/d/SLP #未マウントなら: sudo mount -t drvfs D: /mnt/d
 docker build -t slp-pose:cuda128 .
