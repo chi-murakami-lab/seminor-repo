@@ -1,0 +1,12 @@
+session08/4076/SLP-Dataset-and-Code/data/
+session08/4076/SLP-Dataset-and-Code/output/
+session08/4076/SLP-Dataset-and-Code/exp/
+
+*.pth
+*.pth.tar
+*.ckpt
+*.h5
+*.mat
+*.png
+*.jpg
+__pycache__/
