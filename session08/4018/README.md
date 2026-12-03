@@ -1,4 +1,4 @@
-## session08 ��験進捗
+## session08 ��験進捗
 ### 進捗状況　環境構築中
 - [x] 'seminor-repo' のブランチ作成('session08/4018')およびディレクトリ構成・'.gitignore' 設定
 - [x] 'SLP-Dataset-and-Code' のクローン及びPyTorch 2.x 互換パッチの適用('main.py')
@@ -11,3 +11,4 @@
 cd ~/projects/SLP-Dataset-and-Code
 ls /mnt/d/SLP #未マウントなら: sudo mount -t drvfs D: /mnt/d
 docker build -t slp-pose:cuda128 .
+```
