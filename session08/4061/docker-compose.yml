@@ -1,0 +1,18 @@
+services:
+  slp-dev:
+    build: .
+    container_name: slp_4061_session08
+    shm_size: '8gb'
+    tty: true
+    stdin_open: true
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    volumes:
+      - ./:/workspace
+      - /mnt/d/SLP/danaLab:/workspace/data/danaLab:ro
+      - /mnt/d/SLP/simLab:/workspace/data/simLab:ro

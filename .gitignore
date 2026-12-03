@@ -1,0 +1,11 @@
+
+# SLP Dataset & Checkpoints
+data/
+danaLab/
+simLab/
+*.pth
+*.tar
+*.mat
+output/
+runs/
+__pycache__/
