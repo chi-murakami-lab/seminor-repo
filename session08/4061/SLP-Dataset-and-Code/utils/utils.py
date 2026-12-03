@@ -76,7 +76,7 @@ def cam2pixel(cam_coord, f, c):
 
 # def pixel2cam(pixel_coord, f, c):     # old one x,y,z seperated
 # 	print('call ut pixel2cam')
-# 	pixel_coord = pixel_coord.astype(np.float)
+# 	pixel_coord = pixel_coord.astype(float)
 # 	x = (pixel_coord[..., 0] - float(c[0])) / float(f[0]) * pixel_coord[..., 2]
 # 	y = (pixel_coord[..., 1] - float(c[1])) / float(f[1]) * pixel_coord[..., 2]
 # 	z = pixel_coord[..., 2]

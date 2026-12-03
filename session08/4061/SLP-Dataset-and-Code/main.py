@@ -348,7 +348,7 @@ def main():
 		accs= []
 	else:  # get chk points
 		logger.info("=> loading checkpoint '{}'".format(checkpoint_file))
-		checkpoint = torch.load(checkpoint_file)
+		checkpoint = torch.load(checkpoint_file, weights_only=False, weights_only=False)
 		begin_epoch = checkpoint['epoch']
 		best_perf = checkpoint['perf']
 		last_epoch = checkpoint['epoch']
