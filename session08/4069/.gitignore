@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pth
+*.pt
+*.ckpt
+*.tar
+*.zip
+logs/
+outputs/
+results/
+SLP-Dataset-and-Code/output/
