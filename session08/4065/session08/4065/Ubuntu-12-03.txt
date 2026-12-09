@@ -1,0 +1,1878 @@
+Welcome to Ubuntu 20.04.6 LTS (GNU/Linux 5.15.167.4-microsoft-standard-WSL2 x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/pro
+
+ System information as of Thu Dec  3 09:37:03 JST 2026
+
+  System load:  0.0                  Processes:             125
+  Usage of /:   18.0% of 1006.85GB   Users logged in:       0
+  Memory usage: 1%                   IPv4 address for eth0: 172.18.228.184
+  Swap usage:   0%
+
+ * Strictly confined Kubernetes makes edge and IoT secure. Learn how MicroK8s
+   just raised the bar for easy, resilient and secure K8s cluster deployment.
+
+   https://ubuntu.com/engage/secure-kubernetes-at-the-edge
+
+Expanded Security Maintenance for Infrastructure is not enabled.
+
+48 updates can be applied immediately.
+To see these additional updates run: apt list --upgradable
+
+286 additional security updates can be applied with ESM Infra.
+Learn more about enabling ESM Infra service for Ubuntu 20.04 at
+https://ubuntu.com/20-04
+
+
+The list of available updates is more than a week old.
+To check for new updates run: sudo apt update
+
+
+This message is shown once a day. To disable it please create the
+/home/student/.hushlogin file.
+student@DESKTOP-KBA1A4F:~$ --version
+--version: command not found
+student@DESKTOP-KBA1A4F:~$ cd ~
+student@DESKTOP-KBA1A4F:~$ mkdir -p slp_experiment
+student@DESKTOP-KBA1A4F:~$ cd slp_experiment
+student@DESKTOP-KBA1A4F:~/slp_experiment$ cd ~
+student@DESKTOP-KBA1A4F:~$ git clone https://github.com/chi-murakami-lab/seminor-repo.git
+Cloning into 'seminor-repo'...
+remote: Enumerating objects: 329, done.
+remote: Counting objects: 100% (65/65), done.
+remote: Compressing objects: 100% (47/47), done.
+remote: Total 329 (delta 9), reused 51 (delta 6), pack-reused 264 (from 1)
+Receiving objects: 100% (329/329), 27.18 MiB | 7.31 MiB/s, done.
+Resolving deltas: 100% (73/73), done.
+student@DESKTOP-KBA1A4F:~$ cd /github.com/chi-murakami-lab/seminor-repo
+-bash: cd: /github.com/chi-murakami-lab/seminor-repo: No such file or directory
+student@DESKTOP-KBA1A4F:~$ cd seminor-repo
+student@DESKTOP-KBA1A4F:~/seminor-repo$ ls
+README.md  session04  session05  session06  session07  session08
+student@DESKTOP-KBA1A4F:~/seminor-repo$ git checkout -b session8/4065
+Switched to a new branch 'session8/4065'
+student@DESKTOP-KBA1A4F:~/seminor-repo$ git fetch origin
+student@DESKTOP-KBA1A4F:~/seminor-repo$ git pull origin session8/4065
+fatal: couldn't find remote ref session8/4065
+student@DESKTOP-KBA1A4F:~/seminor-repo$ git pull origin session08/4065
+fatal: couldn't find remote ref session08/4065
+student@DESKTOP-KBA1A4F:~/seminor-repo$ git checkout -b session08/4065
+Switched to a new branch 'session08/4065'
+student@DESKTOP-KBA1A4F:~/seminor-repo$ git pull origin session08/4065
+fatal: couldn't find remote ref session08/4065
+student@DESKTOP-KBA1A4F:~/seminor-repo$ gitncheckout main
+gitncheckout: command not found
+student@DESKTOP-KBA1A4F:~/seminor-repo$ git ncheckout main
+git: 'ncheckout' is not a git command. See 'git --help'.
+
+The most similar command is
+        checkout
+student@DESKTOP-KBA1A4F:~/seminor-repo$ git checkout main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+student@DESKTOP-KBA1A4F:~/seminor-repo$ git branch -d session8/4065
+Deleted branch session8/4065 (was 898f022).
+student@DESKTOP-KBA1A4F:~/seminor-repo$ git branch -r
+  origin/3022
+  origin/3038
+  origin/4017
+  origin/4018
+  origin/4054
+  origin/4060
+  origin/4061
+  origin/4065
+  origin/4069
+  origin/4076
+  origin/HEAD -> origin/main
+  origin/main
+student@DESKTOP-KBA1A4F:~/seminor-repo$ git checkout -b session08/4065
+fatal: A branch named 'session08/4065' already exists.
+student@DESKTOP-KBA1A4F:~/seminor-repo$ git branch
+* main
+  session08/4065
+student@DESKTOP-KBA1A4F:~/seminor-repo$ ls -la session08
+total 12
+drwxr-xr-x 2 student student 4096 Dec  3 10:00 .
+drwxr-xr-x 8 student student 4096 Dec  3 10:00 ..
+-rw-r--r-- 1 student student    1 Dec  3 10:00 .gitkeep
+student@DESKTOP-KBA1A4F:~/seminor-repo$ git branch -d session08/4065
+Deleted branch session08/4065 (was 898f022).
+student@DESKTOP-KBA1A4F:~/seminor-repo$ git checkout 4065
+Branch '4065' set up to track remote branch '4065' from 'origin'.
+Switched to a new branch '4065'
+student@DESKTOP-KBA1A4F:~/seminor-repo$ git pull origin 4065
+From https://github.com/chi-murakami-lab/seminor-repo
+ * branch            4065       -> FETCH_HEAD
+Already up to date.
+student@DESKTOP-KBA1A4F:~/seminor-repo$ git checkout -b session08/4065
+Switched to a new branch 'session08/4065'
+student@DESKTOP-KBA1A4F:~/seminor-repo$ git branch
+  4065
+  main
+* session08/4065
+student@DESKTOP-KBA1A4F:~/seminor-repo$ ls
+README.md  session04  session05  session06  session07
+student@DESKTOP-KBA1A4F:~/seminor-repo$ cd session08
+-bash: cd: session08: No such file or directory
+student@DESKTOP-KBA1A4F:~/seminor-repo$ cd 4065
+-bash: cd: 4065: No such file or directory
+student@DESKTOP-KBA1A4F:~/seminor-repo$ git checkout main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+student@DESKTOP-KBA1A4F:~/seminor-repo$ git pull origin main
+From https://github.com/chi-murakami-lab/seminor-repo
+ * branch            main       -> FETCH_HEAD
+Already up to date.
+student@DESKTOP-KBA1A4F:~/seminor-repo$ git checkout session08/4065
+Switched to branch 'session08/4065'
+student@DESKTOP-KBA1A4F:~/seminor-repo$ git merge
+fatal: No remote for the current branch.
+student@DESKTOP-KBA1A4F:~/seminor-repo$ git merge main
+Merge made by the 'recursive' strategy.
+ README.md           |   6 +++--
+ session05/README.md |  34 +++++++++++++++++++++++
+ session06/README.md |  56 ++++++++++++++++++++++++++++++++++++++
+ session07/README.md | 136 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ session08/.gitkeep  |   1 +
+ 5 files changed, 231 insertions(+), 2 deletions(-)
+ create mode 100644 session05/README.md
+ create mode 100644 session06/README.md
+ create mode 100644 session07/README.md
+ create mode 100644 session08/.gitkeep
+student@DESKTOP-KBA1A4F:~/seminor-repo$ git git checkout -b session08/4065
+git: 'git' is not a git command. See 'git --help'.
+
+The most similar command is
+        init
+student@DESKTOP-KBA1A4F:~/seminor-repo$ git checkout -b session08/4065
+fatal: A branch named 'session08/4065' already exists.
+student@DESKTOP-KBA1A4F:~/seminor-repo$ mkdir -p session08/4065
+student@DESKTOP-KBA1A4F:~/seminor-repo$ cd session08/4065
+student@DESKTOP-KBA1A4F:~/seminor-repo/session08/4065$ git clone https://github.com/ostadabbas/SLP-Dataset-and-Code.git
+Cloning into 'SLP-Dataset-and-Code'...
+remote: Enumerating objects: 225, done.
+remote: Counting objects: 100% (225/225), done.
+remote: Compressing objects: 100% (146/146), done.
+remote: Total 225 (delta 91), reused 200 (delta 74), pack-reused 0 (from 0)
+Receiving objects: 100% (225/225), 17.01 MiB | 455.00 KiB/s, done.
+Resolving deltas: 100% (91/91), done.
+student@DESKTOP-KBA1A4F:~/seminor-repo/session08/4065$ rm -rf SLP-Dataset-and-Code/.git
+student@DESKTOP-KBA1A4F:~/seminor-repo/session08/4065$ nano Dockerfile
+student@DESKTOP-KBA1A4F:~/seminor-repo/session08/4065$ cat << 'EOF' > docker-compose.yml
+p-env:
+    build> services:
+>   slp-env:
+: .
+    containe>     build: .
+>     container_name: slp_4065
+>     runtime: nvidia
+>     environment:
+>       - NVIDIA_VISIBLE_DEVICES=all
+>     volumes:
+>       - ./SLP-Dataset-and-Code:/workspace
+>       - "/mnt/g/SLP dataset:/data:ro"
+>     shm_size: '8gb'
+>     tty: true
+>     stdin_open: true
+> EOF
+student@DESKTOP-KBA1A4F:~/seminor-repo/session08/4065$ cat docker-compose.yml
+services:
+  slp-env:
+    build: .
+    container_name: slp_4065
+    runtime: nvidia
+    environment:
+      - NVIDIA_VISIBLE_DEVICES=all
+    volumes:
+      - ./SLP-Dataset-and-Code:/workspace
+      - "/mnt/g/SLP dataset:/data:ro"
+    shm_size: '8gb'
+    tty: true
+    stdin_open: true
+student@DESKTOP-KBA1A4F:~/seminor-repo/session08/4065$ ls "/mnt/g/SLP dataset"
+SLP2022  SLP2022.zip  メモ.txt
+student@DESKTOP-KBA1A4F:~/seminor-repo/session08/4065$ docker compose up -d --build
+unknown shorthand flag: 'd' in -d
+See 'docker --help'.
+
+Usage:  docker [OPTIONS] COMMAND
+
+A self-sufficient runtime for containers
+
+Common Commands:
+  run         Create and run a new container from an image
+  exec        Execute a command in a running container
+  ps          List containers
+  build       Build an image from a Dockerfile
+  pull        Download an image from a registry
+  push        Upload an image to a registry
+  images      List images
+  login       Log in to a registry
+  logout      Log out from a registry
+  search      Search Docker Hub for images
+  version     Show the Docker version information
+  info        Display system-wide information
+
+Management Commands:
+  builder     Manage builds
+  checkpoint  Manage checkpoints
+  container   Manage containers
+  context     Manage contexts
+  image       Manage images
+  manifest    Manage Docker image manifests and manifest lists
+  network     Manage networks
+  plugin      Manage plugins
+  system      Manage Docker
+  trust       Manage trust on Docker images
+  volume      Manage volumes
+
+Swarm Commands:
+  config      Manage Swarm configs
+  node        Manage Swarm nodes
+  secret      Manage Swarm secrets
+  service     Manage Swarm services
+  stack       Manage Swarm stacks
+  swarm       Manage Swarm
+
+Commands:
+  attach      Attach local standard input, output, and error streams to a running container
+  commit      Create a new image from a container's changes
+  cp          Copy files/folders between a container and the local filesystem
+  create      Create a new container
+  diff        Inspect changes to files or directories on a container's filesystem
+  events      Get real time events from the server
+  export      Export a container's filesystem as a tar archive
+  history     Show the history of an image
+  import      Import the contents from a tarball to create a filesystem image
+  inspect     Return low-level information on Docker objects
+  kill        Kill one or more running containers
+  load        Load an image from a tar archive or STDIN
+  logs        Fetch the logs of a container
+  pause       Pause all processes within one or more containers
+  port        List port mappings or a specific mapping for the container
+  rename      Rename a container
+  restart     Restart one or more containers
+  rm          Remove one or more containers
+  rmi         Remove one or more images
+  save        Save one or more images to a tar archive (streamed to STDOUT by default)
+  start       Start one or more stopped containers
+  stats       Display a live stream of container(s) resource usage statistics
+  stop        Stop one or more running containers
+  tag         Create a tag TARGET_IMAGE that refers to SOURCE_IMAGE
+  top         Display the running processes of a container
+  unpause     Unpause all processes within one or more containers
+  update      Update configuration of one or more containers
+  wait        Block until one or more containers stop, then print their exit codes
+
+Global Options:
+      --config string      Location of client config files (default "/home/student/.docker")
+  -c, --context string     Name of the context to use to connect to the daemon (overrides DOCKER_HOST env var and
+                           default context set with "docker context use")
+  -D, --debug              Enable debug mode
+  -H, --host list          Daemon socket to connect to
+  -l, --log-level string   Set the logging level ("debug", "info", "warn", "error", "fatal") (default "info")
+      --tls                Use TLS; implied by --tlsverify
+      --tlscacert string   Trust certs signed only by this CA (default "/home/student/.docker/ca.pem")
+      --tlscert string     Path to TLS certificate file (default "/home/student/.docker/cert.pem")
+      --tlskey string      Path to TLS key file (default "/home/student/.docker/key.pem")
+      --tlsverify          Use TLS and verify the remote
+  -v, --version            Print version information and quit
+
+Run 'docker COMMAND --help' for more information on a command.
+
+For more help on how to use Docker, head to https://docs.docker.com/go/guides/
+
+student@DESKTOP-KBA1A4F:~/seminor-repo/session08/4065$ docker-compose up -d --build
+
+Command 'docker-compose' not found, but can be installed with:
+
+sudo snap install docker          # version 28.4.0, or
+sudo apt  install docker-compose  # version 1.25.0-1
+
+See 'snap info docker' for additional versions.
+
+student@DESKTOP-KBA1A4F:~/seminor-repo/session08/4065$ sudo apt-get update && sudo apt-get install -y docker-compose-plugin
+[sudo] password for student:
+Hit:1 https://nvidia.github.io/libnvidia-container/stable/deb/amd64  InRelease
+Hit:2 http://archive.ubuntu.com/ubuntu focal InRelease
+Get:3 https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2004/x86_64  InRelease [1578 B]
+Get:4 https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2004/x86_64  Packages [2838 kB]
+Get:5 http://security.ubuntu.com/ubuntu focal-security InRelease [128 kB]
+Get:6 http://archive.ubuntu.com/ubuntu focal-updates InRelease [128 kB]
+Get:7 http://archive.ubuntu.com/ubuntu focal-backports InRelease [128 kB]
+Get:8 http://security.ubuntu.com/ubuntu focal-security/main amd64 Packages [3611 kB]
+Get:9 http://security.ubuntu.com/ubuntu focal-security/main Translation-en [518 kB]
+Fetched 7352 kB in 10s (718 kB/s)
+Reading package lists... Done
+Reading package lists... Done
+Building dependency tree
+Reading state information... Done
+E: Unable to locate package docker-compose-plugin
+student@DESKTOP-KBA1A4F:~/seminor-repo/session08/4065$ docker compose up -d --build
+unknown shorthand flag: 'd' in -d
+See 'docker --help'.
+
+Usage:  docker [OPTIONS] COMMAND
+
+A self-sufficient runtime for containers
+
+Common Commands:
+  run         Create and run a new container from an image
+  exec        Execute a command in a running container
+  ps          List containers
+  build       Build an image from a Dockerfile
+  pull        Download an image from a registry
+  push        Upload an image to a registry
+  images      List images
+  login       Log in to a registry
+  logout      Log out from a registry
+  search      Search Docker Hub for images
+  version     Show the Docker version information
+  info        Display system-wide information
+
+Management Commands:
+  builder     Manage builds
+  checkpoint  Manage checkpoints
+  container   Manage containers
+  context     Manage contexts
+  image       Manage images
+  manifest    Manage Docker image manifests and manifest lists
+  network     Manage networks
+  plugin      Manage plugins
+  system      Manage Docker
+  trust       Manage trust on Docker images
+  volume      Manage volumes
+
+Swarm Commands:
+  config      Manage Swarm configs
+  node        Manage Swarm nodes
+  secret      Manage Swarm secrets
+  service     Manage Swarm services
+  stack       Manage Swarm stacks
+  swarm       Manage Swarm
+
+Commands:
+  attach      Attach local standard input, output, and error streams to a running container
+  commit      Create a new image from a container's changes
+  cp          Copy files/folders between a container and the local filesystem
+  create      Create a new container
+  diff        Inspect changes to files or directories on a container's filesystem
+  events      Get real time events from the server
+  export      Export a container's filesystem as a tar archive
+  history     Show the history of an image
+  import      Import the contents from a tarball to create a filesystem image
+  inspect     Return low-level information on Docker objects
+  kill        Kill one or more running containers
+  load        Load an image from a tar archive or STDIN
+  logs        Fetch the logs of a container
+  pause       Pause all processes within one or more containers
+  port        List port mappings or a specific mapping for the container
+  rename      Rename a container
+  restart     Restart one or more containers
+  rm          Remove one or more containers
+  rmi         Remove one or more images
+  save        Save one or more images to a tar archive (streamed to STDOUT by default)
+  start       Start one or more stopped containers
+  stats       Display a live stream of container(s) resource usage statistics
+  stop        Stop one or more running containers
+  tag         Create a tag TARGET_IMAGE that refers to SOURCE_IMAGE
+  top         Display the running processes of a container
+  unpause     Unpause all processes within one or more containers
+  update      Update configuration of one or more containers
+  wait        Block until one or more containers stop, then print their exit codes
+
+Global Options:
+      --config string      Location of client config files (default "/home/student/.docker")
+  -c, --context string     Name of the context to use to connect to the daemon (overrides DOCKER_HOST env var and
+                           default context set with "docker context use")
+  -D, --debug              Enable debug mode
+  -H, --host list          Daemon socket to connect to
+  -l, --log-level string   Set the logging level ("debug", "info", "warn", "error", "fatal") (default "info")
+      --tls                Use TLS; implied by --tlsverify
+      --tlscacert string   Trust certs signed only by this CA (default "/home/student/.docker/ca.pem")
+      --tlscert string     Path to TLS certificate file (default "/home/student/.docker/cert.pem")
+      --tlskey string      Path to TLS key file (default "/home/student/.docker/key.pem")
+      --tlsverify          Use TLS and verify the remote
+  -v, --version            Print version information and quit
+
+Run 'docker COMMAND --help' for more information on a command.
+
+For more help on how to use Docker, head to https://docs.docker.com/go/guides/
+
+student@DESKTOP-KBA1A4F:~/seminor-repo/session08/4065$ sudo apt-get update && sudo apt-get install -y docker-compose-plugin
+Hit:1 https://nvidia.github.io/libnvidia-container/stable/deb/amd64  InRelease
+Hit:2 https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2004/x86_64  InRelease
+Hit:3 http://security.ubuntu.com/ubuntu focal-security InRelease
+Hit:4 http://archive.ubuntu.com/ubuntu focal InRelease
+Hit:5 http://archive.ubuntu.com/ubuntu focal-updates InRelease
+Hit:6 http://archive.ubuntu.com/ubuntu focal-backports InRelease
+Reading package lists... Done
+Reading package lists... Done
+Building dependency tree
+Reading state information... Done
+E: Unable to locate package docker-compose-plugin
+student@DESKTOP-KBA1A4F:~/seminor-repo/session08/4065$ docker compose version
+docker: 'compose' is not a docker command.
+See 'docker --help'
+student@DESKTOP-KBA1A4F:~/seminor-repo/session08/4065$ docker --help
+
+Usage:  docker [OPTIONS] COMMAND
+
+A self-sufficient runtime for containers
+
+Common Commands:
+  run         Create and run a new container from an image
+  exec        Execute a command in a running container
+  ps          List containers
+  build       Build an image from a Dockerfile
+  pull        Download an image from a registry
+  push        Upload an image to a registry
+  images      List images
+  login       Log in to a registry
+  logout      Log out from a registry
+  search      Search Docker Hub for images
+  version     Show the Docker version information
+  info        Display system-wide information
+
+Management Commands:
+  builder     Manage builds
+  checkpoint  Manage checkpoints
+  container   Manage containers
+  context     Manage contexts
+  image       Manage images
+  manifest    Manage Docker image manifests and manifest lists
+  network     Manage networks
+  plugin      Manage plugins
+  system      Manage Docker
+  trust       Manage trust on Docker images
+  volume      Manage volumes
+
+Swarm Commands:
+  config      Manage Swarm configs
+  node        Manage Swarm nodes
+  secret      Manage Swarm secrets
+  service     Manage Swarm services
+  stack       Manage Swarm stacks
+  swarm       Manage Swarm
+
+Commands:
+  attach      Attach local standard input, output, and error streams to a running container
+  commit      Create a new image from a container's changes
+  cp          Copy files/folders between a container and the local filesystem
+  create      Create a new container
+  diff        Inspect changes to files or directories on a container's filesystem
+  events      Get real time events from the server
+  export      Export a container's filesystem as a tar archive
+  history     Show the history of an image
+  import      Import the contents from a tarball to create a filesystem image
+  inspect     Return low-level information on Docker objects
+  kill        Kill one or more running containers
+  load        Load an image from a tar archive or STDIN
+  logs        Fetch the logs of a container
+  pause       Pause all processes within one or more containers
+  port        List port mappings or a specific mapping for the container
+  rename      Rename a container
+  restart     Restart one or more containers
+  rm          Remove one or more containers
+  rmi         Remove one or more images
+  save        Save one or more images to a tar archive (streamed to STDOUT by default)
+  start       Start one or more stopped containers
+  stats       Display a live stream of container(s) resource usage statistics
+  stop        Stop one or more running containers
+  tag         Create a tag TARGET_IMAGE that refers to SOURCE_IMAGE
+  top         Display the running processes of a container
+  unpause     Unpause all processes within one or more containers
+  update      Update configuration of one or more containers
+  wait        Block until one or more containers stop, then print their exit codes
+
+Global Options:
+      --config string      Location of client config files (default "/home/student/.docker")
+  -c, --context string     Name of the context to use to connect to the daemon (overrides DOCKER_HOST env var and
+                           default context set with "docker context use")
+  -D, --debug              Enable debug mode
+  -H, --host list          Daemon socket to connect to
+  -l, --log-level string   Set the logging level ("debug", "info", "warn", "error", "fatal") (default "info")
+      --tls                Use TLS; implied by --tlsverify
+      --tlscacert string   Trust certs signed only by this CA (default "/home/student/.docker/ca.pem")
+      --tlscert string     Path to TLS certificate file (default "/home/student/.docker/cert.pem")
+      --tlskey string      Path to TLS key file (default "/home/student/.docker/key.pem")
+      --tlsverify          Use TLS and verify the remote
+  -v, --version            Print version information and quit
+
+Run 'docker COMMAND --help' for more information on a command.
+
+For more help on how to use Docker, head to https://docs.docker.com/go/guides/
+student@DESKTOP-KBA1A4F:~/seminor-repo/session08/4065$ sudo apt-get install -y docker-compose
+Reading package lists... Done
+Building dependency tree
+Reading state information... Done
+The following additional packages will be installed:
+  python3-cached-property python3-docker python3-dockerpty python3-docopt python3-texttable python3-websocket
+The following NEW packages will be installed:
+  docker-compose python3-cached-property python3-docker python3-dockerpty python3-docopt python3-texttable
+  python3-websocket
+0 upgraded, 7 newly installed, 0 to remove and 59 not upgraded.
+Need to get 262 kB of archives.
+After this operation, 1616 kB of additional disk space will be used.
+Get:1 http://archive.ubuntu.com/ubuntu focal/universe amd64 python3-cached-property all 1.5.1-4 [10.9 kB]
+Get:2 http://archive.ubuntu.com/ubuntu focal/universe amd64 python3-websocket all 0.53.0-2ubuntu1 [32.3 kB]
+Get:3 http://archive.ubuntu.com/ubuntu focal/universe amd64 python3-docker all 4.1.0-1 [83.8 kB]
+Get:4 http://archive.ubuntu.com/ubuntu focal/universe amd64 python3-dockerpty all 0.4.1-2 [11.1 kB]
+Get:5 http://archive.ubuntu.com/ubuntu focal/universe amd64 python3-docopt all 0.6.2-2.2ubuntu1 [19.7 kB]
+Get:6 http://archive.ubuntu.com/ubuntu focal/universe amd64 python3-texttable all 1.6.2-2 [11.0 kB]
+Get:7 http://archive.ubuntu.com/ubuntu focal/universe amd64 docker-compose all 1.25.0-1 [92.7 kB]
+Fetched 262 kB in 6s (46.5 kB/s)
+Selecting previously unselected package python3-cached-property.
+(Reading database ... 77602 files and directories currently installed.)
+Preparing to unpack .../0-python3-cached-property_1.5.1-4_all.deb ...
+Unpacking python3-cached-property (1.5.1-4) ...
+Selecting previously unselected package python3-websocket.
+Preparing to unpack .../1-python3-websocket_0.53.0-2ubuntu1_all.deb ...
+Unpacking python3-websocket (0.53.0-2ubuntu1) ...
+Selecting previously unselected package python3-docker.
+Preparing to unpack .../2-python3-docker_4.1.0-1_all.deb ...
+Unpacking python3-docker (4.1.0-1) ...
+Selecting previously unselected package python3-dockerpty.
+Preparing to unpack .../3-python3-dockerpty_0.4.1-2_all.deb ...
+Unpacking python3-dockerpty (0.4.1-2) ...
+Selecting previously unselected package python3-docopt.
+Preparing to unpack .../4-python3-docopt_0.6.2-2.2ubuntu1_all.deb ...
+Unpacking python3-docopt (0.6.2-2.2ubuntu1) ...
+Selecting previously unselected package python3-texttable.
+Preparing to unpack .../5-python3-texttable_1.6.2-2_all.deb ...
+Unpacking python3-texttable (1.6.2-2) ...
+Selecting previously unselected package docker-compose.
+Preparing to unpack .../6-docker-compose_1.25.0-1_all.deb ...
+Unpacking docker-compose (1.25.0-1) ...
+Setting up python3-cached-property (1.5.1-4) ...
+Setting up python3-texttable (1.6.2-2) ...
+Setting up python3-docopt (0.6.2-2.2ubuntu1) ...
+Setting up python3-websocket (0.53.0-2ubuntu1) ...
+update-alternatives: using /usr/bin/python3-wsdump to provide /usr/bin/wsdump (wsdump) in auto mode
+Setting up python3-dockerpty (0.4.1-2) ...
+Setting up python3-docker (4.1.0-1) ...
+Setting up docker-compose (1.25.0-1) ...
+Processing triggers for man-db (2.9.1-1) ...
+student@DESKTOP-KBA1A4F:~/seminor-repo/session08/4065$ docker-compose --version
+docker-compose version 1.25.0, build unknown
+student@DESKTOP-KBA1A4F:~/seminor-repo/session08/4065$ docker-compose up -d --build
+ERROR: The Compose file './docker-compose.yml' is invalid because:
+Unsupported config option for services: 'slp-env'
+student@DESKTOP-KBA1A4F:~/seminor-repo/session08/4065$ docker-compose up -d --build
+ERROR: Version in "./docker-compose.yml" is unsupported. You might be seeing this error because you're using the wrong Compose file version. Either specify a supported version (e.g "2.2" or "3.3") and place your service definitions under the `services` key, or omit the `version` key and place your service definitions at the root of the file to use version 1.
+For more on the Compose file format versions, see https://docs.docker.com/compose/compose-file/
+student@DESKTOP-KBA1A4F:~/seminor-repo/session08/4065$ docker-compose up -d --build
+ERROR: Version in "./docker-compose.yml" is unsupported. You might be seeing this error because you're using the wrong Compose file version. Either specify a supported version (e.g "2.2" or "3.3") and place your service definitions under the `services` key, or omit the `version` key and place your service definitions at the root of the file to use version 1.
+For more on the Compose file format versions, see https://docs.docker.com/compose/compose-file/
+student@DESKTOP-KBA1A4F:~/seminor-repo/session08/4065$ docker-compose up -d --build
+ERROR: The Compose file './docker-compose.yml' is invalid because:
+Unsupported config option for services.slp-env: 'runtime'
+student@DESKTOP-KBA1A4F:~/seminor-repo/session08/4065$ cat << 'EOF' > docker-compose.yml
+
+services:
+  slp> version: '2.3'
+> services:
+>   slp-env:
+>     build: .
+>     container_name: slp_4065
+>     runtime: nvidia
+>     environment:
+>       - NVIDIA_VISIBLE_DEVICES=all
+>     volumes:
+>       - ./SLP-Dataset-and-Code:/workspace
+>       - "/mnt/g/SLP dataset:/data:ro"
+>     shm_size: '8gb'
+>     tty: true
+>     stdin_open: true
+> EOF
+student@DESKTOP-KBA1A4F:~/seminor-repo/session08/4065$ docker-compose up -d --build
+ERROR: Couldn't connect to Docker daemon at http+docker://localhost - is it running?
+
+If it's at a non-standard location, specify the URL with the DOCKER_HOST environment variable.
+student@DESKTOP-KBA1A4F:~/seminor-repo/session08/4065$ sudo service docker start
+student@DESKTOP-KBA1A4F:~/seminor-repo/session08/4065$ docker ps
+permission denied while trying to connect to the Docker daemon socket at unix:///var/run/docker.sock: Get "http://%2Fvar%2Frun%2Fdocker.sock/v1.45/containers/json": dial unix /var/run/docker.sock: connect: permission denied
+student@DESKTOP-KBA1A4F:~/seminor-repo/session08/4065$ docker-compose up -d --build
+ERROR: Couldn't connect to Docker daemon at http+docker://localhost - is it running?
+
+If it's at a non-standard location, specify the URL with the DOCKER_HOST environment variable.
+student@DESKTOP-KBA1A4F:~/seminor-repo/session08/4065$ sudo service docker start
+student@DESKTOP-KBA1A4F:~/seminor-repo/session08/4065$ sudo service docker status
+● docker.service - Docker Application Container Engine
+     Loaded: loaded (/lib/systemd/system/docker.service; enabled; vendor preset: enabled)
+     Active: active (running) since Thu 2026-12-03 09:37:02 JST; 1h 32min ago
+TriggeredBy: ● docker.socket
+       Docs: https://docs.docker.com
+   Main PID: 511 (dockerd)
+      Tasks: 16
+     Memory: 90.9M
+     CGroup: /system.slice/docker.service
+             └─511 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+
+Dec 03 09:37:02 DESKTOP-KBA1A4F dockerd[511]: time="2026-12-03T09:37:02.620701978+09:00" level=info msg="Default bridge>
+Dec 03 09:37:02 DESKTOP-KBA1A4F dockerd[511]: time="2026-12-03T09:37:02.640119057+09:00" level=info msg="Loading contai>
+Dec 03 09:37:02 DESKTOP-KBA1A4F dockerd[511]: time="2026-12-03T09:37:02.666349400+09:00" level=warning msg="WARNING: No>
+Dec 03 09:37:02 DESKTOP-KBA1A4F dockerd[511]: time="2026-12-03T09:37:02.666365568+09:00" level=warning msg="WARNING: No>
+Dec 03 09:37:02 DESKTOP-KBA1A4F dockerd[511]: time="2026-12-03T09:37:02.666367819+09:00" level=warning msg="WARNING: No>
+Dec 03 09:37:02 DESKTOP-KBA1A4F dockerd[511]: time="2026-12-03T09:37:02.666370355+09:00" level=warning msg="WARNING: No>
+Dec 03 09:37:02 DESKTOP-KBA1A4F dockerd[511]: time="2026-12-03T09:37:02.666382877+09:00" level=info msg="Docker daemon">
+Dec 03 09:37:02 DESKTOP-KBA1A4F dockerd[511]: time="2026-12-03T09:37:02.666652549+09:00" level=info msg="Daemon has com>
+Dec 03 09:37:02 DESKTOP-KBA1A4F systemd[1]: Started Docker Application Container Engine.
+Dec 03 09:37:02 DESKTOP-KBA1A4F dockerd[511]: time="2026-12-03T09:37:02.710272988+09:00" level=info msg="API listen on >
+student@DESKTOP-KBA1A4F:~/seminor-repo/session08/4065$ docker-compose up -d --build
+ERROR: Couldn't connect to Docker daemon at http+docker://localhost - is it running?
+
+If it's at a non-standard location, specify the URL with the DOCKER_HOST environment variable.
+student@DESKTOP-KBA1A4F:~/seminor-repo/session08/4065$ sudo docker-compose up -d --build
+Creating network "4065_default" with the default driver
+Building slp-env
+Step 1/8 : FROM nvidia/cuda:11.7.1-cudnn8-devel-ubuntu20.04
+11.7.1-cudnn8-devel-ubuntu20.04: Pulling from nvidia/cuda
+96d54c3075c9: Pull complete
+de0e511d4373: Pull complete
+90edf2d312fb: Pull complete
+06c0c9b8f03c: Pull complete
+de5c517a4a38: Pull complete
+c3b1e2de66ed: Pull complete
+d60ce4d201dd: Pull complete
+a3cdd5646806: Pull complete
+224f8359e493: Pull complete
+388fd6a5119a: Pull complete
+0d808b7b701e: Pull complete
+986c22423504: Pull complete
+Digest: sha256:1d1bfc734455a5cb43a7844b5fb723f2c6425afb83cab15138c3baa6b0f5fee3
+Status: Downloaded newer image for nvidia/cuda:11.7.1-cudnn8-devel-ubuntu20.04
+ ---> a62f31225328
+Step 2/8 : ENV DEBIAN_FRONTEND=noninteractive
+ ---> Running in b481690ed940
+ ---> Removed intermediate container b481690ed940
+ ---> a7408993fc09
+Step 3/8 : ENV TZ=Asia/Tokyo
+ ---> Running in 46b254674686
+ ---> Removed intermediate container 46b254674686
+ ---> b150317839ef
+Step 4/8 : RUN apt-get update && apt-get install -y --no-install-recommends     python3     python3-pip     python3-dev     git     wget     libgl1-mesa-glx     libglib2.0-0     && rm -rf /var/lib/apt/lists/*
+ ---> Running in d2c02bd8d9dc
+Get:1 https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2004/x86_64  InRelease [1578 B]
+Get:2 http://archive.ubuntu.com/ubuntu focal InRelease [265 kB]
+Get:3 http://security.ubuntu.com/ubuntu focal-security InRelease [128 kB]
+Get:4 https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2004/x86_64  Packages [2838 kB]
+Get:5 http://security.ubuntu.com/ubuntu focal-security/multiverse amd64 Packages [32.5 kB]
+Get:6 http://archive.ubuntu.com/ubuntu focal-updates InRelease [128 kB]
+Get:7 http://security.ubuntu.com/ubuntu focal-security/main amd64 Packages [4368 kB]
+Get:8 http://archive.ubuntu.com/ubuntu focal-backports InRelease [128 kB]
+Get:9 http://archive.ubuntu.com/ubuntu focal/universe amd64 Packages [11.3 MB]
+Get:10 http://security.ubuntu.com/ubuntu focal-security/restricted amd64 Packages [4710 kB]
+Get:11 http://security.ubuntu.com/ubuntu focal-security/universe amd64 Packages [1300 kB]
+Get:12 http://archive.ubuntu.com/ubuntu focal/restricted amd64 Packages [33.4 kB]
+Get:13 http://archive.ubuntu.com/ubuntu focal/main amd64 Packages [1275 kB]
+Get:14 http://archive.ubuntu.com/ubuntu focal/multiverse amd64 Packages [177 kB]
+Get:15 http://archive.ubuntu.com/ubuntu focal-updates/universe amd64 Packages [1588 kB]
+Get:16 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 Packages [4850 kB]
+Get:17 http://archive.ubuntu.com/ubuntu focal-updates/restricted amd64 Packages [4904 kB]
+Get:18 http://archive.ubuntu.com/ubuntu focal-updates/multiverse amd64 Packages [36.2 kB]
+Get:19 http://archive.ubuntu.com/ubuntu focal-backports/universe amd64 Packages [28.4 kB]
+Get:20 http://archive.ubuntu.com/ubuntu focal-backports/main amd64 Packages [54.7 kB]
+Fetched 38.2 MB in 14s (2657 kB/s)
+Reading package lists...
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  git-man libbrotli1 libbsd0 libcurl3-gnutls libdrm-amdgpu1 libdrm-common
+  libdrm-intel1 libdrm-nouveau2 libdrm-radeon1 libdrm2 libedit2 libelf1
+  liberror-perl libexpat1 libexpat1-dev libgl1 libgl1-mesa-dri libglapi-mesa
+  libglvnd0 libglx-mesa0 libglx0 libgssapi-krb5-2 libk5crypto3 libkeyutils1
+  libkrb5-3 libkrb5support0 libllvm12 libmpdec2 libnghttp2-14 libpciaccess0
+  libpsl5 libpython3-dev libpython3-stdlib libpython3.8 libpython3.8-dev
+  libpython3.8-minimal libpython3.8-stdlib librtmp1 libsensors-config
+  libsensors5 libssh-4 libvulkan1 libx11-6 libx11-data libx11-xcb1 libxau6
+  libxcb-dri2-0 libxcb-dri3-0 libxcb-glx0 libxcb-present0 libxcb-shm0
+  libxcb-sync1 libxcb-xfixes0 libxcb1 libxdmcp6 libxext6 libxfixes3
+  libxshmfence1 libxxf86vm1 mime-support python-pip-whl python3-distutils
+  python3-lib2to3 python3-minimal python3-pkg-resources python3-setuptools
+  python3-wheel python3.8 python3.8-dev python3.8-minimal zlib1g-dev
+Suggested packages:
+  gettext-base git-daemon-run | git-daemon-sysvinit git-doc git-el git-email
+  git-gui gitk gitweb git-cvs git-mediawiki git-svn krb5-doc krb5-user
+  pciutils lm-sensors python3-doc python3-tk python3-venv
+  python-setuptools-doc python3.8-venv python3.8-doc binfmt-support
+Recommended packages:
+  less ssh-client libglib2.0-data shared-mime-info xdg-user-dirs krb5-locales
+  publicsuffix mesa-vulkan-drivers | vulkan-icd file
+The following NEW packages will be installed:
+  git git-man libbrotli1 libbsd0 libcurl3-gnutls libdrm-amdgpu1 libdrm-common
+  libdrm-intel1 libdrm-nouveau2 libdrm-radeon1 libdrm2 libedit2 libelf1
+  liberror-perl libexpat1 libexpat1-dev libgl1 libgl1-mesa-dri libgl1-mesa-glx
+  libglapi-mesa libglib2.0-0 libglvnd0 libglx-mesa0 libglx0 libgssapi-krb5-2
+  libk5crypto3 libkeyutils1 libkrb5-3 libkrb5support0 libllvm12 libmpdec2
+  libnghttp2-14 libpciaccess0 libpsl5 libpython3-dev libpython3-stdlib
+  libpython3.8 libpython3.8-dev libpython3.8-minimal libpython3.8-stdlib
+  librtmp1 libsensors-config libsensors5 libssh-4 libvulkan1 libx11-6
+  libx11-data libx11-xcb1 libxau6 libxcb-dri2-0 libxcb-dri3-0 libxcb-glx0
+  libxcb-present0 libxcb-shm0 libxcb-sync1 libxcb-xfixes0 libxcb1 libxdmcp6
+  libxext6 libxfixes3 libxshmfence1 libxxf86vm1 mime-support python-pip-whl
+  python3 python3-dev python3-distutils python3-lib2to3 python3-minimal
+  python3-pip python3-pkg-resources python3-setuptools python3-wheel python3.8
+  python3.8-dev python3.8-minimal wget zlib1g-dev
+0 upgraded, 78 newly installed, 0 to remove and 68 not upgraded.
+Need to get 54.1 MB of archives.
+After this operation, 602 MB of additional disk space will be used.
+Get:1 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libpython3.8-minimal amd64 3.8.10-0ubuntu1~20.04.18 [721 kB]
+Get:2 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libexpat1 amd64 2.2.9-1ubuntu0.8 [75.6 kB]
+Get:3 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 python3.8-minimal amd64 3.8.10-0ubuntu1~20.04.18 [1900 kB]
+Get:4 http://archive.ubuntu.com/ubuntu focal/main amd64 python3-minimal amd64 3.8.2-0ubuntu2 [23.6 kB]
+Get:5 http://archive.ubuntu.com/ubuntu focal/main amd64 mime-support all 3.64ubuntu1 [30.6 kB]
+Get:6 http://archive.ubuntu.com/ubuntu focal/main amd64 libmpdec2 amd64 2.4.2-3 [81.1 kB]
+Get:7 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libpython3.8-stdlib amd64 3.8.10-0ubuntu1~20.04.18 [1676 kB]
+Get:8 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 python3.8 amd64 3.8.10-0ubuntu1~20.04.18 [387 kB]
+Get:9 http://archive.ubuntu.com/ubuntu focal/main amd64 libpython3-stdlib amd64 3.8.2-0ubuntu2 [7068 B]
+Get:10 http://archive.ubuntu.com/ubuntu focal/main amd64 python3 amd64 3.8.2-0ubuntu2 [47.6 kB]
+Get:11 http://archive.ubuntu.com/ubuntu focal/main amd64 libbsd0 amd64 0.10.0-1 [45.4 kB]
+Get:12 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libelf1 amd64 0.176-1.1ubuntu0.1 [44.2 kB]
+Get:13 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libglib2.0-0 amd64 2.64.6-1~ubuntu20.04.9 [1290 kB]
+Get:14 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 python3-pkg-resources all 45.2.0-1ubuntu0.3 [130 kB]
+Get:15 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libdrm-common all 2.4.107-8ubuntu1~20.04.2 [5396 B]
+Get:16 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libdrm2 amd64 2.4.107-8ubuntu1~20.04.2 [34.1 kB]
+Get:17 http://archive.ubuntu.com/ubuntu focal/main amd64 libedit2 amd64 3.1-20191231-1 [87.0 kB]
+Get:18 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libkrb5support0 amd64 1.17-6ubuntu4.11 [31.5 kB]
+Get:19 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libk5crypto3 amd64 1.17-6ubuntu4.11 [80.3 kB]
+Get:20 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libkeyutils1 amd64 1.6-6ubuntu1.1 [10.3 kB]
+Get:21 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libkrb5-3 amd64 1.17-6ubuntu4.11 [330 kB]
+Get:22 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libgssapi-krb5-2 amd64 1.17-6ubuntu4.11 [121 kB]
+Get:23 http://archive.ubuntu.com/ubuntu focal/main amd64 libpsl5 amd64 0.21.0-1ubuntu1 [51.5 kB]
+Get:24 http://archive.ubuntu.com/ubuntu focal/main amd64 libxau6 amd64 1:1.0.9-0ubuntu1 [7488 B]
+Get:25 http://archive.ubuntu.com/ubuntu focal/main amd64 libxdmcp6 amd64 1:1.1.3-0ubuntu1 [10.6 kB]
+Get:26 http://archive.ubuntu.com/ubuntu focal/main amd64 libxcb1 amd64 1.14-2 [44.7 kB]
+Get:27 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libx11-data all 2:1.6.9-2ubuntu1.6 [114 kB]
+Get:28 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libx11-6 amd64 2:1.6.9-2ubuntu1.6 [577 kB]
+Get:29 http://archive.ubuntu.com/ubuntu focal/main amd64 libxext6 amd64 2:1.3.4-0ubuntu1 [29.1 kB]
+Get:30 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 wget amd64 1.20.3-1ubuntu2.1 [349 kB]
+Get:31 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libbrotli1 amd64 1.0.7-6ubuntu0.1 [267 kB]
+Get:32 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libnghttp2-14 amd64 1.40.0-1ubuntu0.3 [79.9 kB]
+Get:33 http://archive.ubuntu.com/ubuntu focal/main amd64 librtmp1 amd64 2.4+20151223.gitfa8646d.1-2build1 [54.9 kB]
+Get:34 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libssh-4 amd64 0.9.3-2ubuntu2.5 [171 kB]
+Get:35 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libcurl3-gnutls amd64 7.68.0-1ubuntu2.25 [233 kB]
+Get:36 http://archive.ubuntu.com/ubuntu focal/main amd64 liberror-perl all 0.17029-1 [26.5 kB]
+Get:37 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 git-man all 1:2.25.1-1ubuntu3.14 [887 kB]
+Get:38 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 git amd64 1:2.25.1-1ubuntu3.14 [4613 kB]
+Get:39 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libdrm-amdgpu1 amd64 2.4.107-8ubuntu1~20.04.2 [18.6 kB]
+Get:40 http://archive.ubuntu.com/ubuntu focal/main amd64 libpciaccess0 amd64 0.16-0ubuntu1 [17.9 kB]
+Get:41 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libdrm-intel1 amd64 2.4.107-8ubuntu1~20.04.2 [60.3 kB]
+Get:42 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libdrm-nouveau2 amd64 2.4.107-8ubuntu1~20.04.2 [16.6 kB]
+Get:43 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libdrm-radeon1 amd64 2.4.107-8ubuntu1~20.04.2 [19.7 kB]
+Get:44 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libexpat1-dev amd64 2.2.9-1ubuntu0.8 [117 kB]
+Get:45 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libglapi-mesa amd64 21.2.6-0ubuntu0.1~20.04.2 [27.4 kB]
+Get:46 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libllvm12 amd64 1:12.0.0-3ubuntu1~20.04.5 [18.8 MB]
+Get:47 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libsensors-config all 1:3.6.0-2ubuntu1.1 [6052 B]
+Get:48 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libsensors5 amd64 1:3.6.0-2ubuntu1.1 [27.2 kB]
+Get:49 http://archive.ubuntu.com/ubuntu focal/main amd64 libvulkan1 amd64 1.2.131.2-1 [93.3 kB]
+Get:50 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libgl1-mesa-dri amd64 21.2.6-0ubuntu0.1~20.04.2 [11.0 MB]
+Get:51 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libglvnd0 amd64 1.3.2-1~ubuntu0.20.04.2 [48.1 kB]
+Get:52 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libx11-xcb1 amd64 2:1.6.9-2ubuntu1.6 [9448 B]
+Get:53 http://archive.ubuntu.com/ubuntu focal/main amd64 libxcb-dri2-0 amd64 1.14-2 [6920 B]
+Get:54 http://archive.ubuntu.com/ubuntu focal/main amd64 libxcb-dri3-0 amd64 1.14-2 [6552 B]
+Get:55 http://archive.ubuntu.com/ubuntu focal/main amd64 libxcb-glx0 amd64 1.14-2 [22.1 kB]
+Get:56 http://archive.ubuntu.com/ubuntu focal/main amd64 libxcb-present0 amd64 1.14-2 [5560 B]
+Get:57 http://archive.ubuntu.com/ubuntu focal/main amd64 libxcb-shm0 amd64 1.14-2 [5584 B]
+Get:58 http://archive.ubuntu.com/ubuntu focal/main amd64 libxcb-sync1 amd64 1.14-2 [8884 B]
+Get:59 http://archive.ubuntu.com/ubuntu focal/main amd64 libxcb-xfixes0 amd64 1.14-2 [9296 B]
+Get:60 http://archive.ubuntu.com/ubuntu focal/main amd64 libxfixes3 amd64 1:5.0.3-2 [10.9 kB]
+Get:61 http://archive.ubuntu.com/ubuntu focal/main amd64 libxshmfence1 amd64 1.3-1 [5028 B]
+Get:62 http://archive.ubuntu.com/ubuntu focal/main amd64 libxxf86vm1 amd64 1:1.1.4-1build1 [10.2 kB]
+Get:63 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libglx-mesa0 amd64 21.2.6-0ubuntu0.1~20.04.2 [137 kB]
+Get:64 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libglx0 amd64 1.3.2-1~ubuntu0.20.04.2 [32.5 kB]
+Get:65 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libgl1 amd64 1.3.2-1~ubuntu0.20.04.2 [85.8 kB]
+Get:66 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libgl1-mesa-glx amd64 21.2.6-0ubuntu0.1~20.04.2 [5536 B]
+Get:67 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libpython3.8 amd64 3.8.10-0ubuntu1~20.04.18 [1625 kB]
+Get:68 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libpython3.8-dev amd64 3.8.10-0ubuntu1~20.04.18 [3950 kB]
+Get:69 http://archive.ubuntu.com/ubuntu focal/main amd64 libpython3-dev amd64 3.8.2-0ubuntu2 [7236 B]
+Get:70 http://archive.ubuntu.com/ubuntu focal-updates/universe amd64 python-pip-whl all 20.0.2-5ubuntu1.11 [1808 kB]
+Get:71 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 zlib1g-dev amd64 1:1.2.11.dfsg-2ubuntu1.5 [155 kB]
+Get:72 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 python3.8-dev amd64 3.8.10-0ubuntu1~20.04.18 [514 kB]
+Get:73 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 python3-lib2to3 all 3.8.10-0ubuntu1~20.04 [76.3 kB]
+Get:74 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 python3-distutils all 3.8.10-0ubuntu1~20.04 [141 kB]
+Get:75 http://archive.ubuntu.com/ubuntu focal/main amd64 python3-dev amd64 3.8.2-0ubuntu2 [1212 B]
+Get:76 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 python3-setuptools all 45.2.0-1ubuntu0.3 [330 kB]
+Get:77 http://archive.ubuntu.com/ubuntu focal-updates/universe amd64 python3-wheel all 0.34.2-1ubuntu0.1 [23.9 kB]
+Get:78 http://archive.ubuntu.com/ubuntu focal-updates/universe amd64 python3-pip all 20.0.2-5ubuntu1.11 [231 kB]
+debconf: delaying package configuration, since apt-utils is not installed
+Fetched 54.1 MB in 19s (2920 kB/s)
+Selecting previously unselected package libpython3.8-minimal:amd64.
+(Reading database ... 13409 files and directories currently installed.)
+Preparing to unpack .../libpython3.8-minimal_3.8.10-0ubuntu1~20.04.18_amd64.deb ...
+Unpacking libpython3.8-minimal:amd64 (3.8.10-0ubuntu1~20.04.18) ...
+Selecting previously unselected package libexpat1:amd64.
+Preparing to unpack .../libexpat1_2.2.9-1ubuntu0.8_amd64.deb ...
+Unpacking libexpat1:amd64 (2.2.9-1ubuntu0.8) ...
+Selecting previously unselected package python3.8-minimal.
+Preparing to unpack .../python3.8-minimal_3.8.10-0ubuntu1~20.04.18_amd64.deb ...
+Unpacking python3.8-minimal (3.8.10-0ubuntu1~20.04.18) ...
+Setting up libpython3.8-minimal:amd64 (3.8.10-0ubuntu1~20.04.18) ...
+Setting up libexpat1:amd64 (2.2.9-1ubuntu0.8) ...
+Setting up python3.8-minimal (3.8.10-0ubuntu1~20.04.18) ...
+Selecting previously unselected package python3-minimal.
+(Reading database ... 13700 files and directories currently installed.)
+Preparing to unpack .../0-python3-minimal_3.8.2-0ubuntu2_amd64.deb ...
+Unpacking python3-minimal (3.8.2-0ubuntu2) ...
+Selecting previously unselected package mime-support.
+Preparing to unpack .../1-mime-support_3.64ubuntu1_all.deb ...
+Unpacking mime-support (3.64ubuntu1) ...
+Selecting previously unselected package libmpdec2:amd64.
+Preparing to unpack .../2-libmpdec2_2.4.2-3_amd64.deb ...
+Unpacking libmpdec2:amd64 (2.4.2-3) ...
+Selecting previously unselected package libpython3.8-stdlib:amd64.
+Preparing to unpack .../3-libpython3.8-stdlib_3.8.10-0ubuntu1~20.04.18_amd64.deb ...
+Unpacking libpython3.8-stdlib:amd64 (3.8.10-0ubuntu1~20.04.18) ...
+Selecting previously unselected package python3.8.
+Preparing to unpack .../4-python3.8_3.8.10-0ubuntu1~20.04.18_amd64.deb ...
+Unpacking python3.8 (3.8.10-0ubuntu1~20.04.18) ...
+Selecting previously unselected package libpython3-stdlib:amd64.
+Preparing to unpack .../5-libpython3-stdlib_3.8.2-0ubuntu2_amd64.deb ...
+Unpacking libpython3-stdlib:amd64 (3.8.2-0ubuntu2) ...
+Setting up python3-minimal (3.8.2-0ubuntu2) ...
+Selecting previously unselected package python3.
+(Reading database ... 14101 files and directories currently installed.)
+Preparing to unpack .../00-python3_3.8.2-0ubuntu2_amd64.deb ...
+Unpacking python3 (3.8.2-0ubuntu2) ...
+Selecting previously unselected package libbsd0:amd64.
+Preparing to unpack .../01-libbsd0_0.10.0-1_amd64.deb ...
+Unpacking libbsd0:amd64 (0.10.0-1) ...
+Selecting previously unselected package libelf1:amd64.
+Preparing to unpack .../02-libelf1_0.176-1.1ubuntu0.1_amd64.deb ...
+Unpacking libelf1:amd64 (0.176-1.1ubuntu0.1) ...
+Selecting previously unselected package libglib2.0-0:amd64.
+Preparing to unpack .../03-libglib2.0-0_2.64.6-1~ubuntu20.04.9_amd64.deb ...
+Unpacking libglib2.0-0:amd64 (2.64.6-1~ubuntu20.04.9) ...
+Selecting previously unselected package python3-pkg-resources.
+Preparing to unpack .../04-python3-pkg-resources_45.2.0-1ubuntu0.3_all.deb ...
+Unpacking python3-pkg-resources (45.2.0-1ubuntu0.3) ...
+Selecting previously unselected package libdrm-common.
+Preparing to unpack .../05-libdrm-common_2.4.107-8ubuntu1~20.04.2_all.deb ...
+Unpacking libdrm-common (2.4.107-8ubuntu1~20.04.2) ...
+Selecting previously unselected package libdrm2:amd64.
+Preparing to unpack .../06-libdrm2_2.4.107-8ubuntu1~20.04.2_amd64.deb ...
+Unpacking libdrm2:amd64 (2.4.107-8ubuntu1~20.04.2) ...
+Selecting previously unselected package libedit2:amd64.
+Preparing to unpack .../07-libedit2_3.1-20191231-1_amd64.deb ...
+Unpacking libedit2:amd64 (3.1-20191231-1) ...
+Selecting previously unselected package libkrb5support0:amd64.
+Preparing to unpack .../08-libkrb5support0_1.17-6ubuntu4.11_amd64.deb ...
+Unpacking libkrb5support0:amd64 (1.17-6ubuntu4.11) ...
+Selecting previously unselected package libk5crypto3:amd64.
+Preparing to unpack .../09-libk5crypto3_1.17-6ubuntu4.11_amd64.deb ...
+Unpacking libk5crypto3:amd64 (1.17-6ubuntu4.11) ...
+Selecting previously unselected package libkeyutils1:amd64.
+Preparing to unpack .../10-libkeyutils1_1.6-6ubuntu1.1_amd64.deb ...
+Unpacking libkeyutils1:amd64 (1.6-6ubuntu1.1) ...
+Selecting previously unselected package libkrb5-3:amd64.
+Preparing to unpack .../11-libkrb5-3_1.17-6ubuntu4.11_amd64.deb ...
+Unpacking libkrb5-3:amd64 (1.17-6ubuntu4.11) ...
+Selecting previously unselected package libgssapi-krb5-2:amd64.
+Preparing to unpack .../12-libgssapi-krb5-2_1.17-6ubuntu4.11_amd64.deb ...
+Unpacking libgssapi-krb5-2:amd64 (1.17-6ubuntu4.11) ...
+Selecting previously unselected package libpsl5:amd64.
+Preparing to unpack .../13-libpsl5_0.21.0-1ubuntu1_amd64.deb ...
+Unpacking libpsl5:amd64 (0.21.0-1ubuntu1) ...
+Selecting previously unselected package libxau6:amd64.
+Preparing to unpack .../14-libxau6_1%3a1.0.9-0ubuntu1_amd64.deb ...
+Unpacking libxau6:amd64 (1:1.0.9-0ubuntu1) ...
+Selecting previously unselected package libxdmcp6:amd64.
+Preparing to unpack .../15-libxdmcp6_1%3a1.1.3-0ubuntu1_amd64.deb ...
+Unpacking libxdmcp6:amd64 (1:1.1.3-0ubuntu1) ...
+Selecting previously unselected package libxcb1:amd64.
+Preparing to unpack .../16-libxcb1_1.14-2_amd64.deb ...
+Unpacking libxcb1:amd64 (1.14-2) ...
+Selecting previously unselected package libx11-data.
+Preparing to unpack .../17-libx11-data_2%3a1.6.9-2ubuntu1.6_all.deb ...
+Unpacking libx11-data (2:1.6.9-2ubuntu1.6) ...
+Selecting previously unselected package libx11-6:amd64.
+Preparing to unpack .../18-libx11-6_2%3a1.6.9-2ubuntu1.6_amd64.deb ...
+Unpacking libx11-6:amd64 (2:1.6.9-2ubuntu1.6) ...
+Selecting previously unselected package libxext6:amd64.
+Preparing to unpack .../19-libxext6_2%3a1.3.4-0ubuntu1_amd64.deb ...
+Unpacking libxext6:amd64 (2:1.3.4-0ubuntu1) ...
+Selecting previously unselected package wget.
+Preparing to unpack .../20-wget_1.20.3-1ubuntu2.1_amd64.deb ...
+Unpacking wget (1.20.3-1ubuntu2.1) ...
+Selecting previously unselected package libbrotli1:amd64.
+Preparing to unpack .../21-libbrotli1_1.0.7-6ubuntu0.1_amd64.deb ...
+Unpacking libbrotli1:amd64 (1.0.7-6ubuntu0.1) ...
+Selecting previously unselected package libnghttp2-14:amd64.
+Preparing to unpack .../22-libnghttp2-14_1.40.0-1ubuntu0.3_amd64.deb ...
+Unpacking libnghttp2-14:amd64 (1.40.0-1ubuntu0.3) ...
+Selecting previously unselected package librtmp1:amd64.
+Preparing to unpack .../23-librtmp1_2.4+20151223.gitfa8646d.1-2build1_amd64.deb ...
+Unpacking librtmp1:amd64 (2.4+20151223.gitfa8646d.1-2build1) ...
+Selecting previously unselected package libssh-4:amd64.
+Preparing to unpack .../24-libssh-4_0.9.3-2ubuntu2.5_amd64.deb ...
+Unpacking libssh-4:amd64 (0.9.3-2ubuntu2.5) ...
+Selecting previously unselected package libcurl3-gnutls:amd64.
+Preparing to unpack .../25-libcurl3-gnutls_7.68.0-1ubuntu2.25_amd64.deb ...
+Unpacking libcurl3-gnutls:amd64 (7.68.0-1ubuntu2.25) ...
+Selecting previously unselected package liberror-perl.
+Preparing to unpack .../26-liberror-perl_0.17029-1_all.deb ...
+Unpacking liberror-perl (0.17029-1) ...
+Selecting previously unselected package git-man.
+Preparing to unpack .../27-git-man_1%3a2.25.1-1ubuntu3.14_all.deb ...
+Unpacking git-man (1:2.25.1-1ubuntu3.14) ...
+Selecting previously unselected package git.
+Preparing to unpack .../28-git_1%3a2.25.1-1ubuntu3.14_amd64.deb ...
+Unpacking git (1:2.25.1-1ubuntu3.14) ...
+Selecting previously unselected package libdrm-amdgpu1:amd64.
+Preparing to unpack .../29-libdrm-amdgpu1_2.4.107-8ubuntu1~20.04.2_amd64.deb ...
+Unpacking libdrm-amdgpu1:amd64 (2.4.107-8ubuntu1~20.04.2) ...
+Selecting previously unselected package libpciaccess0:amd64.
+Preparing to unpack .../30-libpciaccess0_0.16-0ubuntu1_amd64.deb ...
+Unpacking libpciaccess0:amd64 (0.16-0ubuntu1) ...
+Selecting previously unselected package libdrm-intel1:amd64.
+Preparing to unpack .../31-libdrm-intel1_2.4.107-8ubuntu1~20.04.2_amd64.deb ...
+Unpacking libdrm-intel1:amd64 (2.4.107-8ubuntu1~20.04.2) ...
+Selecting previously unselected package libdrm-nouveau2:amd64.
+Preparing to unpack .../32-libdrm-nouveau2_2.4.107-8ubuntu1~20.04.2_amd64.deb ...
+Unpacking libdrm-nouveau2:amd64 (2.4.107-8ubuntu1~20.04.2) ...
+Selecting previously unselected package libdrm-radeon1:amd64.
+Preparing to unpack .../33-libdrm-radeon1_2.4.107-8ubuntu1~20.04.2_amd64.deb ...
+Unpacking libdrm-radeon1:amd64 (2.4.107-8ubuntu1~20.04.2) ...
+Selecting previously unselected package libexpat1-dev:amd64.
+Preparing to unpack .../34-libexpat1-dev_2.2.9-1ubuntu0.8_amd64.deb ...
+Unpacking libexpat1-dev:amd64 (2.2.9-1ubuntu0.8) ...
+Selecting previously unselected package libglapi-mesa:amd64.
+Preparing to unpack .../35-libglapi-mesa_21.2.6-0ubuntu0.1~20.04.2_amd64.deb ...
+Unpacking libglapi-mesa:amd64 (21.2.6-0ubuntu0.1~20.04.2) ...
+Selecting previously unselected package libllvm12:amd64.
+Preparing to unpack .../36-libllvm12_1%3a12.0.0-3ubuntu1~20.04.5_amd64.deb ...
+Unpacking libllvm12:amd64 (1:12.0.0-3ubuntu1~20.04.5) ...
+Selecting previously unselected package libsensors-config.
+Preparing to unpack .../37-libsensors-config_1%3a3.6.0-2ubuntu1.1_all.deb ...
+Unpacking libsensors-config (1:3.6.0-2ubuntu1.1) ...
+Selecting previously unselected package libsensors5:amd64.
+Preparing to unpack .../38-libsensors5_1%3a3.6.0-2ubuntu1.1_amd64.deb ...
+Unpacking libsensors5:amd64 (1:3.6.0-2ubuntu1.1) ...
+Selecting previously unselected package libvulkan1:amd64.
+Preparing to unpack .../39-libvulkan1_1.2.131.2-1_amd64.deb ...
+Unpacking libvulkan1:amd64 (1.2.131.2-1) ...
+Selecting previously unselected package libgl1-mesa-dri:amd64.
+Preparing to unpack .../40-libgl1-mesa-dri_21.2.6-0ubuntu0.1~20.04.2_amd64.deb ...
+Unpacking libgl1-mesa-dri:amd64 (21.2.6-0ubuntu0.1~20.04.2) ...
+Selecting previously unselected package libglvnd0:amd64.
+Preparing to unpack .../41-libglvnd0_1.3.2-1~ubuntu0.20.04.2_amd64.deb ...
+Unpacking libglvnd0:amd64 (1.3.2-1~ubuntu0.20.04.2) ...
+Selecting previously unselected package libx11-xcb1:amd64.
+Preparing to unpack .../42-libx11-xcb1_2%3a1.6.9-2ubuntu1.6_amd64.deb ...
+Unpacking libx11-xcb1:amd64 (2:1.6.9-2ubuntu1.6) ...
+Selecting previously unselected package libxcb-dri2-0:amd64.
+Preparing to unpack .../43-libxcb-dri2-0_1.14-2_amd64.deb ...
+Unpacking libxcb-dri2-0:amd64 (1.14-2) ...
+Selecting previously unselected package libxcb-dri3-0:amd64.
+Preparing to unpack .../44-libxcb-dri3-0_1.14-2_amd64.deb ...
+Unpacking libxcb-dri3-0:amd64 (1.14-2) ...
+Selecting previously unselected package libxcb-glx0:amd64.
+Preparing to unpack .../45-libxcb-glx0_1.14-2_amd64.deb ...
+Unpacking libxcb-glx0:amd64 (1.14-2) ...
+Selecting previously unselected package libxcb-present0:amd64.
+Preparing to unpack .../46-libxcb-present0_1.14-2_amd64.deb ...
+Unpacking libxcb-present0:amd64 (1.14-2) ...
+Selecting previously unselected package libxcb-shm0:amd64.
+Preparing to unpack .../47-libxcb-shm0_1.14-2_amd64.deb ...
+Unpacking libxcb-shm0:amd64 (1.14-2) ...
+Selecting previously unselected package libxcb-sync1:amd64.
+Preparing to unpack .../48-libxcb-sync1_1.14-2_amd64.deb ...
+Unpacking libxcb-sync1:amd64 (1.14-2) ...
+Selecting previously unselected package libxcb-xfixes0:amd64.
+Preparing to unpack .../49-libxcb-xfixes0_1.14-2_amd64.deb ...
+Unpacking libxcb-xfixes0:amd64 (1.14-2) ...
+Selecting previously unselected package libxfixes3:amd64.
+Preparing to unpack .../50-libxfixes3_1%3a5.0.3-2_amd64.deb ...
+Unpacking libxfixes3:amd64 (1:5.0.3-2) ...
+Selecting previously unselected package libxshmfence1:amd64.
+Preparing to unpack .../51-libxshmfence1_1.3-1_amd64.deb ...
+Unpacking libxshmfence1:amd64 (1.3-1) ...
+Selecting previously unselected package libxxf86vm1:amd64.
+Preparing to unpack .../52-libxxf86vm1_1%3a1.1.4-1build1_amd64.deb ...
+Unpacking libxxf86vm1:amd64 (1:1.1.4-1build1) ...
+Selecting previously unselected package libglx-mesa0:amd64.
+Preparing to unpack .../53-libglx-mesa0_21.2.6-0ubuntu0.1~20.04.2_amd64.deb ...
+Unpacking libglx-mesa0:amd64 (21.2.6-0ubuntu0.1~20.04.2) ...
+Selecting previously unselected package libglx0:amd64.
+Preparing to unpack .../54-libglx0_1.3.2-1~ubuntu0.20.04.2_amd64.deb ...
+Unpacking libglx0:amd64 (1.3.2-1~ubuntu0.20.04.2) ...
+Selecting previously unselected package libgl1:amd64.
+Preparing to unpack .../55-libgl1_1.3.2-1~ubuntu0.20.04.2_amd64.deb ...
+Unpacking libgl1:amd64 (1.3.2-1~ubuntu0.20.04.2) ...
+Selecting previously unselected package libgl1-mesa-glx:amd64.
+Preparing to unpack .../56-libgl1-mesa-glx_21.2.6-0ubuntu0.1~20.04.2_amd64.deb ...
+Unpacking libgl1-mesa-glx:amd64 (21.2.6-0ubuntu0.1~20.04.2) ...
+Selecting previously unselected package libpython3.8:amd64.
+Preparing to unpack .../57-libpython3.8_3.8.10-0ubuntu1~20.04.18_amd64.deb ...
+Unpacking libpython3.8:amd64 (3.8.10-0ubuntu1~20.04.18) ...
+Selecting previously unselected package libpython3.8-dev:amd64.
+Preparing to unpack .../58-libpython3.8-dev_3.8.10-0ubuntu1~20.04.18_amd64.deb ...
+Unpacking libpython3.8-dev:amd64 (3.8.10-0ubuntu1~20.04.18) ...
+Selecting previously unselected package libpython3-dev:amd64.
+Preparing to unpack .../59-libpython3-dev_3.8.2-0ubuntu2_amd64.deb ...
+Unpacking libpython3-dev:amd64 (3.8.2-0ubuntu2) ...
+Selecting previously unselected package python-pip-whl.
+Preparing to unpack .../60-python-pip-whl_20.0.2-5ubuntu1.11_all.deb ...
+Unpacking python-pip-whl (20.0.2-5ubuntu1.11) ...
+Selecting previously unselected package zlib1g-dev:amd64.
+Preparing to unpack .../61-zlib1g-dev_1%3a1.2.11.dfsg-2ubuntu1.5_amd64.deb ...
+Unpacking zlib1g-dev:amd64 (1:1.2.11.dfsg-2ubuntu1.5) ...
+Selecting previously unselected package python3.8-dev.
+Preparing to unpack .../62-python3.8-dev_3.8.10-0ubuntu1~20.04.18_amd64.deb ...
+Unpacking python3.8-dev (3.8.10-0ubuntu1~20.04.18) ...
+Selecting previously unselected package python3-lib2to3.
+Preparing to unpack .../63-python3-lib2to3_3.8.10-0ubuntu1~20.04_all.deb ...
+Unpacking python3-lib2to3 (3.8.10-0ubuntu1~20.04) ...
+Selecting previously unselected package python3-distutils.
+Preparing to unpack .../64-python3-distutils_3.8.10-0ubuntu1~20.04_all.deb ...
+Unpacking python3-distutils (3.8.10-0ubuntu1~20.04) ...
+Selecting previously unselected package python3-dev.
+Preparing to unpack .../65-python3-dev_3.8.2-0ubuntu2_amd64.deb ...
+Unpacking python3-dev (3.8.2-0ubuntu2) ...
+Selecting previously unselected package python3-setuptools.
+Preparing to unpack .../66-python3-setuptools_45.2.0-1ubuntu0.3_all.deb ...
+Unpacking python3-setuptools (45.2.0-1ubuntu0.3) ...
+Selecting previously unselected package python3-wheel.
+Preparing to unpack .../67-python3-wheel_0.34.2-1ubuntu0.1_all.deb ...
+Unpacking python3-wheel (0.34.2-1ubuntu0.1) ...
+Selecting previously unselected package python3-pip.
+Preparing to unpack .../68-python3-pip_20.0.2-5ubuntu1.11_all.deb ...
+Unpacking python3-pip (20.0.2-5ubuntu1.11) ...
+Setting up libx11-xcb1:amd64 (2:1.6.9-2ubuntu1.6) ...
+Setting up libpciaccess0:amd64 (0.16-0ubuntu1) ...
+Setting up libxau6:amd64 (1:1.0.9-0ubuntu1) ...
+Setting up libkeyutils1:amd64 (1.6-6ubuntu1.1) ...
+Setting up libpsl5:amd64 (0.21.0-1ubuntu1) ...
+Setting up mime-support (3.64ubuntu1) ...
+Setting up wget (1.20.3-1ubuntu2.1) ...
+Setting up libglib2.0-0:amd64 (2.64.6-1~ubuntu20.04.9) ...
+No schema files found: doing nothing.
+Setting up libglvnd0:amd64 (1.3.2-1~ubuntu0.20.04.2) ...
+Setting up libbrotli1:amd64 (1.0.7-6ubuntu0.1) ...
+Setting up libsensors-config (1:3.6.0-2ubuntu1.1) ...
+Setting up libnghttp2-14:amd64 (1.40.0-1ubuntu0.3) ...
+Setting up libkrb5support0:amd64 (1.17-6ubuntu4.11) ...
+Setting up liberror-perl (0.17029-1) ...
+Setting up libexpat1-dev:amd64 (2.2.9-1ubuntu0.8) ...
+Setting up libx11-data (2:1.6.9-2ubuntu1.6) ...
+Setting up librtmp1:amd64 (2.4+20151223.gitfa8646d.1-2build1) ...
+Setting up libsensors5:amd64 (1:3.6.0-2ubuntu1.1) ...
+Setting up libk5crypto3:amd64 (1.17-6ubuntu4.11) ...
+Setting up libglapi-mesa:amd64 (21.2.6-0ubuntu0.1~20.04.2) ...
+Setting up libvulkan1:amd64 (1.2.131.2-1) ...
+Setting up zlib1g-dev:amd64 (1:1.2.11.dfsg-2ubuntu1.5) ...
+Setting up libxshmfence1:amd64 (1.3-1) ...
+Setting up git-man (1:2.25.1-1ubuntu3.14) ...
+Setting up python-pip-whl (20.0.2-5ubuntu1.11) ...
+Setting up libkrb5-3:amd64 (1.17-6ubuntu4.11) ...
+Setting up libmpdec2:amd64 (2.4.2-3) ...
+Setting up libpython3.8-stdlib:amd64 (3.8.10-0ubuntu1~20.04.18) ...
+Setting up python3.8 (3.8.10-0ubuntu1~20.04.18) ...
+Setting up libbsd0:amd64 (0.10.0-1) ...
+Setting up libdrm-common (2.4.107-8ubuntu1~20.04.2) ...
+Setting up libelf1:amd64 (0.176-1.1ubuntu0.1) ...
+Setting up libpython3-stdlib:amd64 (3.8.2-0ubuntu2) ...
+Setting up libxdmcp6:amd64 (1:1.1.3-0ubuntu1) ...
+Setting up libxcb1:amd64 (1.14-2) ...
+Setting up libxcb-xfixes0:amd64 (1.14-2) ...
+Setting up libxcb-glx0:amd64 (1.14-2) ...
+Setting up libedit2:amd64 (3.1-20191231-1) ...
+Setting up python3 (3.8.2-0ubuntu2) ...
+Setting up libxcb-shm0:amd64 (1.14-2) ...
+Setting up python3-wheel (0.34.2-1ubuntu0.1) ...
+Setting up libxcb-present0:amd64 (1.14-2) ...
+Setting up libxcb-sync1:amd64 (1.14-2) ...
+Setting up libpython3.8:amd64 (3.8.10-0ubuntu1~20.04.18) ...
+Setting up libllvm12:amd64 (1:12.0.0-3ubuntu1~20.04.5) ...
+Setting up libgssapi-krb5-2:amd64 (1.17-6ubuntu4.11) ...
+Setting up libssh-4:amd64 (0.9.3-2ubuntu2.5) ...
+Setting up libxcb-dri2-0:amd64 (1.14-2) ...
+Setting up libdrm2:amd64 (2.4.107-8ubuntu1~20.04.2) ...
+Setting up libx11-6:amd64 (2:1.6.9-2ubuntu1.6) ...
+Setting up python3-lib2to3 (3.8.10-0ubuntu1~20.04) ...
+Setting up libdrm-amdgpu1:amd64 (2.4.107-8ubuntu1~20.04.2) ...
+Setting up python3-pkg-resources (45.2.0-1ubuntu0.3) ...
+Setting up python3-distutils (3.8.10-0ubuntu1~20.04) ...
+Setting up libxcb-dri3-0:amd64 (1.14-2) ...
+Setting up libdrm-nouveau2:amd64 (2.4.107-8ubuntu1~20.04.2) ...
+Setting up python3-setuptools (45.2.0-1ubuntu0.3) ...
+Setting up libdrm-radeon1:amd64 (2.4.107-8ubuntu1~20.04.2) ...
+Setting up libdrm-intel1:amd64 (2.4.107-8ubuntu1~20.04.2) ...
+Setting up libgl1-mesa-dri:amd64 (21.2.6-0ubuntu0.1~20.04.2) ...
+Setting up libxext6:amd64 (2:1.3.4-0ubuntu1) ...
+Setting up libcurl3-gnutls:amd64 (7.68.0-1ubuntu2.25) ...
+Setting up libxxf86vm1:amd64 (1:1.1.4-1build1) ...
+Setting up libpython3.8-dev:amd64 (3.8.10-0ubuntu1~20.04.18) ...
+Setting up libxfixes3:amd64 (1:5.0.3-2) ...
+Setting up git (1:2.25.1-1ubuntu3.14) ...
+Setting up python3-pip (20.0.2-5ubuntu1.11) ...
+Setting up python3.8-dev (3.8.10-0ubuntu1~20.04.18) ...
+Setting up libglx-mesa0:amd64 (21.2.6-0ubuntu0.1~20.04.2) ...
+Setting up libpython3-dev:amd64 (3.8.2-0ubuntu2) ...
+Setting up libglx0:amd64 (1.3.2-1~ubuntu0.20.04.2) ...
+Setting up libgl1:amd64 (1.3.2-1~ubuntu0.20.04.2) ...
+Setting up python3-dev (3.8.2-0ubuntu2) ...
+Setting up libgl1-mesa-glx:amd64 (21.2.6-0ubuntu0.1~20.04.2) ...
+Processing triggers for libc-bin (2.31-0ubuntu9.12) ...
+ ---> Removed intermediate container d2c02bd8d9dc
+ ---> 771aec415d84
+Step 5/8 : RUN ln -s /usr/bin/python3 /usr/bin/python
+ ---> Running in bce29b0d82d4
+ ---> Removed intermediate container bce29b0d82d4
+ ---> bb253c3d59df
+Step 6/8 : RUN pip3 install --no-cache-dir --upgrade pip &&     pip3 install --no-cache-dir     torch==1.13.1+cu117     torchvision==0.14.1+cu117     --extra-index-url https://download.pytorch.org/whl/cu117
+ ---> Running in c5f3f7fea42c
+Collecting pip
+  Downloading pip-25.0.1-py3-none-any.whl (1.8 MB)
+Installing collected packages: pip
+  Attempting uninstall: pip
+    Found existing installation: pip 20.0.2
+    Not uninstalling pip at /usr/lib/python3/dist-packages, outside environment /usr
+    Can't uninstall 'pip'. No files were found to uninstall.
+Successfully installed pip-25.0.1
+Looking in indexes: https://pypi.org/simple, https://download.pytorch.org/whl/cu117
+Collecting torch==1.13.1+cu117
+  Downloading https://download-r2.pytorch.org/whl/cu117/torch-1.13.1%2Bcu117-cp38-cp38-linux_x86_64.whl (1801.8 MB)
+Collecting torchvision==0.14.1+cu117
+  Downloading https://download-r2.pytorch.org/whl/cu117/torchvision-0.14.1%2Bcu117-cp38-cp38-linux_x86_64.whl (24.3 MB)
+Collecting typing-extensions
+  Downloading typing_extensions-4.13.2-py3-none-any.whl (45 kB)
+Collecting requests
+  Downloading requests-2.32.4-py3-none-any.whl (64 kB)
+Collecting numpy
+  Downloading numpy-1.24.4-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (17.3 MB)
+Collecting pillow!=8.3.*,>=5.3.0
+  Downloading pillow-10.4.0-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (4.4 MB)
+Collecting certifi>=2017.4.17
+  Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+Collecting idna<4,>=2.5
+  Downloading idna-3.15-py3-none-any.whl (72 kB)
+Collecting urllib3<3,>=1.21.1
+  Downloading urllib3-2.2.3-py3-none-any.whl (126 kB)
+Collecting charset_normalizer<4,>=2
+  Downloading charset_normalizer-3.5.3-cp37-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (234 kB)
+Installing collected packages: typing-extensions, torch, certifi, idna, urllib3, charset-normalizer, requests, numpy, pillow, torchvision
+Successfully installed certifi-2026.11.20 charset-normalizer-3.5.3 idna-3.15 numpy-1.24.4 pillow-10.4.0 requests-2.32.4 torch-1.13.1+cu117 torchvision-0.14.1+cu117 typing-extensions-4.13.2 urllib3-2.2.3
+ ---> Removed intermediate container c5f3f7fea42c
+ ---> da879fb43465
+Step 7/8 : RUN pip3 install --no-cache-dir     numpy     scipy     matplotlib     opencv-python     scikit-image     tqdm     pyyaml     h5py
+ ---> Running in af04b9a18ec1
+Requirement already satisfied: numpy in /usr/local/lib/python3.8/dist-packages (1.24.4)
+Collecting scipy
+  Downloading scipy-1.10.1-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (58 kB)
+Collecting matplotlib
+  Downloading matplotlib-3.7.5-cp38-cp38-manylinux_2_12_x86_64.manylinux2010_x86_64.whl.metadata (5.7 kB)
+Collecting opencv-python
+  Downloading opencv_python-5.1.0.95-cp37-abi3-manylinux_2_28_x86_64.whl.metadata (20 kB)
+Collecting scikit-image
+  Downloading scikit_image-0.21.0-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (14 kB)
+Collecting tqdm
+  Downloading tqdm-4.70.1-py3-none-any.whl.metadata (57 kB)
+Collecting pyyaml
+  Downloading PyYAML-6.0.3-cp38-cp38-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.1 kB)
+Collecting h5py
+  Downloading h5py-3.11.0-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (2.5 kB)
+Collecting contourpy>=1.0.1 (from matplotlib)
+  Downloading contourpy-1.1.1-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (5.9 kB)
+Collecting cycler>=0.10 (from matplotlib)
+  Downloading cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+Collecting fonttools>=4.22.0 (from matplotlib)
+  Downloading fonttools-4.57.0-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (102 kB)
+Collecting kiwisolver>=1.0.1 (from matplotlib)
+  Downloading kiwisolver-1.4.7-cp38-cp38-manylinux_2_5_x86_64.manylinux1_x86_64.whl.metadata (6.3 kB)
+Collecting packaging>=20.0 (from matplotlib)
+  Downloading packaging-26.2-py3-none-any.whl.metadata (3.5 kB)
+Requirement already satisfied: pillow>=6.2.0 in /usr/local/lib/python3.8/dist-packages (from matplotlib) (10.4.0)
+Collecting pyparsing>=2.3.1 (from matplotlib)
+  Downloading pyparsing-3.1.4-py3-none-any.whl.metadata (5.1 kB)
+Collecting python-dateutil>=2.7 (from matplotlib)
+  Downloading python_dateutil-3.0.0-py2.py3-none-any.whl.metadata (8.2 kB)
+Collecting importlib-resources>=3.2.0 (from matplotlib)
+  Downloading importlib_resources-6.4.5-py3-none-any.whl.metadata (4.0 kB)
+Collecting networkx>=2.8 (from scikit-image)
+  Downloading networkx-3.1-py3-none-any.whl.metadata (5.3 kB)
+Collecting imageio>=2.27 (from scikit-image)
+  Downloading imageio-2.35.1-py3-none-any.whl.metadata (4.9 kB)
+Collecting tifffile>=2022.8.12 (from scikit-image)
+  Downloading tifffile-2023.7.10-py3-none-any.whl.metadata (31 kB)
+Collecting PyWavelets>=1.1.1 (from scikit-image)
+  Downloading PyWavelets-1.4.1-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (1.9 kB)
+Collecting lazy_loader>=0.2 (from scikit-image)
+  Downloading lazy_loader-0.4-py3-none-any.whl.metadata (7.6 kB)
+Collecting zipp>=3.1.0 (from importlib-resources>=3.2.0->matplotlib)
+  Downloading zipp-3.20.2-py3-none-any.whl.metadata (3.7 kB)
+Collecting six>=1.6 (from python-dateutil>=2.7->matplotlib)
+  Downloading six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+Collecting tzdata (from python-dateutil>=2.7->matplotlib)
+  Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+Downloading scipy-1.10.1-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (34.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 34.5/34.5 MB 9.0 MB/s eta 0:00:00
+Downloading matplotlib-3.7.5-cp38-cp38-manylinux_2_12_x86_64.manylinux2010_x86_64.whl (9.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.2/9.2 MB 5.7 MB/s eta 0:00:00
+Downloading opencv_python-5.1.0.95-cp37-abi3-manylinux_2_28_x86_64.whl (79.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 79.2/79.2 MB 9.4 MB/s eta 0:00:00
+Downloading scikit_image-0.21.0-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (13.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 13.9/13.9 MB 9.9 MB/s eta 0:00:00
+Downloading tqdm-4.70.1-py3-none-any.whl (80 kB)
+Downloading PyYAML-6.0.3-cp38-cp38-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (806 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 806.0/806.0 kB 12.3 MB/s eta 0:00:00
+Downloading h5py-3.11.0-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (5.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.3/5.3 MB 10.2 MB/s eta 0:00:00
+Downloading contourpy-1.1.1-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (301 kB)
+Downloading cycler-0.12.1-py3-none-any.whl (8.3 kB)
+Downloading fonttools-4.57.0-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (4.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.7/4.7 MB 11.5 MB/s eta 0:00:00
+Downloading imageio-2.35.1-py3-none-any.whl (315 kB)
+Downloading importlib_resources-6.4.5-py3-none-any.whl (36 kB)
+Downloading kiwisolver-1.4.7-cp38-cp38-manylinux_2_5_x86_64.manylinux1_x86_64.whl (1.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.2/1.2 MB 11.6 MB/s eta 0:00:00
+Downloading lazy_loader-0.4-py3-none-any.whl (12 kB)
+Downloading networkx-3.1-py3-none-any.whl (2.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 12.4 MB/s eta 0:00:00
+Downloading packaging-26.2-py3-none-any.whl (100 kB)
+Downloading pyparsing-3.1.4-py3-none-any.whl (104 kB)
+Downloading python_dateutil-3.0.0-py2.py3-none-any.whl (94 kB)
+Downloading PyWavelets-1.4.1-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (6.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.9/6.9 MB 11.5 MB/s eta 0:00:00
+Downloading tifffile-2023.7.10-py3-none-any.whl (220 kB)
+Downloading six-1.17.0-py2.py3-none-any.whl (11 kB)
+Downloading zipp-3.20.2-py3-none-any.whl (9.2 kB)
+Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Installing collected packages: zipp, tzdata, tqdm, tifffile, six, scipy, pyyaml, PyWavelets, pyparsing, packaging, opencv-python, networkx, kiwisolver, imageio, h5py, fonttools, cycler, contourpy, python-dateutil, lazy_loader, importlib-resources, scikit-image, matplotlib
+Successfully installed PyWavelets-1.4.1 contourpy-1.1.1 cycler-0.12.1 fonttools-4.57.0 h5py-3.11.0 imageio-2.35.1 importlib-resources-6.4.5 kiwisolver-1.4.7 lazy_loader-0.4 matplotlib-3.7.5 networkx-3.1 opencv-python-5.1.0.95 packaging-26.2 pyparsing-3.1.4 python-dateutil-3.0.0 pyyaml-6.0.3 scikit-image-0.21.0 scipy-1.10.1 six-1.17.0 tifffile-2023.7.10 tqdm-4.70.1 tzdata-2026.6 zipp-3.20.2
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+ ---> Removed intermediate container af04b9a18ec1
+ ---> 4ae97fd3ac6a
+Step 8/8 : WORKDIR /workspace
+ ---> Running in db46e3d1955a
+ ---> Removed intermediate container db46e3d1955a
+ ---> 2307bfd67380
+
+Successfully built 2307bfd67380
+Successfully tagged 4065_slp-env:latest
+Creating slp_4065 ... done
+student@DESKTOP-KBA1A4F:~/seminor-repo/session08/4065$ ls -la
+total 20
+drwxr-xr-x  3 student student 4096 Dec  3 10:48 .
+drwxr-xr-x  3 student student 4096 Dec  3 10:42 ..
+-rw-r--r--  1 student student 1201 Dec  3 10:45 Dockerfile
+drwxr-xr-x 11 student student 4096 Dec  3 10:43 SLP-Dataset-and-Code
+-rw-r--r--  1 student student  298 Dec  3 11:02 docker-compose.yml
+student@DESKTOP-KBA1A4F:~/seminor-repo/session08/4065$ python main.py --help
+/home/student/.pyenv/versions/3.10.12/bin/python: can't open file '/home/student/seminor-repo/session08/4065/main.py': [Errno 2] No such file or directory
+student@DESKTOP-KBA1A4F:~/seminor-repo/session08/4065$ sudo python main.py --help
+[sudo] password for student:
+sudo: python: command not found
+student@DESKTOP-KBA1A4F:~/seminor-repo/session08/4065$ sudo docker-compose exec slp-env bash
+root@5f44d38cfb86:/workspace# ls
+LICENSE.txt  config  data                    eg_vis_SLP.ipynb  main.py  nets    patches  utils
+README.md    core    eg_SLP_interface.ipynb  imgs              model    opt.py  script
+root@5f44d38cfb86:/workspace# ls -la
+total 196
+drwxr-xr-x 11 1000 1000   4096 Dec  3 01:43 .
+drwxr-xr-x  1 root root   4096 Dec  3 02:32 ..
+-rw-r--r--  1 1000 1000   1122 Dec  3 01:43 LICENSE.txt
+-rw-r--r--  1 1000 1000   9272 Dec  3 01:43 README.md
+drwxr-xr-x  5 1000 1000   4096 Dec  3 01:43 config
+drwxr-xr-x  2 1000 1000   4096 Dec  3 01:43 core
+drwxr-xr-x  2 1000 1000   4096 Dec  3 01:43 data
+-rw-r--r--  1 1000 1000 102858 Dec  3 01:43 eg_SLP_interface.ipynb
+-rw-r--r--  1 1000 1000   2276 Dec  3 01:43 eg_vis_SLP.ipynb
+drwxr-xr-x  2 1000 1000   4096 Dec  3 01:43 imgs
+-rw-r--r--  1 1000 1000  16084 Dec  3 01:43 main.py
+drwxr-xr-x  4 1000 1000   4096 Dec  3 01:43 model
+drwxr-xr-x  2 1000 1000   4096 Dec  3 01:43 nets
+-rw-r--r--  1 1000 1000  11727 Dec  3 01:43 opt.py
+drwxr-xr-x  3 1000 1000   4096 Dec  3 01:43 patches
+drwxr-xr-x  2 1000 1000   4096 Dec  3 01:43 script
+drwxr-xr-x  2 1000 1000   4096 Dec  3 01:43 utils
+root@5f44d38cfb86:/workspace# python main.py --help
+Traceback (most recent call last):
+  File "main.py", line 6, in <module>
+    from data.SLP_FD import SLP_FD
+  File "/workspace/data/SLP_FD.py", line 6, in <module>
+    from utils.utils_ds import *
+  File "/workspace/utils/utils_ds.py", line 16, in <module>
+    from utils.vis import vis_keypoints
+  File "/workspace/utils/vis.py", line 16, in <module>
+    import plotly.graph_objects as go
+ModuleNotFoundError: No module named 'plotly'
+root@5f44d38cfb86:/workspace# ls /data
+ SLP2022   SLP2022.zip  ''$'\343\203\241\343\203\242''.txt'
+root@5f44d38cfb86:/workspace# python main.py --ds_fd /data
+Traceback (most recent call last):
+  File "main.py", line 6, in <module>
+    from data.SLP_FD import SLP_FD
+  File "/workspace/data/SLP_FD.py", line 6, in <module>
+    from utils.utils_ds import *
+  File "/workspace/utils/utils_ds.py", line 16, in <module>
+    from utils.vis import vis_keypoints
+  File "/workspace/utils/vis.py", line 16, in <module>
+    import plotly.graph_objects as go
+ModuleNotFoundError: No module named 'plotly'
+root@5f44d38cfb86:/workspace# ls /data/SLP2022
+SLP
+root@5f44d38cfb86:/workspace# ls /data/SLP2022/SLP
+README.md  danaLab
+root@5f44d38cfb86:/workspace# ls /data/SLP2022/SLP/danaLab
+00001  00003  00005  00007  00009  00011  00013  00015  00017  00019  00021  00023      caliPM_mv.npy     physiqueData.npy
+00002  00004  00006  00008  00010  00012  00014  00016  00018  00020  00022  README.md  physiqueData.csv
+root@5f44d38cfb86:/workspace# MPLBACKEND=Agg python main.py --ds_fd /data/SLP2022/SLP
+Traceback (most recent call last):
+  File "main.py", line 6, in <module>
+    from data.SLP_FD import SLP_FD
+  File "/workspace/data/SLP_FD.py", line 6, in <module>
+    from utils.utils_ds import *
+  File "/workspace/utils/utils_ds.py", line 16, in <module>
+    from utils.vis import vis_keypoints
+  File "/workspace/utils/vis.py", line 16, in <module>
+    import plotly.graph_objects as go
+ModuleNotFoundError: No module named 'plotly'
+root@5f44d38cfb86:/workspace# ls requirements.txt
+ls: cannot access 'requirements.txt': No such file or directory
+root@5f44d38cfb86:/workspace# ^C
+root@5f44d38cfb86:/workspace# pip install plotly
+Collecting plotly
+  Downloading plotly-7.1.0-py3-none-any.whl.metadata (8.8 kB)
+Collecting narwhals>=1.15.1 (from plotly)
+  Downloading narwhals-1.42.1-py3-none-any.whl.metadata (11 kB)
+Requirement already satisfied: packaging in /usr/local/lib/python3.8/dist-packages (from plotly) (26.2)
+Downloading plotly-7.1.0-py3-none-any.whl (9.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.7/9.7 MB 684.0 kB/s eta 0:00:00
+Downloading narwhals-1.42.1-py3-none-any.whl (359 kB)
+Installing collected packages: narwhals, plotly
+Successfully installed narwhals-1.42.1 plotly-7.1.0
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+root@5f44d38cfb86:/workspace# MPLBACKEND=Agg python main.py --ds_fd /data/SLP2022/SLP
+Traceback (most recent call last):
+  File "main.py", line 10, in <module>
+    import opt
+  File "/workspace/opt.py", line 6, in <module>
+    import configargparse
+ModuleNotFoundError: No module named 'configargparse'
+root@5f44d38cfb86:/workspace# pip install configargparse pandas seaborn pillow imageio tensorboardX
+Collecting configargparse
+  Downloading configargparse-1.10.2-py3-none-any.whl.metadata (25 kB)
+Collecting pandas
+  Downloading pandas-2.0.3-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (18 kB)
+Collecting seaborn
+  Downloading seaborn-0.13.2-py3-none-any.whl.metadata (5.4 kB)
+Requirement already satisfied: pillow in /usr/local/lib/python3.8/dist-packages (10.4.0)
+Requirement already satisfied: imageio in /usr/local/lib/python3.8/dist-packages (2.35.1)
+Collecting tensorboardX
+  Downloading tensorboardX-2.6.2.2-py2.py3-none-any.whl.metadata (5.8 kB)
+Requirement already satisfied: python-dateutil>=2.8.2 in /usr/local/lib/python3.8/dist-packages (from pandas) (3.0.0)
+Collecting pytz>=2020.1 (from pandas)
+  Downloading pytz-2026.6-py2.py3-none-any.whl.metadata (22 kB)
+Requirement already satisfied: tzdata>=2022.1 in /usr/local/lib/python3.8/dist-packages (from pandas) (2026.6)
+Requirement already satisfied: numpy>=1.20.3 in /usr/local/lib/python3.8/dist-packages (from pandas) (1.24.4)
+Requirement already satisfied: matplotlib!=3.6.1,>=3.4 in /usr/local/lib/python3.8/dist-packages (from seaborn) (3.7.5)
+Requirement already satisfied: packaging in /usr/local/lib/python3.8/dist-packages (from tensorboardX) (26.2)
+Collecting protobuf>=3.20 (from tensorboardX)
+  Downloading protobuf-5.29.6-cp38-abi3-manylinux2014_x86_64.whl.metadata (592 bytes)
+Requirement already satisfied: contourpy>=1.0.1 in /usr/local/lib/python3.8/dist-packages (from matplotlib!=3.6.1,>=3.4->seaborn) (1.1.1)
+Requirement already satisfied: cycler>=0.10 in /usr/local/lib/python3.8/dist-packages (from matplotlib!=3.6.1,>=3.4->seaborn) (0.12.1)
+Requirement already satisfied: fonttools>=4.22.0 in /usr/local/lib/python3.8/dist-packages (from matplotlib!=3.6.1,>=3.4->seaborn) (4.57.0)
+Requirement already satisfied: kiwisolver>=1.0.1 in /usr/local/lib/python3.8/dist-packages (from matplotlib!=3.6.1,>=3.4->seaborn) (1.4.7)
+Requirement already satisfied: pyparsing>=2.3.1 in /usr/local/lib/python3.8/dist-packages (from matplotlib!=3.6.1,>=3.4->seaborn) (3.1.4)
+Requirement already satisfied: importlib-resources>=3.2.0 in /usr/local/lib/python3.8/dist-packages (from matplotlib!=3.6.1,>=3.4->seaborn) (6.4.5)
+Requirement already satisfied: six>=1.6 in /usr/local/lib/python3.8/dist-packages (from python-dateutil>=2.8.2->pandas) (1.17.0)
+Requirement already satisfied: zipp>=3.1.0 in /usr/local/lib/python3.8/dist-packages (from importlib-resources>=3.2.0->matplotlib!=3.6.1,>=3.4->seaborn) (3.20.2)
+Downloading configargparse-1.10.2-py3-none-any.whl (49 kB)
+Downloading pandas-2.0.3-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (12.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.4/12.4 MB 9.2 MB/s eta 0:00:00
+Downloading seaborn-0.13.2-py3-none-any.whl (294 kB)
+Downloading tensorboardX-2.6.2.2-py2.py3-none-any.whl (101 kB)
+Downloading protobuf-5.29.6-cp38-abi3-manylinux2014_x86_64.whl (320 kB)
+Downloading pytz-2026.6-py2.py3-none-any.whl (506 kB)
+Installing collected packages: pytz, protobuf, configargparse, tensorboardX, pandas, seaborn
+Successfully installed configargparse-1.10.2 pandas-2.0.3 protobuf-5.29.6 pytz-2026.6 seaborn-0.13.2 tensorboardX-2.6.2.2
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+root@5f44d38cfb86:/workspace# grep -rnE "^(import|from) " *.py data/*.py utils/*.py
+main.py:5:from data.SLP_RD import SLP_RD
+main.py:6:from data.SLP_FD import SLP_FD
+main.py:7:import utils.vis as vis
+main.py:8:import utils.utils as ut
+main.py:9:import numpy as np
+main.py:10:import opt
+main.py:11:import cv2
+main.py:12:import torch
+main.py:13:import json
+main.py:14:from os import path
+main.py:15:import os
+main.py:16:from utils.logger import Colorlogger
+main.py:17:from utils.utils_tch import get_model_summary
+main.py:18:from core.loss import JointsMSELoss
+main.py:19:from torch.utils.data import DataLoader
+main.py:20:from torch.optim import Adam
+main.py:21:import time
+main.py:22:from utils.utils_ds import accuracy, flip_back
+main.py:23:from utils.visualizer import Visualizer
+opt.py:4:import os
+opt.py:5:import os.path as osp
+opt.py:6:import configargparse
+opt.py:7:import utils.utils as ut
+data/SLP_FD.py:4:import utils.utils as ut
+data/SLP_FD.py:5:from data.SLP_RD import uni_mod
+data/SLP_FD.py:6:from utils.utils_ds import *
+data/SLP_FD.py:7:from os import path
+data/SLP_FD.py:8:from utils import vis
+data/SLP_RD.py:8:import utils.utils as ut
+data/SLP_RD.py:9:import utils.utils_PM as ut_p
+data/SLP_RD.py:10:import numpy as np
+data/SLP_RD.py:11:import os
+data/SLP_RD.py:12:import os.path as path
+data/SLP_RD.py:13:import scipy.io as sio
+data/SLP_RD.py:14:import cv2
+data/SLP_RD.py:15:from skimage import io
+data/SLP_RD.py:16:from tqdm import tqdm
+utils/get_data.py:1:from __future__ import print_function
+utils/get_data.py:2:import os
+utils/get_data.py:3:import tarfile
+utils/get_data.py:4:import requests
+utils/get_data.py:5:from warnings import warn
+utils/get_data.py:6:from zipfile import ZipFile
+utils/get_data.py:7:from bs4 import BeautifulSoup
+utils/get_data.py:8:from os.path import abspath, isdir, join, basename
+utils/html.py:1:import dominate
+utils/html.py:2:from dominate.tags import meta, h3, table, tr, td, p, a, img, br
+utils/html.py:3:import os
+utils/image_pool.py:1:import random
+utils/image_pool.py:2:import torch
+utils/logger.py:1:import logging
+utils/logger.py:2:import os
+utils/transforms.py:7:from __future__ import absolute_import
+utils/transforms.py:8:from __future__ import division
+utils/transforms.py:9:from __future__ import print_function
+utils/transforms.py:11:import numpy as np
+utils/transforms.py:12:import cv2
+utils/utils.py:2:from __future__ import print_function
+utils/utils.py:3:import torch
+utils/utils.py:4:import numpy as np
+utils/utils.py:5:from PIL import Image
+utils/utils.py:6:import os
+utils/utils.py:7:import re
+utils/utils.py:8:import sys
+utils/utils.py:9:import numpy as np
+utils/utils.py:10:from PIL import Image
+utils/utils.py:11:import os.path as osp
+utils/utils.py:12:import cv2
+utils/utils.py:13:import matplotlib.pyplot as plt
+utils/utils.py:14:from skimage import io, transform, img_as_ubyte
+utils/utils.py:15:import math
+utils/utils.py:16:import random
+utils/utils.py:17:import time
+utils/utils_PM.py:2:import os
+utils/utils_PM.py:3:import numpy as np
+utils/utils_PM.py:4:from skimage import io
+utils/utils_PM.py:5:from skimage import transform
+utils/utils_PM.py:6:import math
+utils/utils_PM.py:7:from math import cos, sin
+utils/utils_PM.py:8:import matplotlib
+utils/utils_PM.py:9:import matplotlib.pyplot as plt
+utils/utils_PM.py:10:import warnings
+utils/utils_ds.py:4:from __future__ import absolute_import
+utils/utils_ds.py:5:from __future__ import division
+utils/utils_ds.py:6:from __future__ import print_function
+utils/utils_ds.py:8:import numpy as np
+utils/utils_ds.py:9:import cv2
+utils/utils_ds.py:10:import random
+utils/utils_ds.py:11:import time
+utils/utils_ds.py:12:import torch
+utils/utils_ds.py:13:import copy
+utils/utils_ds.py:14:import math
+utils/utils_ds.py:15:from torch.utils.data.dataset import Dataset
+utils/utils_ds.py:16:from utils.vis import vis_keypoints
+utils/utils_ds.py:18:from math import floor
+utils/utils_ds.py:19:from torch.utils.data import DataLoader
+utils/utils_ds.py:20:import torchvision.transforms as transforms
+utils/utils_ds.py:22:import math
+utils/utils_ds.py:23:import numpy as np
+utils/utils_ds.py:25:from utils.transforms import transform_preds
+utils/utils_tch.py:5:from __future__ import absolute_import
+utils/utils_tch.py:6:from __future__ import division
+utils/utils_tch.py:7:from __future__ import print_function
+utils/utils_tch.py:9:import os
+utils/utils_tch.py:10:import logging
+utils/utils_tch.py:11:import time
+utils/utils_tch.py:12:from collections import namedtuple
+utils/utils_tch.py:13:from pathlib import Path
+utils/utils_tch.py:15:import torch
+utils/utils_tch.py:16:import torch.optim as optim
+utils/utils_tch.py:17:import torch.nn as nn
+utils/vis.py:4:import os
+utils/vis.py:5:import os.path as osp
+utils/vis.py:6:import cv2
+utils/vis.py:7:import numpy as np
+utils/vis.py:8:import matplotlib.pyplot as plt
+utils/vis.py:9:import sys
+utils/vis.py:10:import ntpath
+utils/vis.py:11:from subprocess import Popen, PIPE
+utils/vis.py:12:from skimage.transform import resize  # misc deprecated e
+utils/vis.py:13:from skimage import io, transform, img_as_ubyte
+utils/vis.py:14:from .utils import make_folder
+utils/vis.py:15:from . import utils as utils_tool
+utils/vis.py:16:import plotly.graph_objects as go
+utils/visualizer.py:1:import numpy as np
+utils/visualizer.py:2:import os
+utils/visualizer.py:3:import sys
+utils/visualizer.py:4:import ntpath
+utils/visualizer.py:5:import time
+utils/visualizer.py:6:from . import utils, html, utils_PM
+utils/visualizer.py:7:from subprocess import Popen, PIPE
+utils/visualizer.py:9:import os.path as osp
+utils/visualizer.py:10:from cv2 import resize
+root@5f44d38cfb86:/workspace# MPLBACKEND=Agg python main.py --ds_fd /data/SLP2022/SLP
+Traceback (most recent call last):
+  File "main.py", line 23, in <module>
+    from utils.visualizer import Visualizer
+  File "/workspace/utils/visualizer.py", line 6, in <module>
+    from . import utils, html, utils_PM
+  File "/workspace/utils/html.py", line 1, in <module>
+    import dominate
+ModuleNotFoundError: No module named 'dominate'
+root@5f44d38cfb86:/workspace# pip install dominate visdom
+Collecting dominate
+  Downloading dominate-2.9.1-py2.py3-none-any.whl.metadata (13 kB)
+Collecting visdom
+  Downloading visdom-0.2.4.tar.gz (1.4 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.4/1.4 MB 6.8 MB/s eta 0:00:00
+  Preparing metadata (setup.py) ... done
+Collecting jsonpatch (from visdom)
+  Downloading jsonpatch-1.33-py2.py3-none-any.whl.metadata (3.0 kB)
+Requirement already satisfied: networkx in /usr/local/lib/python3.8/dist-packages (from visdom) (3.1)
+Requirement already satisfied: numpy>=1.8 in /usr/local/lib/python3.8/dist-packages (from visdom) (1.24.4)
+Requirement already satisfied: pillow in /usr/local/lib/python3.8/dist-packages (from visdom) (10.4.0)
+Requirement already satisfied: requests in /usr/local/lib/python3.8/dist-packages (from visdom) (2.32.4)
+Requirement already satisfied: scipy in /usr/local/lib/python3.8/dist-packages (from visdom) (1.10.1)
+Requirement already satisfied: six in /usr/local/lib/python3.8/dist-packages (from visdom) (1.17.0)
+Collecting tornado (from visdom)
+  Downloading tornado-6.4.2-cp38-abi3-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (2.5 kB)
+Collecting websocket-client (from visdom)
+  Downloading websocket_client-1.8.0-py3-none-any.whl.metadata (8.0 kB)
+Collecting jsonpointer>=1.9 (from jsonpatch->visdom)
+  Downloading jsonpointer-3.0.0-py2.py3-none-any.whl.metadata (2.3 kB)
+Requirement already satisfied: charset_normalizer<4,>=2 in /usr/local/lib/python3.8/dist-packages (from requests->visdom) (3.5.3)
+Requirement already satisfied: idna<4,>=2.5 in /usr/local/lib/python3.8/dist-packages (from requests->visdom) (3.15)
+Requirement already satisfied: urllib3<3,>=1.21.1 in /usr/local/lib/python3.8/dist-packages (from requests->visdom) (2.2.3)
+Requirement already satisfied: certifi>=2017.4.17 in /usr/local/lib/python3.8/dist-packages (from requests->visdom) (2026.11.20)
+Downloading dominate-2.9.1-py2.py3-none-any.whl (29 kB)
+Downloading jsonpatch-1.33-py2.py3-none-any.whl (12 kB)
+Downloading tornado-6.4.2-cp38-abi3-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl (437 kB)
+Downloading websocket_client-1.8.0-py3-none-any.whl (58 kB)
+Downloading jsonpointer-3.0.0-py2.py3-none-any.whl (7.6 kB)
+Building wheels for collected packages: visdom
+  Building wheel for visdom (setup.py) ... done
+  Created wheel for visdom: filename=visdom-0.2.4-py3-none-any.whl size=1408188 sha256=589f62ea691f49de16f626b420afcfc65b1b217a0b3c7830c8ba35ab88bedd39
+  Stored in directory: /root/.cache/pip/wheels/fb/b1/fc/b05c2c1930a412f01bd07dacaeb5fd8cc4bcccf71c835b0281
+Successfully built visdom
+Installing collected packages: websocket-client, tornado, jsonpointer, dominate, jsonpatch, visdom
+Successfully installed dominate-2.9.1 jsonpatch-1.33 jsonpointer-3.0.0 tornado-6.4.2 visdom-0.2.4 websocket-client-1.8.0
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+root@5f44d38cfb86:/workspace# MPLBACKEND=Agg python main.py --ds_fd /data/SLP2022/SLP
+/workspace/model/HRpose.py:492: SyntaxWarning: "is" with a literal. Did you mean "=="?
+  or self.pretrained_layers[0] is '*':
+Traceback (most recent call last):
+  File "main.py", line 31, in <module>
+    exec('from model.{} import get_pose_net'.format(opts.model))  # pose net in
+  File "<string>", line 1, in <module>
+  File "/workspace/model/HRpose.py", line 17, in <module>
+    from .config_HRP import cfg  # a CN instance
+  File "/workspace/model/config_HRP/__init__.py", line 7, in <module>
+    from .default import _C as cfg
+  File "/workspace/model/config_HRP/default.py", line 14, in <module>
+    from yacs.config import CfgNode as CN
+ModuleNotFoundError: No module named 'yacs'
+root@5f44d38cfb86:/workspace# pip install yacs easydict pycocotools json_tricks
+Collecting yacs
+  Downloading yacs-0.1.8-py3-none-any.whl.metadata (639 bytes)
+Collecting easydict
+  Downloading easydict-1.15-py3-none-any.whl.metadata (2.9 kB)
+Collecting pycocotools
+  Downloading pycocotools-2.0.7-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (1.1 kB)
+Collecting json_tricks
+  Downloading json_tricks-3.17.3-py2.py3-none-any.whl.metadata (16 kB)
+Requirement already satisfied: PyYAML in /usr/local/lib/python3.8/dist-packages (from yacs) (6.0.3)
+Requirement already satisfied: matplotlib>=2.1.0 in /usr/local/lib/python3.8/dist-packages (from pycocotools) (3.7.5)
+Requirement already satisfied: numpy in /usr/local/lib/python3.8/dist-packages (from pycocotools) (1.24.4)
+Requirement already satisfied: contourpy>=1.0.1 in /usr/local/lib/python3.8/dist-packages (from matplotlib>=2.1.0->pycocotools) (1.1.1)
+Requirement already satisfied: cycler>=0.10 in /usr/local/lib/python3.8/dist-packages (from matplotlib>=2.1.0->pycocotools) (0.12.1)
+Requirement already satisfied: fonttools>=4.22.0 in /usr/local/lib/python3.8/dist-packages (from matplotlib>=2.1.0->pycocotools) (4.57.0)
+Requirement already satisfied: kiwisolver>=1.0.1 in /usr/local/lib/python3.8/dist-packages (from matplotlib>=2.1.0->pycocotools) (1.4.7)
+Requirement already satisfied: packaging>=20.0 in /usr/local/lib/python3.8/dist-packages (from matplotlib>=2.1.0->pycocotools) (26.2)
+Requirement already satisfied: pillow>=6.2.0 in /usr/local/lib/python3.8/dist-packages (from matplotlib>=2.1.0->pycocotools) (10.4.0)
+Requirement already satisfied: pyparsing>=2.3.1 in /usr/local/lib/python3.8/dist-packages (from matplotlib>=2.1.0->pycocotools) (3.1.4)
+Requirement already satisfied: python-dateutil>=2.7 in /usr/local/lib/python3.8/dist-packages (from matplotlib>=2.1.0->pycocotools) (3.0.0)
+Requirement already satisfied: importlib-resources>=3.2.0 in /usr/local/lib/python3.8/dist-packages (from matplotlib>=2.1.0->pycocotools) (6.4.5)
+Requirement already satisfied: zipp>=3.1.0 in /usr/local/lib/python3.8/dist-packages (from importlib-resources>=3.2.0->matplotlib>=2.1.0->pycocotools) (3.20.2)
+Requirement already satisfied: six>=1.6 in /usr/local/lib/python3.8/dist-packages (from python-dateutil>=2.7->matplotlib>=2.1.0->pycocotools) (1.17.0)
+Requirement already satisfied: tzdata in /usr/local/lib/python3.8/dist-packages (from python-dateutil>=2.7->matplotlib>=2.1.0->pycocotools) (2026.6)
+Downloading yacs-0.1.8-py3-none-any.whl (14 kB)
+Downloading easydict-1.15-py3-none-any.whl (7.0 kB)
+Downloading pycocotools-2.0.7-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (439 kB)
+Downloading json_tricks-3.17.3-py2.py3-none-any.whl (27 kB)
+Installing collected packages: json_tricks, easydict, yacs, pycocotools
+Successfully installed easydict-1.15 json_tricks-3.17.3 pycocotools-2.0.7 yacs-0.1.8
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+root@5f44d38cfb86:/workspace# MPLBACKEND=Agg python main.py --ds_fd /data/SLP2022/SLP
+----------------- Options ---------------
+                   SLP_fd: /data/SLP2022/SLP/SLP/danaLab
+                  SLP_set: danaLab
+               batch_size: 60
+          batch_size_pGPU: 60
+            bbox_3d_shape: (2000, 2000, 2000)
+                bone_type: A2J
+                 clipMode: 01
+                   cov_li: ['uncover', 'cover1', 'cover2']
+                depth_dim: 64
+              display_env: main
+               display_id: -1
+            display_ncols: 3
+             display_port: 8097
+           display_server: http://localhost
+          display_winsize: 256
+                    ds_fd: /data/SLP2022/SLP
+                end_epoch: 100
+               epoch_step: -1
+                  exp_dir: /workspace/output/SLP_IR_u12_HRpose_ts1
+                 fc_depth: 50.0
+                  gpu_ids: [0]
+                   if_adj: y
+                    if_bb: False
+             if_finalTest: n
+              if_flipTest: True
+              if_gtRtTest: y
+             if_loadPreds: n
+                if_pinMem: True
+                  if_test: False
+             if_test_ckpt: n
+                ifb_debug: False
+                init_type: xavier
+                 input_nc: 1
+              input_shape: (256, 256)
+                  log_dir: /workspace/output/SLP_IR_u12_HRpose_ts1/log
+                       lr: 0.001
+             lr_dec_epoch: [70, 90]
+            lr_dec_factor: 0.1
+                lr_policy: multi_step
+                  mod_src: ['IR']
+                    model: HRpose
+                modelConf: config/HRpose.conf
+                model_dir: /workspace/output/SLP_IR_u12_HRpose_ts1/model_dump
+               n_layers_D: 3
+                 n_thread: 10
+                     name: SLP_IR_u12_HRpose_ts1
+                   net_BB: res50
+                   nmTest: SLP-danaLab_exp
+                  no_html: False
+                 num_gpus: 1
+                optimizer: adam
+                  out_shp: [64, 64, -1]
+               output_dir: /workspace/output
+               pixel_mean: (0.485, 0.456, 0.406)
+                pixel_std: (0.229, 0.224, 0.225)
+                     prep: jt_hm
+               print_freq: 10
+                  rst_dir: /workspace/output/SLP_IR_u12_HRpose_ts1/result
+                save_step: 1
+              start_epoch: -1
+          suffix_exp_test: exp
+         suffix_exp_train: ts1
+          suffix_ptn_test: {testset}-{SLP_set}
+         suffix_ptn_train: {model}
+               svVis_step: 1
+                   sz_pch: (256, 256)
+                  testImg: None
+                 testIter: -1
+                 test_par: test
+                  testset: SLP
+                trainIter: -1
+                 trainset: ['SLP']
+         update_html_freq: 10
+              use_gt_info: True
+                 use_html: False
+                  vis_dir: /workspace/output/SLP_IR_u12_HRpose_ts1/vis/test
+             vis_test_dir: /workspace/output/SLP_IR_u12_HRpose_ts1/vis/test/SLP_danaLab
+                  web_dir: /workspace/output/SLP_IR_u12_HRpose_ts1/web
+              yn_flipTest: y
+----------------- End -------------------
+Traceback (most recent call last):
+  File "main.py", line 447, in <module>
+    main()
+  File "main.py", line 324, in main
+    SLP_rd_train = SLP_RD(opts, phase='train')  # all test result
+  File "/workspace/data/SLP_RD.py", line 185, in __init__
+    self.dct_li_PTr = genPTr_dict(idxs_subj_all, ['RGB', 'IR', 'depth', 'PM'], dsFd)
+  File "/workspace/data/SLP_RD.py", line 75, in genPTr_dict
+    PTr = np.load(pth_PTr)
+  File "/usr/local/lib/python3.8/dist-packages/numpy/lib/npyio.py", line 405, in load
+    fid = stack.enter_context(open(os_fspath(file), "rb"))
+FileNotFoundError: [Errno 2] No such file or directory: '/data/SLP2022/SLP/SLP/danaLab/00001/align_PTr_RGB.npy'
+root@5f44d38cfb86:/workspace# ls /data/SLP2022/SLP
+README.md  danaLab
+root@5f44d38cfb86:/workspace# MPLBACKEND=Agg python main.py --ds_fd /data/SLP2022
+----------------- Options ---------------
+                   SLP_fd: /data/SLP2022/SLP/danaLab
+                  SLP_set: danaLab
+               batch_size: 60
+          batch_size_pGPU: 60
+            bbox_3d_shape: (2000, 2000, 2000)
+                bone_type: A2J
+                 clipMode: 01
+                   cov_li: ['uncover', 'cover1', 'cover2']
+                depth_dim: 64
+              display_env: main
+               display_id: -1
+            display_ncols: 3
+             display_port: 8097
+           display_server: http://localhost
+          display_winsize: 256
+                    ds_fd: /data/SLP2022
+                end_epoch: 100
+               epoch_step: -1
+                  exp_dir: /workspace/output/SLP_IR_u12_HRpose_ts1
+                 fc_depth: 50.0
+                  gpu_ids: [0]
+                   if_adj: y
+                    if_bb: False
+             if_finalTest: n
+              if_flipTest: True
+              if_gtRtTest: y
+             if_loadPreds: n
+                if_pinMem: True
+                  if_test: False
+             if_test_ckpt: n
+                ifb_debug: False
+                init_type: xavier
+                 input_nc: 1
+              input_shape: (256, 256)
+                  log_dir: /workspace/output/SLP_IR_u12_HRpose_ts1/log
+                       lr: 0.001
+             lr_dec_epoch: [70, 90]
+            lr_dec_factor: 0.1
+                lr_policy: multi_step
+                  mod_src: ['IR']
+                    model: HRpose
+                modelConf: config/HRpose.conf
+                model_dir: /workspace/output/SLP_IR_u12_HRpose_ts1/model_dump
+               n_layers_D: 3
+                 n_thread: 10
+                     name: SLP_IR_u12_HRpose_ts1
+                   net_BB: res50
+                   nmTest: SLP-danaLab_exp
+                  no_html: False
+                 num_gpus: 1
+                optimizer: adam
+                  out_shp: [64, 64, -1]
+               output_dir: /workspace/output
+               pixel_mean: (0.485, 0.456, 0.406)
+                pixel_std: (0.229, 0.224, 0.225)
+                     prep: jt_hm
+               print_freq: 10
+                  rst_dir: /workspace/output/SLP_IR_u12_HRpose_ts1/result
+                save_step: 1
+              start_epoch: -1
+          suffix_exp_test: exp
+         suffix_exp_train: ts1
+          suffix_ptn_test: {testset}-{SLP_set}
+         suffix_ptn_train: {model}
+               svVis_step: 1
+                   sz_pch: (256, 256)
+                  testImg: None
+                 testIter: -1
+                 test_par: test
+                  testset: SLP
+                trainIter: -1
+                 trainset: ['SLP']
+         update_html_freq: 10
+              use_gt_info: True
+                 use_html: False
+                  vis_dir: /workspace/output/SLP_IR_u12_HRpose_ts1/vis/test
+             vis_test_dir: /workspace/output/SLP_IR_u12_HRpose_ts1/vis/test/SLP_danaLab
+                  web_dir: /workspace/output/SLP_IR_u12_HRpose_ts1/web
+              yn_flipTest: y
+----------------- End -------------------
+Traceback (most recent call last):
+  File "main.py", line 447, in <module>
+    main()
+  File "main.py", line 324, in main
+    SLP_rd_train = SLP_RD(opts, phase='train')  # all test result
+  File "/workspace/data/SLP_RD.py", line 185, in __init__
+    self.dct_li_PTr = genPTr_dict(idxs_subj_all, ['RGB', 'IR', 'depth', 'PM'], dsFd)
+  File "/workspace/data/SLP_RD.py", line 75, in genPTr_dict
+    PTr = np.load(pth_PTr)
+  File "/usr/local/lib/python3.8/dist-packages/numpy/lib/npyio.py", line 405, in load
+    fid = stack.enter_context(open(os_fspath(file), "rb"))
+FileNotFoundError: [Errno 2] No such file or directory: '/data/SLP2022/SLP/danaLab/00024/align_PTr_RGB.npy'
+root@5f44d38cfb86:/workspace# ls /data/SLP2022/SLP/danaLab
+00001  00003  00005  00007  00009  00011  00013  00015  00017  00019  00021  00023      caliPM_mv.npy     physiqueData.npy
+00002  00004  00006  00008  00010  00012  00014  00016  00018  00020  00022  README.md  physiqueData.csv
+root@5f44d38cfb86:/workspace# ls /data/SLP2022/SLP
+README.md  danaLab
+root@5f44d38cfb86:/workspace# ls /data/SLP2022
+SLP
+root@5f44d38cfb86:/workspace# exit
+exit
+student@DESKTOP-KBA1A4F:~/seminor-repo/session08/4065$ ls /mnt/g/SLP
+README.md  danaLab  simLab
+student@DESKTOP-KBA1A4F:~/seminor-repo/session08/4065$ cat << 'EOF' > docker-compose.yml
+
+services:
+  slp> version: '2.3'
+> services:
+>   slp-env:
+>     build: .
+>     container_name: slp_4065
+>     runtime: nvidia
+>     environment:
+>       - NVIDIA_VISIBLE_DEVICES=all
+>     volumes:
+>       - ./SLP-Dataset-and-Code:/workspace
+>       - "/mnt/g/SLP:/data:ro"
+>     shm_size: '8gb'
+>     tty: true
+>     stdin_open: true
+> EOF
+student@DESKTOP-KBA1A4F:~/seminor-repo/session08/4065$ docker-compose up -d
+ bashERROR: Couldn't connect to Docker daemon at http+docker://localhost - is it running?
+
+If it's at a non-standard location, specify the URL with the DOCKER_HOST environment variable.
+student@DESKTOP-KBA1A4F:~/seminor-repo/session08/4065$ docker-compose exec slp-env bashdocker-compose up -d
+ose exec slp-env bashERROR: Couldn't connect to Docker daemon at http+docker://localhost - is it running?
+
+If it's at a non-standard location, specify the URL with the DOCKER_HOST environment variable.
+student@DESKTOP-KBA1A4F:~/seminor-repo/session08/4065$ docker-compose up -d
+ose exec slp-env bashERROR: Couldn't connect to Docker daemon at http+docker://localhost - is it running?
+
+If it's at a non-standard location, specify the URL with the DOCKER_HOST environment variable.
+student@DESKTOP-KBA1A4F:~/seminor-repo/session08/4065$ sudo docker-compose up -d
+[sudo] password for student:
+Recreating slp_4065 ... done
+student@DESKTOP-KBA1A4F:~/seminor-repo/session08/4065$ sudodocker-compose exec slp-env bashdocker-compose up -d
+sudodocker-compose: command not found
+student@DESKTOP-KBA1A4F:~/seminor-repo/session08/4065$ sudo docker-compose exec slp-env bashdocker-compose up -d
+OCI runtime exec failed: exec failed: unable to start container process: exec: "bashdocker-compose": executable file not found in $PATH: unknown
+student@DESKTOP-KBA1A4F:~/seminor-repo/session08/4065$ docker-compose exec slp-env bashdocker-compose up -d
+ERROR: Couldn't connect to Docker daemon at http+docker://localhost - is it running?
+
+If it's at a non-standard location, specify the URL with the DOCKER_HOST environment variable.
+student@DESKTOP-KBA1A4F:~/seminor-repo/session08/4065$ sudo docker-compose exec slp-env bashdocker-compose up -d
+OCI runtime exec failed: exec failed: unable to start container process: exec: "bashdocker-compose": executable file not found in $PATH: unknown
+student@DESKTOP-KBA1A4F:~/seminor-repo/session08/4065$ sudo docker-compose exec slp-env bash
+root@826dba32cf18:/workspace# ls /data
+README.md  danaLab  simLab
+root@826dba32cf18:/workspace# MPLBACKEND=Agg python main.py --ds_fd /data
+Traceback (most recent call last):
+  File "main.py", line 6, in <module>
+    from data.SLP_FD import SLP_FD
+  File "/workspace/data/SLP_FD.py", line 6, in <module>
+    from utils.utils_ds import *
+  File "/workspace/utils/utils_ds.py", line 16, in <module>
+    from utils.vis import vis_keypoints
+  File "/workspace/utils/vis.py", line 16, in <module>
+    import plotly.graph_objects as go
+ModuleNotFoundError: No module named 'plotly'
+root@826dba32cf18:/workspace#
