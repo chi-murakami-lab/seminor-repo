@@ -93,7 +93,7 @@
 - 実行方法
 
 ### 調査結果
-#### データセットの概要（https://github.com/ostadabbas/SLP-Dataset-and-Code）
+#### データセットの概要
 - ベットに横たわっている人の姿勢推定および行動モニタリング研究のための大規模なマルチモーダルデータセット<sup>[1]</sup>
 
 - 4種のモダリティの同時計測<sup>[1]</sup>（マルチモーダル）
@@ -116,13 +116,13 @@
     - danaLab：一般的な家庭の寝室を模した環境
     - simLab：実際の病院の病室環境で収録されたセット
 
-#### データセットの利用方法(https://github.com/ostadabbas/SLP-Dataset-and-Code?tab=readme-ov-file#setup)
+#### データセットの利用方法
 1. ノースイースタン大学ACLabのSLPプロジェクトページからダウンロード<sup>[3]</sup>
 2. 環境構築（リポジトリのクローン・pythonライブラリのインストール・パスの設定）
 3. モデルの学習とテストの実行
 4. 出力結果の確認
 
-#### プロジェクトの概要 (https://github.com/ostadabbas/SLP-Dataset-and-Code?tab=readme-ov-file#to-use)
+#### プロジェクトの概要 
 - 布団をかぶっていて体が見えない、部屋が暗いといった悪条件下での姿勢推定を実現するためのプロジェクト
 
 - マルチモーダルデータの読み込み
@@ -134,11 +134,11 @@
 
 - 2D姿勢推定の学習<sup>[4]</sup>
 
-#### プロジェクトの利用方法 (https://github.com/ostadabbas/SLP-Dataset-and-Code?tab=readme-ov-file#to-use)
+#### プロジェクトの利用方法 
 1. リポジトリのディレクトリ構造と役割の把握
 2. 事前学習済みモデルで推論・学習を行う<sup>[4]</sup>
 
-#### プログラムの概要 (https://github.com/ostadabbas/SLP-Dataset-and-Code)
+#### プログラムの概要 
 - main.py：モデルの構築と学習・学習・評価<sup>[1]</sup>
 - opt.py：引数をプログラムで扱いやすい形に変換・派生パラメータの自動計算・ディレクトリの生成と保存
 
