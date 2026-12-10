@@ -2,6 +2,7 @@ services:
   slp-app:
     build: .
     container_name: slp_4069
+    user: "1000:1000"
     deploy:
       resources:
         reservations:
@@ -13,13 +14,10 @@ services:
     volumes:
       - ./SLP-Dataset-and-Code:/workspace/SLP
       - /mnt/e/SLP:/data/SLP:ro
-    # --ds_fd を /data に変更（プログラム側で /SLP/danaLab が自動連結される）
     command: >
       python main.py
       --ds_fd /data
       --SLP_set danaLab
       --mod_src IR
-      --batch_size_pGPU 8
-      --end_epoch 2
-      --trainIter 2
-      --testIter 2
+      --batch_size_pGPU 32
+      --end_epoch 100
