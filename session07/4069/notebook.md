@@ -94,35 +94,35 @@
 
 ### 調査結果
 #### データセットの概要
-- ベットに横たわっている人の姿勢推定および行動モニタリング研究のための大規模なマルチモーダルデータセット
+- ベットに横たわっている人の姿勢推定および行動モニタリング研究のための大規模なマルチモーダルデータセット<sup>[1]</sup>
 
-- 4種のモダリティの同時計測（マルチモーダル）
+- 4種のモダリティの同時計測<sup>[1]</sup>（マルチモーダル）
 
     - RGB画像
     - LWIR（長波長赤外線・サーマル画像）
     - Depth（深度が画像）
     - PM（体圧分布マップ）
 
-- マルチモーダル：複数の異なる種類のデータを統合して処理する手法や技術
+- マルチモーダル：複数の異なる種類のデータを統合して処理する手法や技術<sup>[2]</sup>
 
-- 3段階の遮蔽
+- 3段階の遮蔽<sup>[1]</sup>
 
     - uncover：布団なし
     - cover1：薄手の布団
     - cover2：厚手の布団
 
-- 収録環境のバリエーション
+- 収録環境のバリエーション<sup>[1]</sup>
 
     - danaLab：一般的な家庭の寝室を模した環境
     - simLab：実際の病院の病室環境で収録されたセット
 
 #### データセットの利用方法
-1. ノースイースタン大学ACLabのSLPプロジェクトページからダウンロード
+1. ノースイースタン大学ACLabのSLPプロジェクトページからダウンロード<sup>[3]</sup>
 2. 環境構築（リポジトリのクローン・pythonライブラリのインストール・パスの設定）
 3. モデルの学習とテストの実行
 4. 出力結果の確認
 
-#### プロジェクトの概要
+#### プロジェクトの概要 
 - 布団をかぶっていて体が見えない、部屋が暗いといった悪条件下での姿勢推定を実現するためのプロジェクト
 
 - マルチモーダルデータの読み込み
@@ -132,14 +132,14 @@
 
 - センサ間の対応の可視化
 
-- 2D姿勢推定の学習
+- 2D姿勢推定の学習<sup>[4]</sup>
 
-#### プロジェクトの利用方法
+#### プロジェクトの利用方法 
 1. リポジトリのディレクトリ構造と役割の把握
-2. 事前学習済みモデルで推論・学習を行う
+2. 事前学習済みモデルで推論・学習を行う<sup>[4]</sup>
 
-#### プログラムの概要
-- main.py：モデルの構築と学習・学習・評価
+#### プログラムの概要 
+- main.py：モデルの構築と学習・学習・評価<sup>[1]</sup>
 - opt.py：引数をプログラムで扱いやすい形に変換・派生パラメータの自動計算・ディレクトリの生成と保存
 
 #### ハードウェアの概要（nvidia-smiを実行）
@@ -155,13 +155,13 @@
 
 ### 参考文献
 
-- https://github.com/ostadabbas/SLP-Dataset-and-Code
+- [1] https://github.com/ostadabbas/SLP-Dataset-and-Code
     - README SLPデータセット
-- https://ainow.jp/multi-modal/
+- [2] https://ainow.jp/multi-modal/
     - マルチモーダルの定義
-- https://github.com/ostadabbas/SLP-Dataset-and-Code?tab=readme-ov-file#setup
+- [3] https://github.com/ostadabbas/SLP-Dataset-and-Code?tab=readme-ov-file#setup
     - README セットアップ
-- https://github.com/ostadabbas/SLP-Dataset-and-Code?tab=readme-ov-file#to-use
+- [4] https://github.com/ostadabbas/SLP-Dataset-and-Code?tab=readme-ov-file#to-use
     - README 使用方法
 
 ---
