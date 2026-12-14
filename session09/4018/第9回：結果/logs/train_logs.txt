@@ -1,0 +1,115 @@
+[92m12-10 02:15:59[0m 
+Total Parameters: 28,534,862
+----------------------------------------------------------------------------------------------------------------------------------
+Total Multiply Adds (For Convolution and Linear Layers only): 9.475341796875 GFLOPs
+----------------------------------------------------------------------------------------------------------------------------------
+Number of Layers
+Conv2d : 293 layers   BatchNorm2d : 292 layers   ReLU : 261 layers   Bottleneck : 4 layers   BasicBlock : 104 layers   Upsample : 28 layers   HighResolutionModule : 8 layers   
+[92m12-10 02:16:21[0m Epoch: [0][0/203]	Time 21.545s (21.545s)	Speed 2.8 samples/s	Data 0.839s (0.839s)	Loss 0.00220 (0.00220)	Accuracy 0.035 (0.035)
+[92m12-10 02:18:42[0m Epoch: [0][10/203]	Time 14.761s (14.720s)	Speed 4.1 samples/s	Data 0.006s (0.085s)	Loss 0.00236 (0.00974)	Accuracy 0.056 (0.030)
+[92m12-10 02:21:11[0m Epoch: [0][20/203]	Time 14.500s (14.826s)	Speed 4.1 samples/s	Data 0.010s (0.049s)	Loss 0.00156 (0.00597)	Accuracy 0.051 (0.032)
+[92m12-10 02:23:37[0m Epoch: [0][30/203]	Time 13.772s (14.744s)	Speed 4.4 samples/s	Data 0.010s (0.036s)	Loss 0.00155 (0.00454)	Accuracy 0.069 (0.045)
+[92m12-10 02:24:23[0m 
+Total Parameters: 28,534,862
+----------------------------------------------------------------------------------------------------------------------------------
+Total Multiply Adds (For Convolution and Linear Layers only): 9.475341796875 GFLOPs
+----------------------------------------------------------------------------------------------------------------------------------
+Number of Layers
+Conv2d : 293 layers   BatchNorm2d : 292 layers   ReLU : 261 layers   Bottleneck : 4 layers   BasicBlock : 104 layers   Upsample : 28 layers   HighResolutionModule : 8 layers   
+[92m12-10 02:24:43[0m Epoch: [0][0/203]	Time 20.657s (20.657s)	Speed 2.9 samples/s	Data 0.833s (0.833s)	Loss 0.00217 (0.00217)	Accuracy 0.054 (0.054)
+[92m12-10 02:27:03[0m Epoch: [0][10/203]	Time 14.110s (14.538s)	Speed 4.3 samples/s	Data 0.010s (0.085s)	Loss 0.00191 (0.01025)	Accuracy 0.004 (0.014)
+[92m12-10 02:29:32[0m Epoch: [0][20/203]	Time 14.088s (14.718s)	Speed 4.3 samples/s	Data 0.010s (0.049s)	Loss 0.00154 (0.00616)	Accuracy 0.016 (0.016)
+[92m12-10 02:30:35[0m Test: [0/27]	Time 3.477 (3.477)	Loss 0.0060 (0.0060)	Accuracy 0.000 (0.000)
+[92m12-10 02:31:04[0m Test: [10/27]	Time 2.827 (2.940)	Loss 0.0063 (0.0061)	Accuracy 0.000 (0.000)
+[92m12-10 02:31:33[0m Test: [20/27]	Time 2.913 (2.908)	Loss 0.0060 (0.0061)	Accuracy 0.000 (0.000)
+[92m12-10 02:31:44[0m              R_Ankle    R_Knee     R_Hip     L_Hip    L_Knee   L_Ankle   R_Wrist   R_ElbowR_ShoulderL_Shoulder   L_Elbow   L_Wrist    Thorax      Head     total
+[92m12-10 02:31:44[0m    pckh0.5       0.0       0.0       0.0       0.0       0.0       0.0       0.0       0.0       0.0       0.0       0.0       0.0       0.0       0.0       0.0
+[92m12-10 02:31:44[0m => saving checkpoint to /workspace/output/SLP_IR_u12_HRpose_ts1/model_dump
+[92m12-10 02:32:01[0m Epoch: [1][0/203]	Time 15.772s (15.772s)	Speed 3.8 samples/s	Data 0.886s (0.886s)	Loss 0.00153 (0.00153)	Accuracy 0.021 (0.021)
+[92m12-10 02:34:27[0m Epoch: [1][10/203]	Time 14.571s (14.714s)	Speed 4.1 samples/s	Data 0.010s (0.089s)	Loss 0.00149 (0.00151)	Accuracy 0.071 (0.047)
+[92m12-10 02:36:47[0m Epoch: [1][20/203]	Time 14.555s (14.374s)	Speed 4.1 samples/s	Data 0.010s (0.051s)	Loss 0.00145 (0.00149)	Accuracy 0.120 (0.064)
+[92m12-10 02:37:48[0m Test: [0/27]	Time 3.690 (3.690)	Loss 0.0015 (0.0015)	Accuracy 0.143 (0.143)
+[92m12-10 02:38:18[0m Test: [10/27]	Time 2.959 (3.100)	Loss 0.0015 (0.0015)	Accuracy 0.115 (0.134)
+[92m12-10 02:38:48[0m Test: [20/27]	Time 3.020 (3.031)	Loss 0.0015 (0.0015)	Accuracy 0.135 (0.128)
+[92m12-10 02:39:00[0m              R_Ankle    R_Knee     R_Hip     L_Hip    L_Knee   L_Ankle   R_Wrist   R_ElbowR_ShoulderL_Shoulder   L_Elbow   L_Wrist    Thorax      Head     total
+[92m12-10 02:39:00[0m    pckh0.5       0.0       1.7       0.1       0.1       2.1       0.0       5.8       4.0      20.5      25.1       5.2       7.0      39.7      19.2       9.3
+[92m12-10 02:39:00[0m => saving checkpoint to /workspace/output/SLP_IR_u12_HRpose_ts1/model_dump
+[92m12-10 02:39:19[0m Epoch: [2][0/203]	Time 17.945s (17.945s)	Speed 3.3 samples/s	Data 0.846s (0.846s)	Loss 0.00145 (0.00145)	Accuracy 0.110 (0.110)
+[92m12-10 02:41:42[0m Epoch: [2][10/203]	Time 15.465s (14.634s)	Speed 3.9 samples/s	Data 0.013s (0.086s)	Loss 0.00145 (0.00145)	Accuracy 0.101 (0.112)
+[92m12-10 02:44:08[0m Epoch: [2][20/203]	Time 14.114s (14.621s)	Speed 4.3 samples/s	Data 0.010s (0.049s)	Loss 0.00145 (0.00145)	Accuracy 0.113 (0.114)
+[92m12-10 02:45:10[0m Test: [0/27]	Time 3.560 (3.560)	Loss 0.0014 (0.0014)	Accuracy 0.193 (0.193)
+[92m12-10 02:45:40[0m Test: [10/27]	Time 2.893 (3.062)	Loss 0.0015 (0.0015)	Accuracy 0.181 (0.184)
+[92m12-10 02:46:10[0m Test: [20/27]	Time 3.004 (3.042)	Loss 0.0014 (0.0015)	Accuracy 0.199 (0.177)
+[92m12-10 02:46:23[0m              R_Ankle    R_Knee     R_Hip     L_Hip    L_Knee   L_Ankle   R_Wrist   R_ElbowR_ShoulderL_Shoulder   L_Elbow   L_Wrist    Thorax      Head     total
+[92m12-10 02:46:23[0m    pckh0.5       0.3       1.1       0.0       0.0       1.6       0.3      14.7       3.6      12.9      19.1       3.1      12.5      75.3      46.3      13.6
+[92m12-10 02:46:23[0m => saving checkpoint to /workspace/output/SLP_IR_u12_HRpose_ts1/model_dump
+[92m12-10 02:46:40[0m Epoch: [3][0/203]	Time 16.196s (16.196s)	Speed 3.7 samples/s	Data 0.834s (0.834s)	Loss 0.00142 (0.00142)	Accuracy 0.136 (0.136)
+[92m12-10 02:49:06[0m Epoch: [3][10/203]	Time 15.585s (14.744s)	Speed 3.8 samples/s	Data 0.006s (0.085s)	Loss 0.00142 (0.00143)	Accuracy 0.173 (0.139)
+[92m12-10 02:51:33[0m Epoch: [3][20/203]	Time 15.620s (14.749s)	Speed 3.8 samples/s	Data 0.010s (0.049s)	Loss 0.00143 (0.00142)	Accuracy 0.141 (0.139)
+[92m12-10 02:52:35[0m Test: [0/27]	Time 3.853 (3.853)	Loss 0.0014 (0.0014)	Accuracy 0.195 (0.195)
+[92m12-10 02:53:05[0m Test: [10/27]	Time 2.862 (3.056)	Loss 0.0014 (0.0014)	Accuracy 0.204 (0.201)
+[92m12-10 02:53:34[0m Test: [20/27]	Time 2.923 (3.012)	Loss 0.0014 (0.0014)	Accuracy 0.197 (0.197)
+[92m12-10 02:53:46[0m              R_Ankle    R_Knee     R_Hip     L_Hip    L_Knee   L_Ankle   R_Wrist   R_ElbowR_ShoulderL_Shoulder   L_Elbow   L_Wrist    Thorax      Head     total
+[92m12-10 02:53:46[0m    pckh0.5       0.1       0.6       0.0       0.0       0.7       0.3      11.9       1.9      13.8      27.5       1.9      10.4      86.9      49.1      14.6
+[92m12-10 02:53:46[0m => saving checkpoint to /workspace/output/SLP_IR_u12_HRpose_ts1/model_dump
+[92m12-10 02:54:04[0m Epoch: [4][0/203]	Time 16.953s (16.953s)	Speed 3.5 samples/s	Data 0.835s (0.835s)	Loss 0.00138 (0.00138)	Accuracy 0.158 (0.158)
+[92m12-10 02:56:31[0m Epoch: [4][10/203]	Time 15.353s (14.850s)	Speed 3.9 samples/s	Data 0.013s (0.085s)	Loss 0.00135 (0.00137)	Accuracy 0.144 (0.157)
+[92m12-10 02:58:55[0m Epoch: [4][20/203]	Time 16.025s (14.647s)	Speed 3.7 samples/s	Data 0.010s (0.049s)	Loss 0.00132 (0.00136)	Accuracy 0.183 (0.162)
+[92m12-10 02:59:55[0m Test: [0/27]	Time 3.560 (3.560)	Loss 0.0013 (0.0013)	Accuracy 0.244 (0.244)
+[92m12-10 03:00:25[0m Test: [10/27]	Time 3.184 (3.042)	Loss 0.0013 (0.0013)	Accuracy 0.263 (0.241)
+[92m12-10 03:00:55[0m Test: [20/27]	Time 2.861 (3.012)	Loss 0.0013 (0.0013)	Accuracy 0.242 (0.239)
+[92m12-10 03:01:07[0m              R_Ankle    R_Knee     R_Hip     L_Hip    L_Knee   L_Ankle   R_Wrist   R_ElbowR_ShoulderL_Shoulder   L_Elbow   L_Wrist    Thorax      Head     total
+[92m12-10 03:01:07[0m    pckh0.5       5.9       3.7      12.4       9.3       4.5       4.1       9.8       2.9      12.7      29.1       2.7       8.3      84.0      54.2      17.4
+[92m12-10 03:01:07[0m => saving checkpoint to /workspace/output/SLP_IR_u12_HRpose_ts1/model_dump
+[92m12-10 03:01:24[0m Epoch: [5][0/203]	Time 15.921s (15.921s)	Speed 3.8 samples/s	Data 0.868s (0.868s)	Loss 0.00132 (0.00132)	Accuracy 0.218 (0.218)
+[92m12-10 03:03:43[0m Epoch: [5][10/203]	Time 14.098s (14.071s)	Speed 4.3 samples/s	Data 0.005s (0.087s)	Loss 0.00132 (0.00133)	Accuracy 0.202 (0.209)
+[92m12-10 03:06:06[0m Epoch: [5][20/203]	Time 15.495s (14.165s)	Speed 3.9 samples/s	Data 0.010s (0.050s)	Loss 0.00130 (0.00132)	Accuracy 0.259 (0.226)
+[92m12-10 03:07:09[0m Test: [0/27]	Time 3.908 (3.908)	Loss 0.0013 (0.0013)	Accuracy 0.268 (0.268)
+[92m12-10 03:07:39[0m Test: [10/27]	Time 2.930 (3.074)	Loss 0.0013 (0.0013)	Accuracy 0.343 (0.307)
+[92m12-10 03:08:09[0m Test: [20/27]	Time 2.835 (3.058)	Loss 0.0012 (0.0013)	Accuracy 0.294 (0.301)
+[92m12-10 03:08:21[0m              R_Ankle    R_Knee     R_Hip     L_Hip    L_Knee   L_Ankle   R_Wrist   R_ElbowR_ShoulderL_Shoulder   L_Elbow   L_Wrist    Thorax      Head     total
+[92m12-10 03:08:21[0m    pckh0.5       9.0       1.5      27.5      26.3       1.9      11.1      10.3       9.1      13.9      30.5       8.9       8.8      86.9      72.8      22.7
+[92m12-10 03:08:21[0m => saving checkpoint to /workspace/output/SLP_IR_u12_HRpose_ts1/model_dump
+[92m12-10 03:08:40[0m Epoch: [6][0/203]	Time 17.809s (17.809s)	Speed 3.4 samples/s	Data 0.853s (0.853s)	Loss 0.00129 (0.00129)	Accuracy 0.280 (0.280)
+[92m12-10 03:11:05[0m Epoch: [6][10/203]	Time 14.560s (14.801s)	Speed 4.1 samples/s	Data 0.010s (0.087s)	Loss 0.00124 (0.00128)	Accuracy 0.275 (0.263)
+[92m12-10 03:13:28[0m Epoch: [6][20/203]	Time 14.202s (14.561s)	Speed 4.2 samples/s	Data 0.010s (0.050s)	Loss 0.00125 (0.00127)	Accuracy 0.307 (0.270)
+[92m12-10 03:14:32[0m Test: [0/27]	Time 3.518 (3.518)	Loss 0.0012 (0.0012)	Accuracy 0.343 (0.343)
+[92m12-10 03:15:02[0m Test: [10/27]	Time 2.911 (3.019)	Loss 0.0012 (0.0012)	Accuracy 0.417 (0.377)
+[92m12-10 03:15:32[0m Test: [20/27]	Time 2.860 (3.011)	Loss 0.0012 (0.0012)	Accuracy 0.373 (0.364)
+[92m12-10 03:15:43[0m              R_Ankle    R_Knee     R_Hip     L_Hip    L_Knee   L_Ankle   R_Wrist   R_ElbowR_ShoulderL_Shoulder   L_Elbow   L_Wrist    Thorax      Head     total
+[92m12-10 03:15:43[0m    pckh0.5      15.3      13.4      35.9      26.7      14.3      14.9      10.5       9.3      20.2      36.1       6.3      10.6      87.1      81.7      27.3
+[92m12-10 03:15:43[0m => saving checkpoint to /workspace/output/SLP_IR_u12_HRpose_ts1/model_dump
+[92m12-10 03:16:01[0m Epoch: [7][0/203]	Time 16.890s (16.890s)	Speed 3.6 samples/s	Data 0.840s (0.840s)	Loss 0.00123 (0.00123)	Accuracy 0.300 (0.300)
+[92m12-10 03:18:25[0m Epoch: [7][10/203]	Time 14.405s (14.572s)	Speed 4.2 samples/s	Data 0.018s (0.085s)	Loss 0.00122 (0.00123)	Accuracy 0.292 (0.291)
+[92m12-10 03:20:49[0m Epoch: [7][20/203]	Time 14.317s (14.530s)	Speed 4.2 samples/s	Data 0.010s (0.049s)	Loss 0.00124 (0.00123)	Accuracy 0.282 (0.295)
+[92m12-10 03:21:54[0m Test: [0/27]	Time 3.583 (3.583)	Loss 0.0012 (0.0012)	Accuracy 0.332 (0.332)
+[92m12-10 03:22:24[0m Test: [10/27]	Time 2.956 (2.997)	Loss 0.0012 (0.0012)	Accuracy 0.386 (0.364)
+[92m12-10 03:22:54[0m Test: [20/27]	Time 3.180 (2.997)	Loss 0.0012 (0.0012)	Accuracy 0.362 (0.356)
+[92m12-10 03:23:06[0m              R_Ankle    R_Knee     R_Hip     L_Hip    L_Knee   L_Ankle   R_Wrist   R_ElbowR_ShoulderL_Shoulder   L_Elbow   L_Wrist    Thorax      Head     total
+[92m12-10 03:23:06[0m    pckh0.5      10.1      15.4      34.3      28.3      15.9      10.8       8.6      13.1      18.5      34.7       9.7       7.1      86.4      81.7      26.8
+[92m12-10 03:23:06[0m => saving checkpoint to /workspace/output/SLP_IR_u12_HRpose_ts1/model_dump
+[92m12-10 03:23:24[0m Epoch: [8][0/203]	Time 17.494s (17.494s)	Speed 3.4 samples/s	Data 0.832s (0.832s)	Loss 0.00122 (0.00122)	Accuracy 0.318 (0.318)
+[92m12-10 03:25:49[0m Epoch: [8][10/203]	Time 14.254s (14.747s)	Speed 4.2 samples/s	Data 0.006s (0.084s)	Loss 0.00120 (0.00121)	Accuracy 0.330 (0.321)
+[92m12-10 03:28:12[0m Epoch: [8][20/203]	Time 14.055s (14.540s)	Speed 4.3 samples/s	Data 0.010s (0.048s)	Loss 0.00122 (0.00121)	Accuracy 0.299 (0.321)
+[92m12-10 03:29:13[0m Test: [0/27]	Time 3.547 (3.547)	Loss 0.0011 (0.0011)	Accuracy 0.365 (0.365)
+[92m12-10 03:29:42[0m Test: [10/27]	Time 2.852 (2.935)	Loss 0.0012 (0.0011)	Accuracy 0.430 (0.378)
+[92m12-10 03:30:10[0m Test: [20/27]	Time 2.852 (2.900)	Loss 0.0011 (0.0011)	Accuracy 0.366 (0.367)
+[92m12-10 03:30:22[0m              R_Ankle    R_Knee     R_Hip     L_Hip    L_Knee   L_Ankle   R_Wrist   R_ElbowR_ShoulderL_Shoulder   L_Elbow   L_Wrist    Thorax      Head     total
+[92m12-10 03:30:22[0m    pckh0.5      12.2      12.2      35.7      30.3      11.7      12.5       9.0      12.1      21.5      36.1       9.2       8.7      86.3      81.9      27.1
+[92m12-10 03:30:22[0m => saving checkpoint to /workspace/output/SLP_IR_u12_HRpose_ts1/model_dump
+[92m12-10 03:30:37[0m Epoch: [9][0/203]	Time 15.251s (15.251s)	Speed 3.9 samples/s	Data 0.839s (0.839s)	Loss 0.00120 (0.00120)	Accuracy 0.334 (0.334)
+[92m12-10 03:32:58[0m Epoch: [9][10/203]	Time 14.599s (14.197s)	Speed 4.1 samples/s	Data 0.006s (0.084s)	Loss 0.00119 (0.00120)	Accuracy 0.341 (0.325)
+[92m12-10 03:35:22[0m Epoch: [9][20/203]	Time 14.949s (14.299s)	Speed 4.0 samples/s	Data 0.010s (0.049s)	Loss 0.00119 (0.00120)	Accuracy 0.349 (0.328)
+[92m12-10 03:36:25[0m Test: [0/27]	Time 3.565 (3.565)	Loss 0.0014 (0.0014)	Accuracy 0.242 (0.242)
+[92m12-10 03:36:56[0m Test: [10/27]	Time 3.060 (3.114)	Loss 0.0014 (0.0014)	Accuracy 0.133 (0.220)
+[92m12-10 03:37:27[0m Test: [20/27]	Time 3.057 (3.087)	Loss 0.0014 (0.0014)	Accuracy 0.220 (0.223)
+[92m12-10 03:37:39[0m              R_Ankle    R_Knee     R_Hip     L_Hip    L_Knee   L_Ankle   R_Wrist   R_ElbowR_ShoulderL_Shoulder   L_Elbow   L_Wrist    Thorax      Head     total
+[92m12-10 03:37:39[0m    pckh0.5      10.0      11.6      30.3      30.4      11.5       9.7       4.9      14.1       9.3       9.3      13.7       4.7      32.0      41.4      16.6
+[92m12-10 03:37:39[0m => saving checkpoint to /workspace/output/SLP_IR_u12_HRpose_ts1/model_dump
+[92m12-10 03:37:39[0m => saving final model state to /workspace/output/SLP_IR_u12_HRpose_ts1/model_dump/final_state.pth
+[92m12-10 03:37:40[0m ----run final test----
+[92m12-10 03:37:43[0m Test: [0/27]	Time 3.697 (3.697)	Loss 0.0014 (0.0014)	Accuracy 0.242 (0.242)
+[92m12-10 03:38:13[0m Test: [10/27]	Time 2.980 (3.040)	Loss 0.0014 (0.0014)	Accuracy 0.133 (0.220)
+[92m12-10 03:38:42[0m Test: [20/27]	Time 2.881 (2.975)	Loss 0.0014 (0.0014)	Accuracy 0.220 (0.223)
+[92m12-10 03:38:54[0m              R_Ankle    R_Knee     R_Hip     L_Hip    L_Knee   L_Ankle   R_Wrist   R_ElbowR_ShoulderL_Shoulder   L_Elbow   L_Wrist    Thorax      Head     total
+[92m12-10 03:38:54[0m    pckh0.5      10.0      11.6      30.3      30.4      11.5       9.7       4.9      14.1       9.3       9.3      13.7       4.7      32.0      41.4      16.6
