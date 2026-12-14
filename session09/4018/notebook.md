@@ -42,7 +42,7 @@ sudo docker build --progress=plain -t slp-pose:cuda128 .
 
 [^1]:[Docker BuildX build](https://docs.docker.com/reference/cli/docker/buildx/build/)
 
-1. Dockerコンテナの起動 [^2]
+3. Dockerコンテナの起動 [^2]
 
 ```bash
 docker run --gpus all -it --rm \
