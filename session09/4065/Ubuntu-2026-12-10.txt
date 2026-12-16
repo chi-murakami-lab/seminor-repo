@@ -1,0 +1,1529 @@
+Welcome to Ubuntu 20.04.6 LTS (GNULinux 5.15.167.4-microsoft-standard-WSL2 x86_64)
+
+  Documentation  httpshelp.ubuntu.com
+  Management     httpslandscape.canonical.com
+  Support        httpsubuntu.compro
+
+ System information as of Thu Dec 10 090447 JST 2026
+
+  System load  0.0                  Processes             103
+  Usage of    19.1% of 1006.85GB   Users logged in       0
+  Memory usage 1%                   IPv4 address for eth0 172.18.228.184
+  Swap usage   0%
+
+  Strictly confined Kubernetes makes edge and IoT secure. Learn how MicroK8s
+   just raised the bar for easy, resilient and secure K8s cluster deployment.
+
+   httpsubuntu.comengagesecure-kubernetes-at-the-edge
+
+Expanded Security Maintenance for Infrastructure is not enabled.
+
+48 updates can be applied immediately.
+3 of these updates are standard security updates.
+To see these additional updates run apt list --upgradable
+
+286 additional security updates can be applied with ESM Infra.
+Learn more about enabling ESM Infra service for Ubuntu 20.04 at
+httpsubuntu.com20-04
+
+
+
+This message is shown once a day. To disable it please create the
+homestudent.hushlogin file.
+student@DESKTOP-KBA1A4F~$ script log
+Script started, file is log
+student@DESKTOP-KBA1A4F~$ ls
+Documents                   cuda-keyring_1.1-1_all.deb.1  kobune_zemi2026  mlir       seminor-repo    task2_gpu
+bme_demo2                   cuda-keyring_1.1-1_all.deb.2  kojin_2024zemi   nltk_data  slp_experiment  zemi2024
+cuda-keyring_1.1-1_all.deb  docker_gpu_test               log              obata      snap
+student@DESKTOP-KBA1A4F~$ cat log
+student@DESKTOP-KBA1A4F~$ exit
+exit
+Script done, file is log
+student@DESKTOP-KBA1A4F~$ cat log
+Script started on 2026-12-10 090911+0900 [TERM=xterm-256color TTY=devpts0 COLUMNS=138 LINES=70]
+student@DESKTOP-KBA1A4F~$ ls
+Documents                   cuda-keyring_1.1-1_all.deb.1  kobune_zemi2026  mlir       seminor-repo    task2_gpu
+bme_demo2                   cuda-keyring_1.1-1_all.deb.2  kojin_2024zemi   nltk_data  slp_experiment  zemi2024
+cuda-keyring_1.1-1_all.deb  docker_gpu_test               log              obata      snap
+student@DESKTOP-KBA1A4F~$ cat log
+student@DESKTOP-KBA1A4F~$ exit
+exit
+
+Script done on 2026-12-10 091151+0900 [COMMAND_EXIT_CODE=0]
+student@DESKTOP-KBA1A4F~$ echo hello
+hello
+student@DESKTOP-KBA1A4F~$ echo hello  tee test.txt
+hello
+student@DESKTOP-KBA1A4F~$ ls
+Documents                   cuda-keyring_1.1-1_all.deb.1  kobune_zemi2026  mlir       seminor-repo    task2_gpu
+bme_demo2                   cuda-keyring_1.1-1_all.deb.2  kojin_2024zemi   nltk_data  slp_experiment  test.txt
+cuda-keyring_1.1-1_all.deb  docker_gpu_test               log              obata      snap            zemi2024
+student@DESKTOP-KBA1A4F~$ cat output test.txt
+cat output No such file or directory
+hello
+student@DESKTOP-KBA1A4F~$ explorer.exe
+student@DESKTOP-KBA1A4F~$ cat test.tx
+cat test.tx No such file or directory
+student@DESKTOP-KBA1A4F~$ cat test.txt
+hello
+student@DESKTOP-KBA1A4F~$ cat test.txt
+hello
+student@DESKTOP-KBA1A4F~$ pwd
+homestudent
+student@DESKTOP-KBA1A4F~$ echo hello a  tee test.txt
+hello a
+student@DESKTOP-KBA1A4F~$ cat test.txt
+hello a
+student@DESKTOP-KBA1A4F~$ echo hello ab  tee -a test.txt
+hello ab
+student@DESKTOP-KBA1A4F~$ cd ~seminor-reposession094065
+-bash cd homestudentseminor-reposession094065 No such file or directory
+student@DESKTOP-KBA1A4F~$ git clone httpsgithub.comchi-murakami-labseminor-repo.git
+fatal destination path 'seminor-repo' already exists and is not an empty directory.
+student@DESKTOP-KBA1A4F~$ cd seminor-repo
+student@DESKTOP-KBA1A4F~seminor-repo$ git checkout -b feature4065
+Switched to a new branch 'feature4065'
+student@DESKTOP-KBA1A4F~seminor-repo$ mkdir -p session094065
+student@DESKTOP-KBA1A4F~seminor-repo$ cd session094065
+student@DESKTOP-KBA1A4F~seminor-reposession094065$ git clone httpsgithub.comostadabbasSLP-Dataset-and-Code.git
+Cloning into 'SLP-Dataset-and-Code'...
+remote Enumerating objects 225, done.
+remote Counting objects 100% (225225), done.
+remote Compressing objects 100% (146146), done.
+remote Total 225 (delta 91), reused 200 (delta 74), pack-reused 0 (from 0)
+Receiving objects 100% (225225), 17.01 MiB  479.00 KiBs, done.
+Resolving deltas 100% (9191), done.
+student@DESKTOP-KBA1A4F~seminor-reposession094065$ rm -rf SLP-Dataset-and-Code.git
+student@DESKTOP-KBA1A4F~seminor-reposession094065$ nano Dockerfile
+student@DESKTOP-KBA1A4F~seminor-reposession094065$ cat Dockerfile
+# Ubuntu 20.04 + CUDA 11.7.1 (PyTorchの旧コードと互換性が高い構成)
+FROM nvidiacuda11.7.1-cudnn8-devel-ubuntu20.04
+
+# タイムゾーン設定等の対話プロンプトを無効化
+ENV DEBIAN_FRONTEND=noninteractive
+ENV TZ=AsiaTokyo
+
+# 基本パッケージとPython3のインストール
+RUN apt-get update && apt-get install -y --no-install-recommends 
+    python3 
+    python3-pip 
+    python3-dev 
+    git 
+    wget 
+    libgl1-mesa-glx 
+    libglib2.0-0 
+    && rm -rf varlibaptlists
+
+# pythonコマンドでpython3が動くようにシンボリックリンクを作成
+RUN ln -s usrbinpython3 usrbinpython
+
+# pipのアップグレードとPyTorch (CUDA 11.7対応版) のインストール
+RUN pip3 install --no-cache-dir --upgrade pip && 
+    pip3 install --no-cache-dir 
+    torch==1.13.1+cu117 
+    torchvision==0.14.1+cu117 
+    --extra-index-url httpsdownload.pytorch.orgwhlcu117
+
+# SLPデータセットの処理でよく使われる科学計算・画像処理ライブラリ
+RUN pip3 install --no-cache-dir 
+    numpy 
+    scipy 
+    matplotlib 
+    opencv-python 
+    scikit-image 
+    tqdm 
+    pyyaml 
+    h5py
+
+WORKDIR workspace
+student@DESKTOP-KBA1A4F~seminor-reposession094065$ cat  'EOF'  docker-compose.yml
+ services
+   slp-env
+     build .
+     container_name slp_4065
+     runtime nvidia
+     environment
+       - NVIDIA_VISIBLE_DEVICES=all
+     volumes
+       - .SLP-Dataset-and-Codeworkspace
+       - mntgSLP datasetdataro
+     shm_size '8gb'
+     tty true
+     stdin_open true
+ EOF
+student@DESKTOP-KBA1A4F~seminor-reposession094065$ cat  'EOF'  Dockerfile
+vidiacuda11.7. FROM nvidiacuda11.7.1-cudnn8-devel-ubuntu20.04
+
+ ENV DEBIAN_FRONTEND=noninteractive
+ ENV TZ=AsiaTokyo
+
+ RUN apt-get update && apt-get install -y --no-install-recommends 
+     python3 
+     python3-pip 
+     python3-dev 
+     git 
+     wget 
+     libgl1-mesa-glx 
+     libglib2.0-0 
+     && rm -rf varlibaptlists
+
+ RUN ln -s usrbinpython3 usrbinpython
+
+ RUN pip3 install --no-cache-dir --upgrade pip && 
+     pip3 install --no-cache-dir 
+     torch==1.13.1+cu117 
+     torchvision==0.14.1+cu117 
+     --extra-index-url httpsdownload.pytorch.orgwhlcu117
+
+ RUN pip3 install --no-cache-dir 
+     numpy 
+     scipy 
+     matplotlib 
+     opencv-python 
+     scikit-image 
+     tqdm 
+   pyyaml 
+         pyyaml 
+     h5py
+
+ WORKDIR workspace
+ EOF
+student@DESKTOP-KBA1A4F~seminor-reposession094065$ ls mntgSLP dataset
+SLP2022  SLP2022.zip  メモ.txt
+student@DESKTOP-KBA1A4F~seminor-reposession094065$ sudo compose up -d --build
+[sudo] password for student
+Sorry, try again.
+[sudo] password for student
+Usage file [-bcCdEhikLlNnprsSvzZ0] [--apple] [--extension] [--mime-encoding]
+            [--mime-type] [-e testname] [-F separator]  [-f namefile]
+            [-m magicfiles] [-P parameter=value] file ...
+       file -C [-m magicfiles]
+       file [--help]
+Warning unknown mime-type for -d -- using applicationoctet-stream
+Error no compose mailcap rules found for type cannot open `up' (No such file or directory)
+Error no compose mailcap rules found for type applicationoctet-stream
+student@DESKTOP-KBA1A4F~seminor-reposession094065$ sudo docker compose up -d --build
+unknown shorthand flag 'd' in -d
+See 'docker --help'.
+
+Usage  docker [OPTIONS] COMMAND
+
+A self-sufficient runtime for containers
+
+Common Commands
+  run         Create and run a new container from an image
+  exec        Execute a command in a running container
+  ps          List containers
+  build       Build an image from a Dockerfile
+  pull        Download an image from a registry
+  push        Upload an image to a registry
+  images      List images
+  login       Log in to a registry
+  logout      Log out from a registry
+  search      Search Docker Hub for images
+  version     Show the Docker version information
+  info        Display system-wide information
+
+Management Commands
+  builder     Manage builds
+  container   Manage containers
+  context     Manage contexts
+  image       Manage images
+  manifest    Manage Docker image manifests and manifest lists
+  network     Manage networks
+  plugin      Manage plugins
+  system      Manage Docker
+  trust       Manage trust on Docker images
+  volume      Manage volumes
+
+Swarm Commands
+  swarm       Manage Swarm
+
+Commands
+  attach      Attach local standard input, output, and error streams to a running container
+  commit      Create a new image from a container's changes
+  cp          Copy filesfolders between a container and the local filesystem
+  create      Create a new container
+  diff        Inspect changes to files or directories on a container's filesystem
+  events      Get real time events from the server
+  export      Export a container's filesystem as a tar archive
+  history     Show the history of an image
+  import      Import the contents from a tarball to create a filesystem image
+  inspect     Return low-level information on Docker objects
+  kill        Kill one or more running containers
+  load        Load an image from a tar archive or STDIN
+  logs        Fetch the logs of a container
+  pause       Pause all processes within one or more containers
+  port        List port mappings or a specific mapping for the container
+  rename      Rename a container
+  restart     Restart one or more containers
+  rm          Remove one or more containers
+  rmi         Remove one or more images
+  save        Save one or more images to a tar archive (streamed to STDOUT by default)
+  start       Start one or more stopped containers
+  stats       Display a live stream of container(s) resource usage statistics
+  stop        Stop one or more running containers
+  tag         Create a tag TARGET_IMAGE that refers to SOURCE_IMAGE
+  top         Display the running processes of a container
+  unpause     Unpause all processes within one or more containers
+  update      Update configuration of one or more containers
+  wait        Block until one or more containers stop, then print their exit codes
+
+Global Options
+      --config string      Location of client config files (default root.docker)
+  -c, --context string     Name of the context to use to connect to the daemon (overrides DOCKER_HOST env var and default context
+                           set with docker context use)
+  -D, --debug              Enable debug mode
+  -H, --host list          Daemon socket to connect to
+  -l, --log-level string   Set the logging level (debug, info, warn, error, fatal) (default info)
+      --tls                Use TLS; implied by --tlsverify
+      --tlscacert string   Trust certs signed only by this CA (default root.dockerca.pem)
+      --tlscert string     Path to TLS certificate file (default root.dockercert.pem)
+      --tlskey string      Path to TLS key file (default root.dockerkey.pem)
+      --tlsverify          Use TLS and verify the remote
+  -v, --version            Print version information and quit
+
+Run 'docker COMMAND --help' for more information on a command.
+
+For more help on how to use Docker, head to httpsdocs.docker.comgoguides
+
+student@DESKTOP-KBA1A4F~seminor-reposession094065$ sudo docker-compose up -d --build
+ERROR The Compose file '.docker-compose.yml' is invalid because
+Unsupported config option for services 'slp-env'
+student@DESKTOP-KBA1A4F~seminor-reposession094065$ sudo apt update
+Hit1 httpsnvidia.github.iolibnvidia-containerstabledebamd64  InRelease
+Get2 httpsecurity.ubuntu.comubuntu focal-security InRelease [128 kB]
+Get3 httpsdeveloper.download.nvidia.comcomputecudareposubuntu2004x86_64  InRelease [1578 B]
+Hit4 httparchive.ubuntu.comubuntu focal InRelease
+Get5 httparchive.ubuntu.comubuntu focal-updates InRelease [128 kB]
+Get6 httpsdeveloper.download.nvidia.comcomputecudareposubuntu2004x86_64  Packages [2840 kB]
+Get7 httparchive.ubuntu.comubuntu focal-backports InRelease [128 kB]
+Fetched 3225 kB in 6s (520 kBs)
+Reading package lists... Done
+Building dependency tree
+Reading state information... Done
+56 packages can be upgraded. Run 'apt list --upgradable' to see them.
+student@DESKTOP-KBA1A4F~seminor-reposession094065$ sudo apt install docker-compose-plugin
+Reading package lists... Done
+Building dependency tree
+Reading state information... Done
+E Unable to locate package docker-compose-plugin
+student@DESKTOP-KBA1A4F~seminor-reposession094065$ sudo docker compose up -d --build
+unknown shorthand flag 'd' in -d
+See 'docker --help'.
+
+Usage  docker [OPTIONS] COMMAND
+
+A self-sufficient runtime for containers
+
+Common Commands
+  run         Create and run a new container from an image
+  exec        Execute a command in a running container
+  ps          List containers
+  build       Build an image from a Dockerfile
+  pull        Download an image from a registry
+  push        Upload an image to a registry
+  images      List images
+  login       Log in to a registry
+  logout      Log out from a registry
+  search      Search Docker Hub for images
+  version     Show the Docker version information
+  info        Display system-wide information
+
+Management Commands
+  builder     Manage builds
+  container   Manage containers
+  context     Manage contexts
+  image       Manage images
+  manifest    Manage Docker image manifests and manifest lists
+  network     Manage networks
+  plugin      Manage plugins
+  system      Manage Docker
+  trust       Manage trust on Docker images
+  volume      Manage volumes
+
+Swarm Commands
+  swarm       Manage Swarm
+
+Commands
+  attach      Attach local standard input, output, and error streams to a running container
+  commit      Create a new image from a container's changes
+  cp          Copy filesfolders between a container and the local filesystem
+  create      Create a new container
+  diff        Inspect changes to files or directories on a container's filesystem
+  events      Get real time events from the server
+  export      Export a container's filesystem as a tar archive
+  history     Show the history of an image
+  import      Import the contents from a tarball to create a filesystem image
+  inspect     Return low-level information on Docker objects
+  kill        Kill one or more running containers
+  load        Load an image from a tar archive or STDIN
+  logs        Fetch the logs of a container
+  pause       Pause all processes within one or more containers
+  port        List port mappings or a specific mapping for the container
+  rename      Rename a container
+  restart     Restart one or more containers
+  rm          Remove one or more containers
+  rmi         Remove one or more images
+  save        Save one or more images to a tar archive (streamed to STDOUT by default)
+  start       Start one or more stopped containers
+  stats       Display a live stream of container(s) resource usage statistics
+  stop        Stop one or more running containers
+  tag         Create a tag TARGET_IMAGE that refers to SOURCE_IMAGE
+  top         Display the running processes of a container
+  unpause     Unpause all processes within one or more containers
+  update      Update configuration of one or more containers
+  wait        Block until one or more containers stop, then print their exit codes
+
+Global Options
+      --config string      Location of client config files (default root.docker)
+  -c, --context string     Name of the context to use to connect to the daemon (overrides DOCKER_HOST env var and default context
+                           set with docker context use)
+  -D, --debug              Enable debug mode
+  -H, --host list          Daemon socket to connect to
+  -l, --log-level string   Set the logging level (debug, info, warn, error, fatal) (default info)
+      --tls                Use TLS; implied by --tlsverify
+      --tlscacert string   Trust certs signed only by this CA (default root.dockerca.pem)
+      --tlscert string     Path to TLS certificate file (default root.dockercert.pem)
+      --tlskey string      Path to TLS key file (default root.dockerkey.pem)
+      --tlsverify          Use TLS and verify the remote
+  -v, --version            Print version information and quit
+
+Run 'docker COMMAND --help' for more information on a command.
+
+For more help on how to use Docker, head to httpsdocs.docker.comgoguides
+
+student@DESKTOP-KBA1A4F~seminor-reposession094065$ sudo apt install docker-compose
+Reading package lists... Done
+Building dependency tree
+Reading state information... Done
+docker-compose is already the newest version (1.25.0-1).
+0 upgraded, 0 newly installed, 0 to remove and 56 not upgraded.
+student@DESKTOP-KBA1A4F~seminor-reposession094065$ sudo docker compose up -d --build
+unknown shorthand flag 'd' in -d
+See 'docker --help'.
+
+Usage  docker [OPTIONS] COMMAND
+
+A self-sufficient runtime for containers
+
+Common Commands
+  run         Create and run a new container from an image
+  exec        Execute a command in a running container
+  ps          List containers
+  build       Build an image from a Dockerfile
+  pull        Download an image from a registry
+  push        Upload an image to a registry
+  images      List images
+  login       Log in to a registry
+  logout      Log out from a registry
+  search      Search Docker Hub for images
+  version     Show the Docker version information
+  info        Display system-wide information
+
+Management Commands
+  builder     Manage builds
+  container   Manage containers
+  context     Manage contexts
+  image       Manage images
+  manifest    Manage Docker image manifests and manifest lists
+  network     Manage networks
+  plugin      Manage plugins
+  system      Manage Docker
+  trust       Manage trust on Docker images
+  volume      Manage volumes
+
+Swarm Commands
+  swarm       Manage Swarm
+
+Commands
+  attach      Attach local standard input, output, and error streams to a running container
+  commit      Create a new image from a container's changes
+  cp          Copy filesfolders between a container and the local filesystem
+  create      Create a new container
+  diff        Inspect changes to files or directories on a container's filesystem
+  events      Get real time events from the server
+  export      Export a container's filesystem as a tar archive
+  history     Show the history of an image
+  import      Import the contents from a tarball to create a filesystem image
+  inspect     Return low-level information on Docker objects
+  kill        Kill one or more running containers
+  load        Load an image from a tar archive or STDIN
+  logs        Fetch the logs of a container
+  pause       Pause all processes within one or more containers
+  port        List port mappings or a specific mapping for the container
+  rename      Rename a container
+  restart     Restart one or more containers
+  rm          Remove one or more containers
+  rmi         Remove one or more images
+  save        Save one or more images to a tar archive (streamed to STDOUT by default)
+  start       Start one or more stopped containers
+  stats       Display a live stream of container(s) resource usage statistics
+  stop        Stop one or more running containers
+  tag         Create a tag TARGET_IMAGE that refers to SOURCE_IMAGE
+  top         Display the running processes of a container
+  unpause     Unpause all processes within one or more containers
+  update      Update configuration of one or more containers
+  wait        Block until one or more containers stop, then print their exit codes
+
+Global Options
+      --config string      Location of client config files (default root.docker)
+  -c, --context string     Name of the context to use to connect to the daemon (overrides DOCKER_HOST env var and default context
+                           set with docker context use)
+  -D, --debug              Enable debug mode
+  -H, --host list          Daemon socket to connect to
+  -l, --log-level string   Set the logging level (debug, info, warn, error, fatal) (default info)
+      --tls                Use TLS; implied by --tlsverify
+      --tlscacert string   Trust certs signed only by this CA (default root.dockerca.pem)
+      --tlscert string     Path to TLS certificate file (default root.dockercert.pem)
+      --tlskey string      Path to TLS key file (default root.dockerkey.pem)
+      --tlsverify          Use TLS and verify the remote
+  -v, --version            Print version information and quit
+
+Run 'docker COMMAND --help' for more information on a command.
+
+For more help on how to use Docker, head to httpsdocs.docker.comgoguides
+
+student@DESKTOP-KBA1A4F~seminor-reposession094065$
+student@DESKTOP-KBA1A4F~seminor-reposession094065$ cat  'EOF'  Dockerfile
+ FROM nvidiacuda11.7.1-cudnn8-devel-ubuntu20.04
+
+ ENV DEBIAN_FRONTEND=noninteractive
+ ENV TZ=AsiaTokyo
+
+ RUN apt-get update && apt-get install -y --no-install-recommends 
+     python3 
+     python3-pip 
+     python3-dev 
+     git 
+     wget 
+     libgl1-mesa-glx 
+     libglib2.0-0 
+     && rm -rf varlibaptlists
+
+ RUN ln -s usrbinpython3 usrbinpython
+
+ RUN pip3 install --no-cache-dir --upgrade pip && 
+     pip3 install --no-cache-dir 
+     torch==1.13.1+cu117 
+     torchvision==0.14.1+cu117 
+     --extra-index-url httpsdownload.pytorch.orgwhlcu117
+
+ RUN pip3 install --no-cache-dir 
+     numpy scipy matplotlib opencv-python scikit-image tqdm pyyaml h5py 
+     plotly configargparse pandas seaborn pillow imageio tensorboardX 
+     dominate visdom yacs easydict pycocotools json_tricks
+
+ WORKDIR workspace
+ EOF
+student@DESKTOP-KBA1A4F~seminor-reposession094065$ cat  'EOF'  docker-compose.yml
+ version '2.3'
+ services
+   slp-env
+     build .
+     container_name slp_4065_s09
+     runtime nvidia
+     environment
+       - NVIDIA_VISIBLE_DEVICES=all
+     volumes
+       - .SLP-Dataset-and-Codeworkspace
+       - mntgSLPdataro
+     shm_size '8gb'
+     tty true
+     stdin_open true
+ EOF
+student@DESKTOP-KBA1A4F~seminor-reposession094065$ sudo docker-compose up -d --build
+Building slp-env
+Step 18  FROM nvidiacuda11.7.1-cudnn8-devel-ubuntu20.04
+ --- a62f31225328
+Step 28  ENV DEBIAN_FRONTEND=noninteractive
+ --- Using cache
+ --- a7408993fc09
+Step 38  ENV TZ=AsiaTokyo
+ --- Using cache
+ --- b150317839ef
+Step 48  RUN apt-get update && apt-get install -y --no-install-recommends     python3     python3-pip     python3-dev     git     wget     libgl1-mesa-glx     libglib2.0-0     && rm -rf varlibaptlists
+ --- Using cache
+ --- 771aec415d84
+Step 58  RUN ln -s usrbinpython3 usrbinpython
+ --- Using cache
+ --- bb253c3d59df
+Step 68  RUN pip3 install --no-cache-dir --upgrade pip &&     pip3 install --no-cache-dir     torch==1.13.1+cu117     torchvision==0.14.1+cu117     --extra-index-url httpsdownload.pytorch.orgwhlcu117
+ --- Using cache
+ --- da879fb43465
+Step 78  RUN pip3 install --no-cache-dir     numpy scipy matplotlib opencv-python scikit-image tqdm pyyaml h5py     plotly configargparse pandas seaborn pillow imageio tensorboardX     dominate visdom yacs easydict pycocotools json_tricks
+ --- Running in f18321f9175b
+Requirement already satisfied numpy in usrlocallibpython3.8dist-packages (1.24.4)
+Collecting scipy
+  Downloading scipy-1.10.1-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (58 kB)
+Collecting matplotlib
+  Downloading matplotlib-3.7.5-cp38-cp38-manylinux_2_12_x86_64.manylinux2010_x86_64.whl.metadata (5.7 kB)
+Collecting opencv-python
+  Downloading opencv_python-5.1.0.95-cp37-abi3-manylinux_2_28_x86_64.whl.metadata (20 kB)
+Collecting scikit-image
+  Downloading scikit_image-0.21.0-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (14 kB)
+Collecting tqdm
+  Downloading tqdm-4.70.1-py3-none-any.whl.metadata (57 kB)
+Collecting pyyaml
+  Downloading PyYAML-6.0.3-cp38-cp38-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.1 kB)
+Collecting h5py
+  Downloading h5py-3.11.0-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (2.5 kB)
+Collecting plotly
+  Downloading plotly-7.1.0-py3-none-any.whl.metadata (8.8 kB)
+Collecting configargparse
+  Downloading configargparse-1.10.2-py3-none-any.whl.metadata (25 kB)
+Collecting pandas
+  Downloading pandas-2.0.3-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (18 kB)
+Collecting seaborn
+  Downloading seaborn-0.13.2-py3-none-any.whl.metadata (5.4 kB)
+Requirement already satisfied pillow in usrlocallibpython3.8dist-packages (10.4.0)
+Collecting imageio
+  Downloading imageio-2.35.1-py3-none-any.whl.metadata (4.9 kB)
+Collecting tensorboardX
+  Downloading tensorboardX-2.6.2.2-py2.py3-none-any.whl.metadata (5.8 kB)
+Collecting dominate
+  Downloading dominate-2.9.1-py2.py3-none-any.whl.metadata (13 kB)
+Collecting visdom
+  Downloading visdom-0.2.4.tar.gz (1.4 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.41.4 MB 733.8 kBs eta 00000
+  Preparing metadata (setup.py) started
+  Preparing metadata (setup.py) finished with status 'done'
+Collecting yacs
+  Downloading yacs-0.1.8-py3-none-any.whl.metadata (639 bytes)
+Collecting easydict
+  Downloading easydict-1.15-py3-none-any.whl.metadata (2.9 kB)
+Collecting pycocotools
+  Downloading pycocotools-2.0.7-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (1.1 kB)
+Collecting json_tricks
+  Downloading json_tricks-3.19.0-py2.py3-none-any.whl.metadata (17 kB)
+Collecting contourpy=1.0.1 (from matplotlib)
+  Downloading contourpy-1.1.1-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (5.9 kB)
+Collecting cycler=0.10 (from matplotlib)
+  Downloading cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+Collecting fonttools=4.22.0 (from matplotlib)
+  Downloading fonttools-4.57.0-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (102 kB)
+Collecting kiwisolver=1.0.1 (from matplotlib)
+  Downloading kiwisolver-1.4.7-cp38-cp38-manylinux_2_5_x86_64.manylinux1_x86_64.whl.metadata (6.3 kB)
+Collecting packaging=20.0 (from matplotlib)
+  Downloading packaging-26.2-py3-none-any.whl.metadata (3.5 kB)
+Collecting pyparsing=2.3.1 (from matplotlib)
+  Downloading pyparsing-3.1.4-py3-none-any.whl.metadata (5.1 kB)
+Collecting python-dateutil=2.7 (from matplotlib)
+  Downloading python_dateutil-3.0.0-py2.py3-none-any.whl.metadata (8.2 kB)
+Collecting importlib-resources=3.2.0 (from matplotlib)
+  Downloading importlib_resources-6.4.5-py3-none-any.whl.metadata (4.0 kB)
+Collecting networkx=2.8 (from scikit-image)
+  Downloading networkx-3.1-py3-none-any.whl.metadata (5.3 kB)
+Collecting tifffile=2022.8.12 (from scikit-image)
+  Downloading tifffile-2023.7.10-py3-none-any.whl.metadata (31 kB)
+Collecting PyWavelets=1.1.1 (from scikit-image)
+  Downloading PyWavelets-1.4.1-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (1.9 kB)
+Collecting lazy_loader=0.2 (from scikit-image)
+  Downloading lazy_loader-0.4-py3-none-any.whl.metadata (7.6 kB)
+Collecting narwhals=1.15.1 (from plotly)
+  Downloading narwhals-1.42.1-py3-none-any.whl.metadata (11 kB)
+Collecting pytz=2020.1 (from pandas)
+  Downloading pytz-2026.6-py2.py3-none-any.whl.metadata (22 kB)
+Collecting tzdata=2022.1 (from pandas)
+  Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+Collecting protobuf=3.20 (from tensorboardX)
+  Downloading protobuf-5.29.6-cp38-abi3-manylinux2014_x86_64.whl.metadata (592 bytes)
+Collecting jsonpatch (from visdom)
+  Downloading jsonpatch-1.33-py2.py3-none-any.whl.metadata (3.0 kB)
+Requirement already satisfied requests in usrlocallibpython3.8dist-packages (from visdom) (2.32.4)
+Collecting six (from visdom)
+  Downloading six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+Collecting tornado (from visdom)
+  Downloading tornado-6.4.2-cp38-abi3-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (2.5 kB)
+Collecting websocket-client (from visdom)
+  Downloading websocket_client-1.8.0-py3-none-any.whl.metadata (8.0 kB)
+Collecting zipp=3.1.0 (from importlib-resources=3.2.0-matplotlib)
+  Downloading zipp-3.20.2-py3-none-any.whl.metadata (3.7 kB)
+Collecting jsonpointer=1.9 (from jsonpatch-visdom)
+  Downloading jsonpointer-3.0.0-py2.py3-none-any.whl.metadata (2.3 kB)
+Requirement already satisfied charset_normalizer4,=2 in usrlocallibpython3.8dist-packages (from requests-visdom) (3.5.3)
+Requirement already satisfied idna4,=2.5 in usrlocallibpython3.8dist-packages (from requests-visdom) (3.15)
+Requirement already satisfied urllib33,=1.21.1 in usrlocallibpython3.8dist-packages (from requests-visdom) (2.2.3)
+Requirement already satisfied certifi=2017.4.17 in usrlocallibpython3.8dist-packages (from requests-visdom) (2026.11.20)
+Downloading scipy-1.10.1-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (34.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 34.534.5 MB 1.1 MBs eta 00000
+Downloading matplotlib-3.7.5-cp38-cp38-manylinux_2_12_x86_64.manylinux2010_x86_64.whl (9.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.29.2 MB 315.9 kBs eta 00000
+Downloading opencv_python-5.1.0.95-cp37-abi3-manylinux_2_28_x86_64.whl (79.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 79.279.2 MB 1.4 MBs eta 00000
+Downloading scikit_image-0.21.0-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (13.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 13.913.9 MB 1.4 MBs eta 00000
+Downloading tqdm-4.70.1-py3-none-any.whl (80 kB)
+Downloading PyYAML-6.0.3-cp38-cp38-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (806 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 806.0806.0 kB 1.6 MBs eta 00000
+Downloading h5py-3.11.0-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (5.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.35.3 MB 1.1 MBs eta 00000
+Downloading plotly-7.1.0-py3-none-any.whl (9.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.79.7 MB 975.2 kBs eta 00000
+Downloading configargparse-1.10.2-py3-none-any.whl (49 kB)
+Downloading pandas-2.0.3-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (12.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.412.4 MB 1.1 MBs eta 00000
+Downloading seaborn-0.13.2-py3-none-any.whl (294 kB)
+Downloading imageio-2.35.1-py3-none-any.whl (315 kB)
+Downloading tensorboardX-2.6.2.2-py2.py3-none-any.whl (101 kB)
+Downloading dominate-2.9.1-py2.py3-none-any.whl (29 kB)
+Downloading yacs-0.1.8-py3-none-any.whl (14 kB)
+Downloading easydict-1.15-py3-none-any.whl (7.0 kB)
+Downloading pycocotools-2.0.7-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (439 kB)
+Downloading json_tricks-3.19.0-py2.py3-none-any.whl (27 kB)
+Downloading contourpy-1.1.1-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (301 kB)
+Downloading cycler-0.12.1-py3-none-any.whl (8.3 kB)
+Downloading fonttools-4.57.0-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (4.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.74.7 MB 892.5 kBs eta 00000
+Downloading importlib_resources-6.4.5-py3-none-any.whl (36 kB)
+Downloading kiwisolver-1.4.7-cp38-cp38-manylinux_2_5_x86_64.manylinux1_x86_64.whl (1.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.21.2 MB 1.4 MBs eta 00000
+Downloading lazy_loader-0.4-py3-none-any.whl (12 kB)
+Downloading narwhals-1.42.1-py3-none-any.whl (359 kB)
+Downloading networkx-3.1-py3-none-any.whl (2.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.12.1 MB 1.7 MBs eta 00000
+Downloading packaging-26.2-py3-none-any.whl (100 kB)
+Downloading protobuf-5.29.6-cp38-abi3-manylinux2014_x86_64.whl (320 kB)
+Downloading pyparsing-3.1.4-py3-none-any.whl (104 kB)
+Downloading python_dateutil-3.0.0-py2.py3-none-any.whl (94 kB)
+Downloading pytz-2026.6-py2.py3-none-any.whl (506 kB)
+Downloading PyWavelets-1.4.1-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (6.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.96.9 MB 1.3 MBs eta 00000
+Downloading six-1.17.0-py2.py3-none-any.whl (11 kB)
+Downloading tifffile-2023.7.10-py3-none-any.whl (220 kB)
+Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Downloading jsonpatch-1.33-py2.py3-none-any.whl (12 kB)
+Downloading tornado-6.4.2-cp38-abi3-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl (437 kB)
+Downloading websocket_client-1.8.0-py3-none-any.whl (58 kB)
+Downloading jsonpointer-3.0.0-py2.py3-none-any.whl (7.6 kB)
+Downloading zipp-3.20.2-py3-none-any.whl (9.2 kB)
+Building wheels for collected packages visdom
+  Building wheel for visdom (setup.py) started
+  Building wheel for visdom (setup.py) finished with status 'done'
+  Created wheel for visdom filename=visdom-0.2.4-py3-none-any.whl size=1408188 sha256=767170fe679b3ce485fb64cc8720e7e18bf75179c453eb84e6589f1690284211
+  Stored in directory tmppip-ephem-wheel-cache-7d_54s5bwheelsfbb1fcb05c2c1930a412f01bd07dacaeb5fd8cc4bcccf71c835b0281
+Successfully built visdom
+Installing collected packages pytz, json_tricks, easydict, zipp, websocket-client, tzdata, tqdm, tornado, tifffile, six, scipy, pyyaml, PyWavelets, pyparsing, protobuf, packaging, opencv-python, networkx, narwhals, kiwisolver, jsonpointer, imageio, h5py, fonttools, dominate, cycler, contourpy, configargparse, yacs, tensorboardX, python-dateutil, plotly, lazy_loader, jsonpatch, importlib-resources, visdom, scikit-image, pandas, matplotlib, seaborn, pycocotools
+Successfully installed PyWavelets-1.4.1 configargparse-1.10.2 contourpy-1.1.1 cycler-0.12.1 dominate-2.9.1 easydict-1.15 fonttools-4.57.0 h5py-3.11.0 imageio-2.35.1 importlib-resources-6.4.5 json_tricks-3.19.0 jsonpatch-1.33 jsonpointer-3.0.0 kiwisolver-1.4.7 lazy_loader-0.4 matplotlib-3.7.5 narwhals-1.42.1 networkx-3.1 opencv-python-5.1.0.95 packaging-26.2 pandas-2.0.3 plotly-7.1.0 protobuf-5.29.6 pycocotools-2.0.7 pyparsing-3.1.4 python-dateutil-3.0.0 pytz-2026.6 pyyaml-6.0.3 scikit-image-0.21.0 scipy-1.10.1 seaborn-0.13.2 six-1.17.0 tensorboardX-2.6.2.2 tifffile-2023.7.10 tornado-6.4.2 tqdm-4.70.1 tzdata-2026.6 visdom-0.2.4 websocket-client-1.8.0 yacs-0.1.8 zipp-3.20.2
+WARNING Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead httpspip.pypa.iowarningsvenv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+ --- Removed intermediate container f18321f9175b
+ --- dbf5e20972c3
+Step 88  WORKDIR workspace
+ --- Running in ac328c3292ba
+ --- Removed intermediate container ac328c3292ba
+ --- 72c0f21e077e
+
+Successfully built 72c0f21e077e
+Successfully tagged 4065_slp-envlatest
+Recreating slp_4065 ... done
+student@DESKTOP-KBA1A4F~seminor-reposession094065$ sudo docker-compose exec slp-env bash
+root@9b3f717aff4aworkspace# python -c import torch; print(torch.cuda.is_available(), torch.cuda.get_device_name(0))
+True NVIDIA GeForce RTX 4080
+root@9b3f717aff4aworkspace# ls dataSLP
+ls cannot access 'dataSLP' No such file or directory
+root@9b3f717aff4aworkspace# exit
+exit
+student@DESKTOP-KBA1A4F~seminor-reposession094065$ sed -i 'sdatarodataSLPro' docker-compose.yml
+student@DESKTOP-KBA1A4F~seminor-reposession094065$ sudo docker-compose up -d
+Recreating slp_4065_s09 ... done
+student@DESKTOP-KBA1A4F~seminor-reposession094065$ sudo docker-compose exec slp-env bash
+root@b92c4fcb1185workspace# ls dataSLP
+README.md  danaLab  simLab
+root@b92c4fcb1185workspace# MPLBACKEND=Agg python main.py --ds_fd data
+workspacemodelHRpose.py492 SyntaxWarning is with a literal. Did you mean ==
+  or self.pretrained_layers[0] is ''
+----------------- Options ---------------
+                   SLP_fd dataSLPdanaLab
+                  SLP_set danaLab
+               batch_size 60
+          batch_size_pGPU 60
+            bbox_3d_shape (2000, 2000, 2000)
+                bone_type A2J
+                 clipMode 01
+                   cov_li ['uncover', 'cover1', 'cover2']
+                depth_dim 64
+              display_env main
+               display_id -1
+            display_ncols 3
+             display_port 8097
+           display_server httplocalhost
+          display_winsize 256
+                    ds_fd data
+                end_epoch 100
+               epoch_step -1
+                  exp_dir workspaceoutputSLP_IR_u12_HRpose_ts1
+                 fc_depth 50.0
+                  gpu_ids [0]
+                   if_adj y
+                    if_bb False
+             if_finalTest n
+              if_flipTest True
+              if_gtRtTest y
+             if_loadPreds n
+                if_pinMem True
+                  if_test False
+             if_test_ckpt n
+                ifb_debug False
+                init_type xavier
+                 input_nc 1
+              input_shape (256, 256)
+                  log_dir workspaceoutputSLP_IR_u12_HRpose_ts1log
+                       lr 0.001
+             lr_dec_epoch [70, 90]
+            lr_dec_factor 0.1
+                lr_policy multi_step
+                  mod_src ['IR']
+                    model HRpose
+                modelConf configHRpose.conf
+                model_dir workspaceoutputSLP_IR_u12_HRpose_ts1model_dump
+               n_layers_D 3
+                 n_thread 10
+                     name SLP_IR_u12_HRpose_ts1
+                   net_BB res50
+                   nmTest SLP-danaLab_exp
+                  no_html False
+                 num_gpus 1
+                optimizer adam
+                  out_shp [64, 64, -1]
+               output_dir workspaceoutput
+               pixel_mean (0.485, 0.456, 0.406)
+                pixel_std (0.229, 0.224, 0.225)
+                     prep jt_hm
+               print_freq 10
+                  rst_dir workspaceoutputSLP_IR_u12_HRpose_ts1result
+                save_step 1
+              start_epoch -1
+          suffix_exp_test exp
+         suffix_exp_train ts1
+          suffix_ptn_test {testset}-{SLP_set}
+         suffix_ptn_train {model}
+               svVis_step 1
+                   sz_pch (256, 256)
+                  testImg None
+                 testIter -1
+                 test_par test
+                  testset SLP
+                trainIter -1
+                 trainset ['SLP']
+         update_html_freq 10
+              use_gt_info True
+                 use_html False
+                  vis_dir workspaceoutputSLP_IR_u12_HRpose_ts1vistest
+             vis_test_dir workspaceoutputSLP_IR_u12_HRpose_ts1vistestSLP_danaLab
+                  web_dir workspaceoutputSLP_IR_u12_HRpose_ts1web
+              yn_flipTest y
+----------------- End -------------------
+Traceback (most recent call last)
+  File main.py, line 447, in module
+    main()
+  File main.py, line 324, in main
+    SLP_rd_train = SLP_RD(opts, phase='train')  # all test result
+  File workspacedataSLP_RD.py, line 197, in __init__
+    self.phys_arr = phys_arr.astype(np.float)  # all list
+  File usrlocallibpython3.8dist-packagesnumpy__init__.py, line 305, in __getattr__
+    raise AttributeError(__former_attrs__[attr])
+AttributeError module 'numpy' has no attribute 'float'.
+`np.float` was a deprecated alias for the builtin `float`. To avoid this error in existing code, use `float` by itself. Doing this will not modify any behavior and is safe. If you specifically wanted the numpy scalar type, use `np.float64` here.
+The aliases was originally deprecated in NumPy 1.20; for more details and guidance see the original release note at
+    httpsnumpy.orgdevdocsrelease1.20.0-notes.html#deprecations
+root@b92c4fcb1185workspace# pip install numpy==1.23.5
+Collecting numpy==1.23.5
+  Downloading numpy-1.23.5-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (2.3 kB)
+Downloading numpy-1.23.5-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (17.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 17.117.1 MB 10.7 MBs eta 00000
+Installing collected packages numpy
+  Attempting uninstall numpy
+    Found existing installation numpy 1.24.4
+    Uninstalling numpy-1.24.4
+      Successfully uninstalled numpy-1.24.4
+Successfully installed numpy-1.23.5
+WARNING Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead httpspip.pypa.iowarningsvenv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+root@b92c4fcb1185workspace# MPLBACKEND=Agg python main.py --ds_fd data
+----------------- Options ---------------
+                   SLP_fd dataSLPdanaLab
+                  SLP_set danaLab
+               batch_size 60
+          batch_size_pGPU 60
+            bbox_3d_shape (2000, 2000, 2000)
+                bone_type A2J
+                 clipMode 01
+                   cov_li ['uncover', 'cover1', 'cover2']
+                depth_dim 64
+              display_env main
+               display_id -1
+            display_ncols 3
+             display_port 8097
+           display_server httplocalhost
+          display_winsize 256
+                    ds_fd data
+                end_epoch 100
+               epoch_step -1
+                  exp_dir workspaceoutputSLP_IR_u12_HRpose_ts1
+                 fc_depth 50.0
+                  gpu_ids [0]
+                   if_adj y
+                    if_bb False
+             if_finalTest n
+              if_flipTest True
+              if_gtRtTest y
+             if_loadPreds n
+                if_pinMem True
+                  if_test False
+             if_test_ckpt n
+                ifb_debug False
+                init_type xavier
+                 input_nc 1
+              input_shape (256, 256)
+                  log_dir workspaceoutputSLP_IR_u12_HRpose_ts1log
+                       lr 0.001
+             lr_dec_epoch [70, 90]
+            lr_dec_factor 0.1
+                lr_policy multi_step
+                  mod_src ['IR']
+                    model HRpose
+                modelConf configHRpose.conf
+                model_dir workspaceoutputSLP_IR_u12_HRpose_ts1model_dump
+               n_layers_D 3
+                 n_thread 10
+                     name SLP_IR_u12_HRpose_ts1
+                   net_BB res50
+                   nmTest SLP-danaLab_exp
+                  no_html False
+                 num_gpus 1
+                optimizer adam
+                  out_shp [64, 64, -1]
+               output_dir workspaceoutput
+               pixel_mean (0.485, 0.456, 0.406)
+                pixel_std (0.229, 0.224, 0.225)
+                     prep jt_hm
+               print_freq 10
+                  rst_dir workspaceoutputSLP_IR_u12_HRpose_ts1result
+                save_step 1
+              start_epoch -1
+          suffix_exp_test exp
+         suffix_exp_train ts1
+          suffix_ptn_test {testset}-{SLP_set}
+         suffix_ptn_train {model}
+               svVis_step 1
+                   sz_pch (256, 256)
+                  testImg None
+                 testIter -1
+                 test_par test
+                  testset SLP
+                trainIter -1
+                 trainset ['SLP']
+         update_html_freq 10
+              use_gt_info True
+                 use_html False
+                  vis_dir workspaceoutputSLP_IR_u12_HRpose_ts1vistest
+             vis_test_dir workspaceoutputSLP_IR_u12_HRpose_ts1vistestSLP_danaLab
+                  web_dir workspaceoutputSLP_IR_u12_HRpose_ts1web
+              yn_flipTest y
+----------------- End -------------------
+initializing SLP 100%████████████████████████████████████████████████████████████████████████████████ 102102 [00010000, 53.02its]
+initializing SLP 100%███████████████████████████████████████████████████████████████████████████████ 102102 [00000000, 131.32its]
+12-10 011640
+Total Parameters 28,534,862
+----------------------------------------------------------------------------------------------------------------------------------
+Total Multiply Adds (For Convolution and Linear Layers only) 9.475341796875 GFLOPs
+----------------------------------------------------------------------------------------------------------------------------------
+Number of Layers
+Conv2d  293 layers   BatchNorm2d  292 layers   ReLU  261 layers   Bottleneck  4 layers   BasicBlock  104 layers   Upsample  28 layers   HighResolutionModule  8 layers
+12-10 011646 Epoch [0][0203]        Time 4.439s (4.439s)    Speed 13.5 sampless    Data 1.489s (1.489s)    Loss 0.00198 (0.00198)  Accuracy 0.037 (0.037)
+12-10 011650 Epoch [0][10203]       Time 0.428s (0.786s)    Speed 140.4 sampless   Data 0.000s (0.136s)    Loss 0.00225 (0.01141)  Accuracy 0.017 (0.015)
+12-10 011654 Epoch [0][20203]       Time 0.440s (0.608s)    Speed 136.5 sampless   Data 0.000s (0.071s)    Loss 0.00153 (0.00676)  Accuracy 0.051 (0.024)
+12-10 011658 Epoch [0][30203]       Time 0.417s (0.546s)    Speed 143.8 sampless   Data 0.000s (0.048s)    Loss 0.00150 (0.00506)  Accuracy 0.056 (0.033)
+12-10 011702 Epoch [0][40203]       Time 0.418s (0.515s)    Speed 143.4 sampless   Data 0.000s (0.037s)    Loss 0.00143 (0.00419)  Accuracy 0.102 (0.038)
+12-10 011707 Epoch [0][50203]       Time 0.414s (0.496s)    Speed 145.1 sampless   Data 0.000s (0.030s)    Loss 0.00144 (0.00365)  Accuracy 0.108 (0.047)
+12-10 011711 Epoch [0][60203]       Time 0.417s (0.483s)    Speed 143.7 sampless   Data 0.000s (0.025s)    Loss 0.00144 (0.00329)  Accuracy 0.128 (0.057)
+12-10 011715 Epoch [0][70203]       Time 0.418s (0.474s)    Speed 143.6 sampless   Data 0.000s (0.021s)    Loss 0.00142 (0.00303)  Accuracy 0.136 (0.068)
+12-10 011719 Epoch [0][80203]       Time 0.415s (0.467s)    Speed 144.7 sampless   Data 0.000s (0.019s)    Loss 0.00140 (0.00283)  Accuracy 0.149 (0.078)
+12-10 011723 Epoch [0][90203]       Time 0.412s (0.463s)    Speed 145.5 sampless   Data 0.000s (0.017s)    Loss 0.00136 (0.00267)  Accuracy 0.167 (0.088)
+12-10 011728 Epoch [0][100203]      Time 0.417s (0.459s)    Speed 143.9 sampless   Data 0.000s (0.015s)    Loss 0.00134 (0.00254)  Accuracy 0.184 (0.096)
+12-10 011732 Epoch [0][110203]      Time 0.482s (0.456s)    Speed 124.5 sampless   Data 0.000s (0.014s)    Loss 0.00133 (0.00243)  Accuracy 0.178 (0.104)
+12-10 011736 Epoch [0][120203]      Time 0.463s (0.455s)    Speed 129.7 sampless   Data 0.000s (0.013s)    Loss 0.00131 (0.00234)  Accuracy 0.208 (0.111)
+12-10 011741 Epoch [0][130203]      Time 0.416s (0.453s)    Speed 144.2 sampless   Data 0.000s (0.012s)    Loss 0.00130 (0.00226)  Accuracy 0.230 (0.120)
+12-10 011745 Epoch [0][140203]      Time 0.442s (0.452s)    Speed 135.7 sampless   Data 0.000s (0.011s)    Loss 0.00128 (0.00219)  Accuracy 0.264 (0.129)
+12-10 011749 Epoch [0][150203]      Time 0.417s (0.450s)    Speed 143.8 sampless   Data 0.000s (0.010s)    Loss 0.00124 (0.00213)  Accuracy 0.266 (0.137)
+12-10 011753 Epoch [0][160203]      Time 0.409s (0.448s)    Speed 146.8 sampless   Data 0.000s (0.010s)    Loss 0.00125 (0.00207)  Accuracy 0.286 (0.145)
+12-10 011758 Epoch [0][170203]      Time 0.415s (0.446s)    Speed 144.7 sampless   Data 0.000s (0.009s)    Loss 0.00125 (0.00202)  Accuracy 0.288 (0.153)
+12-10 011802 Epoch [0][180203]      Time 0.416s (0.444s)    Speed 144.2 sampless   Data 0.000s (0.009s)    Loss 0.00122 (0.00198)  Accuracy 0.335 (0.161)
+12-10 011806 Epoch [0][190203]      Time 0.417s (0.443s)    Speed 144.0 sampless   Data 0.000s (0.008s)    Loss 0.00121 (0.00194)  Accuracy 0.296 (0.168)
+12-10 011810 Epoch [0][200203]      Time 0.411s (0.442s)    Speed 146.1 sampless   Data 0.000s (0.008s)    Loss 0.00120 (0.00191)  Accuracy 0.332 (0.174)
+12-10 011812 Test [027]     Time 1.170 (1.170)      Loss 0.0012 (0.0012)    Accuracy 0.361 (0.361)
+12-10 011814 Test [1027]    Time 0.206 (0.297)      Loss 0.0012 (0.0012)    Accuracy 0.388 (0.380)
+12-10 011816 Test [2027]    Time 0.207 (0.254)      Loss 0.0012 (0.0012)    Accuracy 0.391 (0.368)
+12-10 011818              R_Ankle    R_Knee     R_Hip     L_Hip    L_Knee   L_Ankle   R_Wrist   R_ElbowR_ShoulderL_Shoulder   L_Elbow   L_Wrist    Thorax      Head     total
+12-10 011818    pckh0.5      12.7      12.0      33.6      28.9      10.6      13.0      12.8      11.9      24.5      37.9      12.0      13.1      84.9      74.8      27.3
+12-10 011818 = saving checkpoint to workspaceoutputSLP_IR_u12_HRpose_ts1model_dump
+12-10 011820 Epoch [1][0203]        Time 1.540s (1.540s)    Speed 39.0 sampless    Data 0.991s (0.991s)    Loss 0.00120 (0.00120)  Accuracy 0.328 (0.328)
+12-10 011824 Epoch [1][10203]       Time 0.422s (0.518s)    Speed 142.0 sampless   Data 0.000s (0.090s)    Loss 0.00121 (0.00119)  Accuracy 0.305 (0.330)
+12-10 011828 Epoch [1][20203]       Time 0.413s (0.469s)    Speed 145.3 sampless   Data 0.000s (0.047s)    Loss 0.00121 (0.00119)  Accuracy 0.285 (0.329)
+12-10 011833 Epoch [1][30203]       Time 0.420s (0.452s)    Speed 142.7 sampless   Data 0.000s (0.032s)    Loss 0.00115 (0.00119)  Accuracy 0.363 (0.332)
+12-10 011837 Epoch [1][40203]       Time 0.419s (0.444s)    Speed 143.0 sampless   Data 0.000s (0.024s)    Loss 0.00121 (0.00119)  Accuracy 0.288 (0.333)
+12-10 011841 Epoch [1][50203]       Time 0.419s (0.438s)    Speed 143.2 sampless   Data 0.000s (0.020s)    Loss 0.00118 (0.00119)  Accuracy 0.361 (0.335)
+12-10 011845 Epoch [1][60203]       Time 0.417s (0.434s)    Speed 144.1 sampless   Data 0.000s (0.017s)    Loss 0.00118 (0.00118)  Accuracy 0.327 (0.337)
+12-10 011849 Epoch [1][70203]       Time 0.406s (0.431s)    Speed 147.8 sampless   Data 0.000s (0.014s)    Loss 0.00117 (0.00118)  Accuracy 0.333 (0.342)
+12-10 011853 Epoch [1][80203]       Time 0.409s (0.429s)    Speed 146.8 sampless   Data 0.000s (0.013s)    Loss 0.00116 (0.00118)  Accuracy 0.356 (0.345)
+12-10 011857 Epoch [1][90203]       Time 0.409s (0.427s)    Speed 146.8 sampless   Data 0.000s (0.011s)    Loss 0.00115 (0.00118)  Accuracy 0.367 (0.348)
+12-10 011902 Epoch [1][100203]      Time 0.413s (0.426s)    Speed 145.2 sampless   Data 0.000s (0.010s)    Loss 0.00113 (0.00117)  Accuracy 0.386 (0.351)
+12-10 011906 Epoch [1][110203]      Time 0.411s (0.425s)    Speed 146.0 sampless   Data 0.000s (0.009s)    Loss 0.00115 (0.00117)  Accuracy 0.392 (0.357)
+12-10 011910 Epoch [1][120203]      Time 0.412s (0.424s)    Speed 145.6 sampless   Data 0.000s (0.008s)    Loss 0.00124 (0.00117)  Accuracy 0.357 (0.356)
+12-10 011914 Epoch [1][130203]      Time 0.413s (0.423s)    Speed 145.5 sampless   Data 0.000s (0.008s)    Loss 0.00117 (0.00118)  Accuracy 0.366 (0.357)
+12-10 011918 Epoch [1][140203]      Time 0.484s (0.425s)    Speed 123.9 sampless   Data 0.000s (0.007s)    Loss 0.00115 (0.00118)  Accuracy 0.403 (0.358)
+12-10 011923 Epoch [1][150203]      Time 0.460s (0.428s)    Speed 130.4 sampless   Data 0.000s (0.007s)    Loss 0.00118 (0.00117)  Accuracy 0.348 (0.360)
+12-10 011928 Epoch [1][160203]      Time 0.482s (0.431s)    Speed 124.5 sampless   Data 0.000s (0.006s)    Loss 0.00115 (0.00117)  Accuracy 0.373 (0.362)
+12-10 011933 Epoch [1][170203]      Time 0.438s (0.433s)    Speed 136.9 sampless   Data 0.000s (0.006s)    Loss 0.00113 (0.00117)  Accuracy 0.402 (0.365)
+12-10 011937 Epoch [1][180203]      Time 0.417s (0.435s)    Speed 143.8 sampless   Data 0.000s (0.006s)    Loss 0.00114 (0.00117)  Accuracy 0.419 (0.368)
+12-10 011942 Epoch [1][190203]      Time 0.480s (0.437s)    Speed 124.9 sampless   Data 0.000s (0.006s)    Loss 0.00108 (0.00116)  Accuracy 0.459 (0.371)
+12-10 011947 Epoch [1][200203]      Time 0.419s (0.439s)    Speed 143.3 sampless   Data 0.000s (0.005s)    Loss 0.00117 (0.00116)  Accuracy 0.364 (0.373)
+12-10 011948 Test [027]     Time 0.915 (0.915)      Loss 0.0010 (0.0010)    Accuracy 0.632 (0.632)
+12-10 011950 Test [1027]    Time 0.205 (0.273)      Loss 0.0010 (0.0010)    Accuracy 0.564 (0.581)
+12-10 011953 Test [2027]    Time 0.206 (0.241)      Loss 0.0010 (0.0010)    Accuracy 0.534 (0.561)
+12-10 011954              R_Ankle    R_Knee     R_Hip     L_Hip    L_Knee   L_Ankle   R_Wrist   R_ElbowR_ShoulderL_Shoulder   L_Elbow   L_Wrist    Thorax      Head     total
+12-10 011954    pckh0.5      48.2      34.7      46.2      42.7      31.9      45.9      17.2      34.5      53.3      56.0      35.3      17.5      90.5      91.4      46.1
+12-10 011954 = saving checkpoint to workspaceoutputSLP_IR_u12_HRpose_ts1model_dump
+12-10 011956 Epoch [2][0203]        Time 1.471s (1.471s)    Speed 40.8 sampless    Data 0.945s (0.945s)    Loss 0.00107 (0.00107)  Accuracy 0.459 (0.459)
+12-10 012000 Epoch [2][10203]       Time 0.413s (0.517s)    Speed 145.3 sampless   Data 0.000s (0.086s)    Loss 0.00112 (0.00110)  Accuracy 0.438 (0.436)
+12-10 012005 Epoch [2][20203]       Time 0.426s (0.475s)    Speed 140.8 sampless   Data 0.000s (0.045s)    Loss 0.00111 (0.00110)  Accuracy 0.412 (0.433)
+12-10 012009 Epoch [2][30203]       Time 0.438s (0.460s)    Speed 136.9 sampless   Data 0.000s (0.031s)    Loss 0.00108 (0.00109)  Accuracy 0.442 (0.443)
+12-10 012013 Epoch [2][40203]       Time 0.445s (0.454s)    Speed 134.8 sampless   Data 0.000s (0.023s)    Loss 0.00106 (0.00109)  Accuracy 0.480 (0.449)
+12-10 012018 Epoch [2][50203]       Time 0.426s (0.451s)    Speed 140.8 sampless   Data 0.000s (0.019s)    Loss 0.00106 (0.00109)  Accuracy 0.491 (0.454)
+12-10 012022 Epoch [2][60203]       Time 0.482s (0.453s)    Speed 124.4 sampless   Data 0.000s (0.016s)    Loss 0.00115 (0.00108)  Accuracy 0.419 (0.455)
+12-10 012027 Epoch [2][70203]       Time 0.477s (0.452s)    Speed 125.9 sampless   Data 0.000s (0.014s)    Loss 0.00107 (0.00108)  Accuracy 0.468 (0.456)
+12-10 012031 Epoch [2][80203]       Time 0.475s (0.451s)    Speed 126.3 sampless   Data 0.000s (0.012s)    Loss 0.00104 (0.00108)  Accuracy 0.505 (0.459)
+12-10 012036 Epoch [2][90203]       Time 0.460s (0.453s)    Speed 130.6 sampless   Data 0.000s (0.011s)    Loss 0.00102 (0.00107)  Accuracy 0.508 (0.463)
+12-10 012041 Epoch [2][100203]      Time 0.471s (0.455s)    Speed 127.4 sampless   Data 0.000s (0.010s)    Loss 0.00102 (0.00107)  Accuracy 0.521 (0.466)
+12-10 012045 Epoch [2][110203]      Time 0.416s (0.453s)    Speed 144.2 sampless   Data 0.000s (0.009s)    Loss 0.00109 (0.00107)  Accuracy 0.458 (0.467)
+12-10 012049 Epoch [2][120203]      Time 0.418s (0.450s)    Speed 143.7 sampless   Data 0.000s (0.008s)    Loss 0.00104 (0.00107)  Accuracy 0.499 (0.471)
+12-10 012053 Epoch [2][130203]      Time 0.418s (0.448s)    Speed 143.5 sampless   Data 0.000s (0.008s)    Loss 0.00103 (0.00106)  Accuracy 0.555 (0.476)
+12-10 012058 Epoch [2][140203]      Time 0.407s (0.445s)    Speed 147.3 sampless   Data 0.000s (0.007s)    Loss 0.00100 (0.00106)  Accuracy 0.519 (0.479)
+12-10 012102 Epoch [2][150203]      Time 0.413s (0.443s)    Speed 145.2 sampless   Data 0.000s (0.007s)    Loss 0.00099 (0.00106)  Accuracy 0.544 (0.482)
+12-10 012106 Epoch [2][160203]      Time 0.422s (0.442s)    Speed 142.2 sampless   Data 0.000s (0.006s)    Loss 0.00098 (0.00105)  Accuracy 0.548 (0.485)
+12-10 012110 Epoch [2][170203]      Time 0.417s (0.440s)    Speed 143.9 sampless   Data 0.000s (0.006s)    Loss 0.00101 (0.00105)  Accuracy 0.524 (0.488)
+12-10 012114 Epoch [2][180203]      Time 0.416s (0.439s)    Speed 144.2 sampless   Data 0.000s (0.006s)    Loss 0.00104 (0.00105)  Accuracy 0.529 (0.491)
+12-10 012119 Epoch [2][190203]      Time 0.469s (0.439s)    Speed 127.9 sampless   Data 0.000s (0.005s)    Loss 0.00096 (0.00104)  Accuracy 0.535 (0.493)
+12-10 012123 Epoch [2][200203]      Time 0.482s (0.440s)    Speed 124.6 sampless   Data 0.000s (0.005s)    Loss 0.00101 (0.00104)  Accuracy 0.530 (0.495)
+12-10 012125 Test [027]     Time 0.970 (0.970)      Loss 0.0008 (0.0008)    Accuracy 0.710 (0.710)
+12-10 012127 Test [1027]    Time 0.210 (0.277)      Loss 0.0009 (0.0008)    Accuracy 0.637 (0.673)
+12-10 012129 Test [2027]    Time 0.210 (0.245)      Loss 0.0009 (0.0009)    Accuracy 0.647 (0.656)
+12-10 012130              R_Ankle    R_Knee     R_Hip     L_Hip    L_Knee   L_Ankle   R_Wrist   R_ElbowR_ShoulderL_Shoulder   L_Elbow   L_Wrist    Thorax      Head     total
+12-10 012130    pckh0.5      54.8      58.8      52.8      47.8      54.9      56.5      27.3      50.6      68.9      66.6      47.7      22.5      94.9      94.3      57.0
+12-10 012130 = saving checkpoint to workspaceoutputSLP_IR_u12_HRpose_ts1model_dump
+12-10 012133 Epoch [3][0203]        Time 1.492s (1.492s)    Speed 40.2 sampless    Data 0.921s (0.921s)    Loss 0.00101 (0.00101)  Accuracy 0.519 (0.519)
+12-10 012138 Epoch [3][10203]       Time 0.459s (0.538s)    Speed 130.7 sampless   Data 0.000s (0.084s)    Loss 0.00099 (0.00099)  Accuracy 0.577 (0.540)
+12-10 012142 Epoch [3][20203]       Time 0.451s (0.491s)    Speed 133.0 sampless   Data 0.000s (0.044s)    Loss 0.00101 (0.00099)  Accuracy 0.520 (0.541)
+12-10 012146 Epoch [3][30203]       Time 0.443s (0.476s)    Speed 135.5 sampless   Data 0.000s (0.030s)    Loss 0.00096 (0.00098)  Accuracy 0.560 (0.545)
+12-10 012151 Epoch [3][40203]       Time 0.412s (0.460s)    Speed 145.5 sampless   Data 0.000s (0.023s)    Loss 0.00090 (0.00098)  Accuracy 0.609 (0.549)
+12-10 012155 Epoch [3][50203]       Time 0.429s (0.452s)    Speed 139.7 sampless   Data 0.000s (0.018s)    Loss 0.00097 (0.00098)  Accuracy 0.578 (0.552)
+12-10 012159 Epoch [3][60203]       Time 0.415s (0.446s)    Speed 144.5 sampless   Data 0.000s (0.015s)    Loss 0.00100 (0.00098)  Accuracy 0.518 (0.551)
+12-10 012203 Epoch [3][70203]       Time 0.410s (0.441s)    Speed 146.4 sampless   Data 0.000s (0.013s)    Loss 0.00103 (0.00098)  Accuracy 0.482 (0.549)
+12-10 012207 Epoch [3][80203]       Time 0.413s (0.438s)    Speed 145.3 sampless   Data 0.000s (0.012s)    Loss 0.00098 (0.00099)  Accuracy 0.549 (0.547)
+12-10 012211 Epoch [3][90203]       Time 0.426s (0.436s)    Speed 140.7 sampless   Data 0.000s (0.010s)    Loss 0.00095 (0.00099)  Accuracy 0.561 (0.546)
+12-10 012216 Epoch [3][100203]      Time 0.424s (0.434s)    Speed 141.4 sampless   Data 0.000s (0.009s)    Loss 0.00093 (0.00098)  Accuracy 0.584 (0.548)
+12-10 012220 Epoch [3][110203]      Time 0.420s (0.433s)    Speed 142.9 sampless   Data 0.000s (0.009s)    Loss 0.00094 (0.00098)  Accuracy 0.606 (0.551)
+12-10 012224 Epoch [3][120203]      Time 0.419s (0.431s)    Speed 143.1 sampless   Data 0.000s (0.008s)    Loss 0.00095 (0.00098)  Accuracy 0.558 (0.552)
+12-10 012228 Epoch [3][130203]      Time 0.419s (0.430s)    Speed 143.3 sampless   Data 0.000s (0.007s)    Loss 0.00094 (0.00097)  Accuracy 0.590 (0.555)
+12-10 012232 Epoch [3][140203]      Time 0.414s (0.429s)    Speed 145.1 sampless   Data 0.000s (0.007s)    Loss 0.00091 (0.00097)  Accuracy 0.590 (0.557)
+12-10 012236 Epoch [3][150203]      Time 0.424s (0.429s)    Speed 141.4 sampless   Data 0.000s (0.006s)    Loss 0.00097 (0.00097)  Accuracy 0.541 (0.559)
+12-10 012241 Epoch [3][160203]      Time 0.413s (0.428s)    Speed 145.3 sampless   Data 0.000s (0.006s)    Loss 0.00095 (0.00097)  Accuracy 0.567 (0.561)
+12-10 012245 Epoch [3][170203]      Time 0.421s (0.428s)    Speed 142.6 sampless   Data 0.000s (0.006s)    Loss 0.00093 (0.00096)  Accuracy 0.582 (0.564)
+12-10 012249 Epoch [3][180203]      Time 0.420s (0.427s)    Speed 142.9 sampless   Data 0.000s (0.005s)    Loss 0.00089 (0.00096)  Accuracy 0.629 (0.566)
+12-10 012253 Epoch [3][190203]      Time 0.414s (0.427s)    Speed 145.0 sampless   Data 0.000s (0.005s)    Loss 0.00092 (0.00096)  Accuracy 0.570 (0.568)
+12-10 012257 Epoch [3][200203]      Time 0.419s (0.426s)    Speed 143.2 sampless   Data 0.000s (0.005s)    Loss 0.00090 (0.00096)  Accuracy 0.630 (0.570)
+12-10 012259 Test [027]     Time 1.040 (1.040)      Loss 0.0007 (0.0007)    Accuracy 0.814 (0.814)
+12-10 012301 Test [1027]    Time 0.208 (0.285)      Loss 0.0009 (0.0008)    Accuracy 0.679 (0.740)
+12-10 012303 Test [2027]    Time 0.207 (0.248)      Loss 0.0008 (0.0008)    Accuracy 0.739 (0.728)
+12-10 012305              R_Ankle    R_Knee     R_Hip     L_Hip    L_Knee   L_Ankle   R_Wrist   R_ElbowR_ShoulderL_Shoulder   L_Elbow   L_Wrist    Thorax      Head     total
+12-10 012305    pckh0.5      59.9      71.1      71.8      69.2      67.7      60.0      38.1      56.7      72.4      65.9      55.1      35.1      96.7      94.1      65.3
+12-10 012305 = saving checkpoint to workspaceoutputSLP_IR_u12_HRpose_ts1model_dump
+12-10 012307 Epoch [4][0203]        Time 1.546s (1.546s)    Speed 38.8 sampless    Data 0.995s (0.995s)    Loss 0.00096 (0.00096)  Accuracy 0.547 (0.547)
+12-10 012311 Epoch [4][10203]       Time 0.413s (0.516s)    Speed 145.1 sampless   Data 0.000s (0.091s)    Loss 0.00088 (0.00091)  Accuracy 0.613 (0.604)
+12-10 012315 Epoch [4][20203]       Time 0.419s (0.468s)    Speed 143.3 sampless   Data 0.000s (0.048s)    Loss 0.00084 (0.00090)  Accuracy 0.666 (0.609)
+12-10 012320 Epoch [4][30203]       Time 0.421s (0.451s)    Speed 142.7 sampless   Data 0.000s (0.032s)    Loss 0.00094 (0.00090)  Accuracy 0.571 (0.606)
+12-10 012324 Epoch [4][40203]       Time 0.412s (0.442s)    Speed 145.7 sampless   Data 0.000s (0.025s)    Loss 0.00093 (0.00090)  Accuracy 0.580 (0.608)
+12-10 012328 Epoch [4][50203]       Time 0.419s (0.438s)    Speed 143.3 sampless   Data 0.000s (0.020s)    Loss 0.00089 (0.00090)  Accuracy 0.603 (0.609)
+12-10 012332 Epoch [4][60203]       Time 0.412s (0.434s)    Speed 145.6 sampless   Data 0.000s (0.017s)    Loss 0.00087 (0.00089)  Accuracy 0.636 (0.612)
+12-10 012336 Epoch [4][70203]       Time 0.420s (0.431s)    Speed 142.8 sampless   Data 0.000s (0.014s)    Loss 0.00089 (0.00090)  Accuracy 0.626 (0.610)
+12-10 012340 Epoch [4][80203]       Time 0.407s (0.429s)    Speed 147.5 sampless   Data 0.000s (0.013s)    Loss 0.00087 (0.00089)  Accuracy 0.614 (0.612)
+12-10 012344 Epoch [4][90203]       Time 0.421s (0.427s)    Speed 142.6 sampless   Data 0.000s (0.011s)    Loss 0.00085 (0.00089)  Accuracy 0.660 (0.614)
+12-10 012349 Epoch [4][100203]      Time 0.415s (0.426s)    Speed 144.6 sampless   Data 0.000s (0.010s)    Loss 0.00087 (0.00089)  Accuracy 0.639 (0.616)
+12-10 012353 Epoch [4][110203]      Time 0.410s (0.425s)    Speed 146.4 sampless   Data 0.000s (0.009s)    Loss 0.00082 (0.00088)  Accuracy 0.684 (0.620)
+12-10 012357 Epoch [4][120203]      Time 0.414s (0.424s)    Speed 145.0 sampless   Data 0.000s (0.009s)    Loss 0.00090 (0.00088)  Accuracy 0.594 (0.620)
+12-10 012401 Epoch [4][130203]      Time 0.412s (0.423s)    Speed 145.6 sampless   Data 0.000s (0.008s)    Loss 0.00081 (0.00088)  Accuracy 0.674 (0.622)
+12-10 012405 Epoch [4][140203]      Time 0.407s (0.422s)    Speed 147.4 sampless   Data 0.000s (0.007s)    Loss 0.00079 (0.00088)  Accuracy 0.702 (0.625)
+12-10 012409 Epoch [4][150203]      Time 0.412s (0.422s)    Speed 145.8 sampless   Data 0.000s (0.007s)    Loss 0.00084 (0.00088)  Accuracy 0.647 (0.626)
+12-10 012413 Epoch [4][160203]      Time 0.420s (0.421s)    Speed 142.9 sampless   Data 0.000s (0.006s)    Loss 0.00084 (0.00087)  Accuracy 0.676 (0.628)
+12-10 012418 Epoch [4][170203]      Time 0.415s (0.421s)    Speed 144.4 sampless   Data 0.000s (0.006s)    Loss 0.00085 (0.00087)  Accuracy 0.638 (0.629)
+12-10 012422 Epoch [4][180203]      Time 0.414s (0.421s)    Speed 145.0 sampless   Data 0.000s (0.006s)    Loss 0.00084 (0.00087)  Accuracy 0.660 (0.629)
+12-10 012426 Epoch [4][190203]      Time 0.486s (0.423s)    Speed 123.5 sampless   Data 0.000s (0.006s)    Loss 0.00085 (0.00087)  Accuracy 0.658 (0.630)
+12-10 012431 Epoch [4][200203]      Time 0.472s (0.425s)    Speed 127.1 sampless   Data 0.000s (0.005s)    Loss 0.00081 (0.00087)  Accuracy 0.689 (0.631)
+12-10 012433 Test [027]     Time 0.946 (0.946)      Loss 0.0006 (0.0006)    Accuracy 0.854 (0.854)
+12-10 012435 Test [1027]    Time 0.209 (0.275)      Loss 0.0007 (0.0007)    Accuracy 0.792 (0.788)
+12-10 012437 Test [2027]    Time 0.208 (0.243)      Loss 0.0007 (0.0007)    Accuracy 0.771 (0.766)
+12-10 012438              R_Ankle    R_Knee     R_Hip     L_Hip    L_Knee   L_Ankle   R_Wrist   R_ElbowR_ShoulderL_Shoulder   L_Elbow   L_Wrist    Thorax      Head     total
+12-10 012438    pckh0.5      62.8      74.3      74.6      73.0      72.2      61.4      44.5      61.5      73.5      72.8      63.6      41.4      97.1      95.2      69.1
+12-10 012438 = saving checkpoint to workspaceoutputSLP_IR_u12_HRpose_ts1model_dump
+12-10 012441 Epoch [5][0203]        Time 1.434s (1.434s)    Speed 41.8 sampless    Data 0.891s (0.891s)    Loss 0.00078 (0.00078)  Accuracy 0.700 (0.700)
+12-10 012445 Epoch [5][10203]       Time 0.412s (0.508s)    Speed 145.6 sampless   Data 0.000s (0.081s)    Loss 0.00086 (0.00083)  Accuracy 0.619 (0.668)
+12-10 012449 Epoch [5][20203]       Time 0.410s (0.464s)    Speed 146.4 sampless   Data 0.000s (0.043s)    Loss 0.00085 (0.00084)  Accuracy 0.643 (0.660)
+12-10 012453 Epoch [5][30203]       Time 0.406s (0.447s)    Speed 147.8 sampless   Data 0.000s (0.029s)    Loss 0.00085 (0.00084)  Accuracy 0.648 (0.657)
+12-10 012457 Epoch [5][40203]       Time 0.424s (0.439s)    Speed 141.6 sampless   Data 0.000s (0.022s)    Loss 0.00083 (0.00084)  Accuracy 0.651 (0.654)
+12-10 012501 Epoch [5][50203]       Time 0.411s (0.434s)    Speed 145.8 sampless   Data 0.000s (0.018s)    Loss 0.00082 (0.00084)  Accuracy 0.646 (0.655)
+12-10 012506 Epoch [5][60203]       Time 0.412s (0.431s)    Speed 145.6 sampless   Data 0.000s (0.015s)    Loss 0.00086 (0.00084)  Accuracy 0.628 (0.657)
+12-10 012510 Epoch [5][70203]       Time 0.411s (0.428s)    Speed 146.0 sampless   Data 0.000s (0.013s)    Loss 0.00081 (0.00084)  Accuracy 0.675 (0.658)
+12-10 012514 Epoch [5][80203]       Time 0.411s (0.426s)    Speed 146.2 sampless   Data 0.000s (0.011s)    Loss 0.00080 (0.00083)  Accuracy 0.694 (0.660)
+12-10 012518 Epoch [5][90203]       Time 0.452s (0.426s)    Speed 132.9 sampless   Data 0.000s (0.010s)    Loss 0.00078 (0.00083)  Accuracy 0.696 (0.662)
+12-10 012523 Epoch [5][100203]      Time 0.465s (0.430s)    Speed 129.1 sampless   Data 0.000s (0.009s)    Loss 0.00084 (0.00083)  Accuracy 0.620 (0.661)
+12-10 012527 Epoch [5][110203]      Time 0.419s (0.434s)    Speed 143.3 sampless   Data 0.000s (0.008s)    Loss 0.00082 (0.00083)  Accuracy 0.650 (0.662)
+12-10 012532 Epoch [5][120203]      Time 0.451s (0.435s)    Speed 133.0 sampless   Data 0.000s (0.008s)    Loss 0.00080 (0.00083)  Accuracy 0.683 (0.663)
+12-10 012536 Epoch [5][130203]      Time 0.464s (0.437s)    Speed 129.4 sampless   Data 0.000s (0.007s)    Loss 0.00083 (0.00083)  Accuracy 0.659 (0.663)
+12-10 012541 Epoch [5][140203]      Time 0.446s (0.439s)    Speed 134.5 sampless   Data 0.000s (0.007s)    Loss 0.00079 (0.00083)  Accuracy 0.697 (0.664)
+12-10 012546 Epoch [5][150203]      Time 0.467s (0.440s)    Speed 128.6 sampless   Data 0.000s (0.006s)    Loss 0.00078 (0.00082)  Accuracy 0.686 (0.665)
+12-10 012550 Epoch [5][160203]      Time 0.426s (0.439s)    Speed 141.0 sampless   Data 0.000s (0.006s)    Loss 0.00081 (0.00082)  Accuracy 0.677 (0.665)
+12-10 012554 Epoch [5][170203]      Time 0.431s (0.439s)    Speed 139.2 sampless   Data 0.000s (0.006s)    Loss 0.00078 (0.00082)  Accuracy 0.692 (0.666)
+12-10 012559 Epoch [5][180203]      Time 0.415s (0.439s)    Speed 144.7 sampless   Data 0.000s (0.005s)    Loss 0.00076 (0.00082)  Accuracy 0.719 (0.667)
+12-10 012603 Epoch [5][190203]      Time 0.480s (0.439s)    Speed 125.0 sampless   Data 0.000s (0.005s)    Loss 0.00083 (0.00082)  Accuracy 0.654 (0.668)
+12-10 012608 Epoch [5][200203]      Time 0.433s (0.439s)    Speed 138.5 sampless   Data 0.000s (0.005s)    Loss 0.00077 (0.00082)  Accuracy 0.690 (0.670)
+12-10 012609 Test [027]     Time 0.957 (0.957)      Loss 0.0005 (0.0005)    Accuracy 0.851 (0.851)
+12-10 012611 Test [1027]    Time 0.207 (0.276)      Loss 0.0007 (0.0006)    Accuracy 0.794 (0.829)
+12-10 012613 Test [2027]    Time 0.206 (0.244)      Loss 0.0006 (0.0006)    Accuracy 0.825 (0.809)
+12-10 012615              R_Ankle    R_Knee     R_Hip     L_Hip    L_Knee   L_Ankle   R_Wrist   R_ElbowR_ShoulderL_Shoulder   L_Elbow   L_Wrist    Thorax      Head     total
+12-10 012615    pckh0.5      68.7      74.0      76.4      75.6      73.6      66.9      59.6      66.9      76.2      71.7      68.5      60.2      97.1      97.2      73.8
+12-10 012615 = saving checkpoint to workspaceoutputSLP_IR_u12_HRpose_ts1model_dump
+12-10 012617 Epoch [6][0203]        Time 1.442s (1.442s)    Speed 41.6 sampless    Data 0.865s (0.865s)    Loss 0.00071 (0.00071)  Accuracy 0.732 (0.732)
+12-10 012621 Epoch [6][10203]       Time 0.434s (0.514s)    Speed 138.1 sampless   Data 0.000s (0.079s)    Loss 0.00080 (0.00078)  Accuracy 0.678 (0.696)
+12-10 012626 Epoch [6][20203]       Time 0.433s (0.478s)    Speed 138.6 sampless   Data 0.000s (0.042s)    Loss 0.00083 (0.00079)  Accuracy 0.640 (0.683)
+12-10 012630 Epoch [6][30203]       Time 0.415s (0.460s)    Speed 144.6 sampless   Data 0.000s (0.028s)    Loss 0.00081 (0.00079)  Accuracy 0.674 (0.684)
+12-10 012634 Epoch [6][40203]       Time 0.427s (0.452s)    Speed 140.4 sampless   Data 0.000s (0.021s)    Loss 0.00081 (0.00079)  Accuracy 0.672 (0.687)
+12-10 012638 Epoch [6][50203]       Time 0.419s (0.447s)    Speed 143.4 sampless   Data 0.000s (0.017s)    Loss 0.00081 (0.00079)  Accuracy 0.653 (0.685)
+12-10 012643 Epoch [6][60203]       Time 0.441s (0.446s)    Speed 136.1 sampless   Data 0.000s (0.015s)    Loss 0.00084 (0.00079)  Accuracy 0.645 (0.684)
+12-10 012647 Epoch [6][70203]       Time 0.432s (0.443s)    Speed 139.0 sampless   Data 0.000s (0.013s)    Loss 0.00077 (0.00079)  Accuracy 0.706 (0.687)
+12-10 012651 Epoch [6][80203]       Time 0.405s (0.439s)    Speed 148.2 sampless   Data 0.000s (0.011s)    Loss 0.00080 (0.00079)  Accuracy 0.693 (0.688)
+12-10 012655 Epoch [6][90203]       Time 0.420s (0.436s)    Speed 142.8 sampless   Data 0.000s (0.010s)    Loss 0.00079 (0.00079)  Accuracy 0.684 (0.688)
+12-10 012700 Epoch [6][100203]      Time 0.420s (0.435s)    Speed 142.9 sampless   Data 0.000s (0.009s)    Loss 0.00070 (0.00078)  Accuracy 0.751 (0.691)
+12-10 012704 Epoch [6][110203]      Time 0.415s (0.433s)    Speed 144.5 sampless   Data 0.000s (0.008s)    Loss 0.00076 (0.00078)  Accuracy 0.707 (0.692)
+12-10 012708 Epoch [6][120203]      Time 0.417s (0.432s)    Speed 143.9 sampless   Data 0.000s (0.007s)    Loss 0.00072 (0.00078)  Accuracy 0.746 (0.693)
+12-10 012712 Epoch [6][130203]      Time 0.415s (0.431s)    Speed 144.5 sampless   Data 0.000s (0.007s)    Loss 0.00078 (0.00078)  Accuracy 0.680 (0.694)
+12-10 012716 Epoch [6][140203]      Time 0.421s (0.430s)    Speed 142.4 sampless   Data 0.000s (0.006s)    Loss 0.00082 (0.00078)  Accuracy 0.663 (0.695)
+12-10 012720 Epoch [6][150203]      Time 0.422s (0.429s)    Speed 142.2 sampless   Data 0.000s (0.006s)    Loss 0.00070 (0.00078)  Accuracy 0.744 (0.695)
+12-10 012725 Epoch [6][160203]      Time 0.415s (0.428s)    Speed 144.6 sampless   Data 0.000s (0.006s)    Loss 0.00078 (0.00077)  Accuracy 0.708 (0.697)
+12-10 012729 Epoch [6][170203]      Time 0.423s (0.428s)    Speed 141.9 sampless   Data 0.000s (0.005s)    Loss 0.00078 (0.00077)  Accuracy 0.678 (0.697)
+12-10 012733 Epoch [6][180203]      Time 0.431s (0.427s)    Speed 139.2 sampless   Data 0.000s (0.005s)    Loss 0.00080 (0.00077)  Accuracy 0.675 (0.698)
+12-10 012737 Epoch [6][190203]      Time 0.420s (0.427s)    Speed 142.9 sampless   Data 0.000s (0.005s)    Loss 0.00080 (0.00077)  Accuracy 0.675 (0.697)
+12-10 012741 Epoch [6][200203]      Time 0.419s (0.427s)    Speed 143.1 sampless   Data 0.000s (0.005s)    Loss 0.00074 (0.00077)  Accuracy 0.699 (0.698)
+12-10 012743 Test [027]     Time 0.970 (0.970)      Loss 0.0005 (0.0005)    Accuracy 0.871 (0.871)
+12-10 012745 Test [1027]    Time 0.214 (0.282)      Loss 0.0007 (0.0006)    Accuracy 0.788 (0.830)
+12-10 012747 Test [2027]    Time 0.210 (0.248)      Loss 0.0006 (0.0006)    Accuracy 0.834 (0.816)
+12-10 012749              R_Ankle    R_Knee     R_Hip     L_Hip    L_Knee   L_Ankle   R_Wrist   R_ElbowR_ShoulderL_Shoulder   L_Elbow   L_Wrist    Thorax      Head     total
+12-10 012749    pckh0.5      71.4      76.9      77.9      77.3      73.6      67.5      61.2      67.8      74.6      70.0      70.5      61.0      96.2      96.5      74.5
+12-10 012749 = saving checkpoint to workspaceoutputSLP_IR_u12_HRpose_ts1model_dump
+12-10 012751 Epoch [7][0203]        Time 1.469s (1.469s)    Speed 40.8 sampless    Data 0.906s (0.906s)    Loss 0.00064 (0.00064)  Accuracy 0.810 (0.810)
+12-10 012755 Epoch [7][10203]       Time 0.413s (0.509s)    Speed 145.3 sampless   Data 0.000s (0.083s)    Loss 0.00078 (0.00073)  Accuracy 0.695 (0.720)
+12-10 012759 Epoch [7][20203]       Time 0.413s (0.463s)    Speed 145.4 sampless   Data 0.000s (0.043s)    Loss 0.00069 (0.00074)  Accuracy 0.748 (0.718)
+12-10 012803 Epoch [7][30203]       Time 0.409s (0.447s)    Speed 146.8 sampless   Data 0.000s (0.030s)    Loss 0.00079 (0.00075)  Accuracy 0.677 (0.710)
+12-10 012808 Epoch [7][40203]       Time 0.410s (0.438s)    Speed 146.3 sampless   Data 0.000s (0.022s)    Loss 0.00079 (0.00075)  Accuracy 0.683 (0.705)
+12-10 012812 Epoch [7][50203]       Time 0.419s (0.435s)    Speed 143.1 sampless   Data 0.000s (0.018s)    Loss 0.00075 (0.00075)  Accuracy 0.701 (0.708)
+12-10 012816 Epoch [7][60203]       Time 0.411s (0.432s)    Speed 146.1 sampless   Data 0.000s (0.015s)    Loss 0.00069 (0.00075)  Accuracy 0.781 (0.708)
+12-10 012820 Epoch [7][70203]       Time 0.412s (0.430s)    Speed 145.6 sampless   Data 0.000s (0.013s)    Loss 0.00072 (0.00075)  Accuracy 0.733 (0.710)
+12-10 012824 Epoch [7][80203]       Time 0.418s (0.428s)    Speed 143.6 sampless   Data 0.000s (0.012s)    Loss 0.00077 (0.00075)  Accuracy 0.702 (0.710)
+12-10 012828 Epoch [7][90203]       Time 0.421s (0.427s)    Speed 142.6 sampless   Data 0.000s (0.010s)    Loss 0.00075 (0.00075)  Accuracy 0.701 (0.709)
+12-10 012833 Epoch [7][100203]      Time 0.411s (0.426s)    Speed 146.0 sampless   Data 0.000s (0.009s)    Loss 0.00073 (0.00075)  Accuracy 0.729 (0.710)
+12-10 012837 Epoch [7][110203]      Time 0.409s (0.425s)    Speed 146.8 sampless   Data 0.000s (0.008s)    Loss 0.00072 (0.00075)  Accuracy 0.747 (0.710)
+12-10 012841 Epoch [7][120203]      Time 0.420s (0.425s)    Speed 142.7 sampless   Data 0.000s (0.008s)    Loss 0.00074 (0.00075)  Accuracy 0.707 (0.712)
+12-10 012845 Epoch [7][130203]      Time 0.416s (0.424s)    Speed 144.2 sampless   Data 0.000s (0.007s)    Loss 0.00068 (0.00075)  Accuracy 0.767 (0.713)
+12-10 012849 Epoch [7][140203]      Time 0.419s (0.424s)    Speed 143.1 sampless   Data 0.000s (0.007s)    Loss 0.00072 (0.00074)  Accuracy 0.734 (0.714)
+12-10 012854 Epoch [7][150203]      Time 0.423s (0.424s)    Speed 141.8 sampless   Data 0.000s (0.006s)    Loss 0.00078 (0.00074)  Accuracy 0.675 (0.714)
+12-10 012858 Epoch [7][160203]      Time 0.412s (0.423s)    Speed 145.5 sampless   Data 0.000s (0.006s)    Loss 0.00072 (0.00074)  Accuracy 0.738 (0.714)
+12-10 012902 Epoch [7][170203]      Time 0.414s (0.423s)    Speed 145.0 sampless   Data 0.000s (0.006s)    Loss 0.00069 (0.00074)  Accuracy 0.750 (0.715)
+12-10 012906 Epoch [7][180203]      Time 0.412s (0.422s)    Speed 145.7 sampless   Data 0.000s (0.005s)    Loss 0.00070 (0.00074)  Accuracy 0.768 (0.715)
+12-10 012910 Epoch [7][190203]      Time 0.416s (0.422s)    Speed 144.1 sampless   Data 0.000s (0.005s)    Loss 0.00070 (0.00074)  Accuracy 0.747 (0.715)
+12-10 012914 Epoch [7][200203]      Time 0.411s (0.422s)    Speed 145.8 sampless   Data 0.000s (0.005s)    Loss 0.00068 (0.00074)  Accuracy 0.763 (0.716)
+12-10 012916 Test [027]     Time 0.973 (0.973)      Loss 0.0004 (0.0004)    Accuracy 0.900 (0.900)
+12-10 012918 Test [1027]    Time 0.206 (0.279)      Loss 0.0006 (0.0005)    Accuracy 0.843 (0.857)
+12-10 012920 Test [2027]    Time 0.207 (0.245)      Loss 0.0005 (0.0005)    Accuracy 0.865 (0.840)
+12-10 012921              R_Ankle    R_Knee     R_Hip     L_Hip    L_Knee   L_Ankle   R_Wrist   R_ElbowR_ShoulderL_Shoulder   L_Elbow   L_Wrist    Thorax      Head     total
+12-10 012921    pckh0.5      75.1      80.5      77.0      76.8      78.0      70.4      65.1      71.4      79.0      76.0      71.9      64.0      97.7      96.5      77.1
+12-10 012921 = saving checkpoint to workspaceoutputSLP_IR_u12_HRpose_ts1model_dump
+12-10 012924 Epoch [8][0203]        Time 1.337s (1.337s)    Speed 44.9 sampless    Data 0.808s (0.808s)    Loss 0.00078 (0.00078)  Accuracy 0.666 (0.666)
+12-10 012928 Epoch [8][10203]       Time 0.416s (0.501s)    Speed 144.1 sampless   Data 0.000s (0.074s)    Loss 0.00074 (0.00078)  Accuracy 0.714 (0.679)
+12-10 012932 Epoch [8][20203]       Time 0.421s (0.461s)    Speed 142.4 sampless   Data 0.000s (0.039s)    Loss 0.00077 (0.00077)  Accuracy 0.692 (0.691)
+12-10 012936 Epoch [8][30203]       Time 0.416s (0.446s)    Speed 144.2 sampless   Data 0.000s (0.026s)    Loss 0.00078 (0.00077)  Accuracy 0.687 (0.693)
+12-10 012940 Epoch [8][40203]       Time 0.422s (0.438s)    Speed 142.3 sampless   Data 0.000s (0.020s)    Loss 0.00068 (0.00076)  Accuracy 0.773 (0.698)
+12-10 012945 Epoch [8][50203]       Time 0.415s (0.434s)    Speed 144.5 sampless   Data 0.000s (0.016s)    Loss 0.00070 (0.00076)  Accuracy 0.732 (0.703)
+12-10 012949 Epoch [8][60203]       Time 0.419s (0.431s)    Speed 143.2 sampless   Data 0.000s (0.014s)    Loss 0.00077 (0.00075)  Accuracy 0.678 (0.705)
+12-10 012953 Epoch [8][70203]       Time 0.422s (0.429s)    Speed 142.3 sampless   Data 0.000s (0.012s)    Loss 0.00075 (0.00075)  Accuracy 0.698 (0.708)
+12-10 012957 Epoch [8][80203]       Time 0.421s (0.428s)    Speed 142.5 sampless   Data 0.000s (0.010s)    Loss 0.00073 (0.00074)  Accuracy 0.715 (0.711)
+12-10 013001 Epoch [8][90203]       Time 0.420s (0.426s)    Speed 142.9 sampless   Data 0.000s (0.009s)    Loss 0.00074 (0.00074)  Accuracy 0.703 (0.713)
+12-10 013005 Epoch [8][100203]      Time 0.411s (0.425s)    Speed 146.0 sampless   Data 0.000s (0.008s)    Loss 0.00073 (0.00074)  Accuracy 0.730 (0.715)
+12-10 013010 Epoch [8][110203]      Time 0.422s (0.424s)    Speed 142.1 sampless   Data 0.000s (0.008s)    Loss 0.00069 (0.00073)  Accuracy 0.732 (0.717)
+12-10 013014 Epoch [8][120203]      Time 0.417s (0.423s)    Speed 143.9 sampless   Data 0.000s (0.007s)    Loss 0.00072 (0.00073)  Accuracy 0.727 (0.718)
+12-10 013018 Epoch [8][130203]      Time 0.410s (0.423s)    Speed 146.5 sampless   Data 0.000s (0.006s)    Loss 0.00072 (0.00073)  Accuracy 0.728 (0.718)
+12-10 013022 Epoch [8][140203]      Time 0.414s (0.422s)    Speed 145.0 sampless   Data 0.000s (0.006s)    Loss 0.00076 (0.00073)  Accuracy 0.698 (0.718)
+12-10 013026 Epoch [8][150203]      Time 0.418s (0.421s)    Speed 143.4 sampless   Data 0.000s (0.006s)    Loss 0.00067 (0.00073)  Accuracy 0.762 (0.719)
+12-10 013030 Epoch [8][160203]      Time 0.420s (0.421s)    Speed 142.9 sampless   Data 0.000s (0.005s)    Loss 0.00070 (0.00073)  Accuracy 0.738 (0.720)
+12-10 013034 Epoch [8][170203]      Time 0.411s (0.421s)    Speed 145.9 sampless   Data 0.000s (0.005s)    Loss 0.00065 (0.00072)  Accuracy 0.764 (0.722)
+12-10 013039 Epoch [8][180203]      Time 0.419s (0.420s)    Speed 143.1 sampless   Data 0.000s (0.005s)    Loss 0.00075 (0.00072)  Accuracy 0.693 (0.722)
+12-10 013043 Epoch [8][190203]      Time 0.419s (0.420s)    Speed 143.4 sampless   Data 0.000s (0.005s)    Loss 0.00065 (0.00072)  Accuracy 0.762 (0.724)
+12-10 013047 Epoch [8][200203]      Time 0.412s (0.421s)    Speed 145.8 sampless   Data 0.000s (0.004s)    Loss 0.00073 (0.00072)  Accuracy 0.724 (0.724)
+12-10 013049 Test [027]     Time 0.971 (0.971)      Loss 0.0005 (0.0005)    Accuracy 0.888 (0.888)
+12-10 013051 Test [1027]    Time 0.207 (0.277)      Loss 0.0005 (0.0005)    Accuracy 0.875 (0.867)
+12-10 013053 Test [2027]    Time 0.209 (0.244)      Loss 0.0005 (0.0005)    Accuracy 0.859 (0.851)
+12-10 013054              R_Ankle    R_Knee     R_Hip     L_Hip    L_Knee   L_Ankle   R_Wrist   R_ElbowR_ShoulderL_Shoulder   L_Elbow   L_Wrist    Thorax      Head     total
+12-10 013054    pckh0.5      77.2      81.8      80.1      78.3      80.2      74.2      69.3      72.0      81.4      76.0      74.1      66.0      96.7      97.1      78.9
+12-10 013054 = saving checkpoint to workspaceoutputSLP_IR_u12_HRpose_ts1model_dump
+12-10 013057 Epoch [9][0203]        Time 1.566s (1.566s)    Speed 38.3 sampless    Data 1.030s (1.030s)    Loss 0.00075 (0.00075)  Accuracy 0.715 (0.715)
+12-10 013101 Epoch [9][10203]       Time 0.418s (0.517s)    Speed 143.6 sampless   Data 0.000s (0.094s)    Loss 0.00070 (0.00070)  Accuracy 0.729 (0.743)
+12-10 013105 Epoch [9][20203]       Time 0.404s (0.469s)    Speed 148.5 sampless   Data 0.000s (0.049s)    Loss 0.00068 (0.00069)  Accuracy 0.743 (0.742)
+12-10 013109 Epoch [9][30203]       Time 0.403s (0.450s)    Speed 148.9 sampless   Data 0.000s (0.034s)    Loss 0.00068 (0.00070)  Accuracy 0.757 (0.743)
+12-10 013113 Epoch [9][40203]       Time 0.411s (0.441s)    Speed 145.8 sampless   Data 0.000s (0.025s)    Loss 0.00071 (0.00070)  Accuracy 0.731 (0.743)
+12-10 013117 Epoch [9][50203]       Time 0.485s (0.437s)    Speed 123.6 sampless   Data 0.000s (0.021s)    Loss 0.00066 (0.00070)  Accuracy 0.755 (0.741)
+12-10 013122 Epoch [9][60203]       Time 0.480s (0.440s)    Speed 125.1 sampless   Data 0.000s (0.017s)    Loss 0.00071 (0.00070)  Accuracy 0.703 (0.740)
+12-10 013127 Epoch [9][70203]       Time 0.481s (0.444s)    Speed 124.9 sampless   Data 0.000s (0.015s)    Loss 0.00072 (0.00070)  Accuracy 0.719 (0.740)
+12-10 013131 Epoch [9][80203]       Time 0.434s (0.446s)    Speed 138.2 sampless   Data 0.000s (0.013s)    Loss 0.00073 (0.00070)  Accuracy 0.723 (0.741)
+12-10 013136 Epoch [9][90203]       Time 0.486s (0.448s)    Speed 123.6 sampless   Data 0.000s (0.012s)    Loss 0.00068 (0.00069)  Accuracy 0.744 (0.742)
+12-10 013140 Epoch [9][100203]      Time 0.463s (0.449s)    Speed 129.7 sampless   Data 0.000s (0.011s)    Loss 0.00068 (0.00069)  Accuracy 0.755 (0.743)
+12-10 013145 Epoch [9][110203]      Time 0.415s (0.450s)    Speed 144.7 sampless   Data 0.000s (0.010s)    Loss 0.00061 (0.00069)  Accuracy 0.786 (0.744)
+12-10 013149 Epoch [9][120203]      Time 0.429s (0.450s)    Speed 140.0 sampless   Data 0.000s (0.009s)    Loss 0.00073 (0.00069)  Accuracy 0.721 (0.744)
+12-10 013154 Epoch [9][130203]      Time 0.412s (0.448s)    Speed 145.6 sampless   Data 0.000s (0.008s)    Loss 0.00067 (0.00069)  Accuracy 0.759 (0.744)
+12-10 013158 Epoch [9][140203]      Time 0.420s (0.446s)    Speed 142.8 sampless   Data 0.000s (0.008s)    Loss 0.00067 (0.00069)  Accuracy 0.751 (0.745)
+12-10 013202 Epoch [9][150203]      Time 0.449s (0.445s)    Speed 133.7 sampless   Data 0.000s (0.007s)    Loss 0.00069 (0.00069)  Accuracy 0.742 (0.744)
+12-10 013207 Epoch [9][160203]      Time 0.442s (0.444s)    Speed 135.7 sampless   Data 0.000s (0.007s)    Loss 0.00069 (0.00069)  Accuracy 0.745 (0.745)
+12-10 013211 Epoch [9][170203]      Time 0.440s (0.443s)    Speed 136.2 sampless   Data 0.000s (0.006s)    Loss 0.00068 (0.00069)  Accuracy 0.749 (0.745)
+12-10 013215 Epoch [9][180203]      Time 0.418s (0.442s)    Speed 143.4 sampless   Data 0.000s (0.006s)    Loss 0.00064 (0.00069)  Accuracy 0.783 (0.746)
+12-10 013220 Epoch [9][190203]      Time 0.449s (0.443s)    Speed 133.7 sampless   Data 0.000s (0.006s)    Loss 0.00070 (0.00069)  Accuracy 0.736 (0.746)
+12-10 013224 Epoch [9][200203]      Time 0.480s (0.444s)    Speed 125.0 sampless   Data 0.000s (0.005s)    Loss 0.00065 (0.00069)  Accuracy 0.772 (0.746)
+12-10 013226 Test [027]     Time 0.894 (0.894)      Loss 0.0004 (0.0004)    Accuracy 0.911 (0.911)
+12-10 013228 Test [1027]    Time 0.208 (0.270)      Loss 0.0005 (0.0005)    Accuracy 0.883 (0.877)
+12-10 013230 Test [2027]    Time 0.209 (0.241)      Loss 0.0005 (0.0005)    Accuracy 0.864 (0.864)
+12-10 013231              R_Ankle    R_Knee     R_Hip     L_Hip    L_Knee   L_Ankle   R_Wrist   R_ElbowR_ShoulderL_Shoulder   L_Elbow   L_Wrist    Thorax      Head     total
+12-10 013231    pckh0.5      77.8      83.1      78.8      79.0      80.6      73.6      68.5      73.6      82.5      79.6      75.3      65.8      97.7      97.5      79.5
+12-10 013231 = saving checkpoint to workspaceoutputSLP_IR_u12_HRpose_ts1model_dump
+12-10 013234 Epoch [10][0203]       Time 1.562s (1.562s)    Speed 38.4 sampless    Data 0.926s (0.926s)    Loss 0.00064 (0.00064)  Accuracy 0.786 (0.786)
+12-10 013239 Epoch [10][10203]      Time 0.481s (0.552s)    Speed 124.7 sampless   Data 0.000s (0.084s)    Loss 0.00071 (0.00068)  Accuracy 0.730 (0.749)
+12-10 013243 Epoch [10][20203]      Time 0.468s (0.513s)    Speed 128.3 sampless   Data 0.000s (0.044s)    Loss 0.00066 (0.00068)  Accuracy 0.777 (0.752)
+12-10 013248 Epoch [10][30203]      Time 0.414s (0.487s)    Speed 144.9 sampless   Data 0.000s (0.030s)    Loss 0.00067 (0.00068)  Accuracy 0.751 (0.751)
+12-10 013252 Epoch [10][40203]      Time 0.417s (0.470s)    Speed 144.0 sampless   Data 0.000s (0.023s)    Loss 0.00069 (0.00068)  Accuracy 0.732 (0.748)
+12-10 013256 Epoch [10][50203]      Time 0.417s (0.460s)    Speed 143.9 sampless   Data 0.000s (0.018s)    Loss 0.00073 (0.00068)  Accuracy 0.713 (0.750)
+12-10 013300 Epoch [10][60203]      Time 0.421s (0.452s)    Speed 142.4 sampless   Data 0.000s (0.015s)    Loss 0.00066 (0.00068)  Accuracy 0.743 (0.753)
+12-10 013304 Epoch [10][70203]      Time 0.427s (0.448s)    Speed 140.6 sampless   Data 0.000s (0.013s)    Loss 0.00062 (0.00068)  Accuracy 0.790 (0.753)
+12-10 013308 Epoch [10][80203]      Time 0.416s (0.444s)    Speed 144.3 sampless   Data 0.000s (0.012s)    Loss 0.00063 (0.00067)  Accuracy 0.774 (0.755)
+12-10 013313 Epoch [10][90203]      Time 0.420s (0.441s)    Speed 143.0 sampless   Data 0.000s (0.010s)    Loss 0.00067 (0.00067)  Accuracy 0.766 (0.756)
+12-10 013317 Epoch [10][100203]     Time 0.432s (0.440s)    Speed 138.9 sampless   Data 0.000s (0.009s)    Loss 0.00061 (0.00067)  Accuracy 0.803 (0.756)
+12-10 013321 Epoch [10][110203]     Time 0.425s (0.439s)    Speed 141.0 sampless   Data 0.000s (0.009s)    Loss 0.00065 (0.00067)  Accuracy 0.786 (0.756)
+12-10 013326 Epoch [10][120203]     Time 0.413s (0.439s)    Speed 145.1 sampless   Data 0.000s (0.008s)    Loss 0.00063 (0.00067)  Accuracy 0.783 (0.758)
+12-10 013330 Epoch [10][130203]     Time 0.411s (0.438s)    Speed 146.0 sampless   Data 0.000s (0.007s)    Loss 0.00063 (0.00067)  Accuracy 0.785 (0.759)
+12-10 013334 Epoch [10][140203]     Time 0.420s (0.439s)    Speed 142.8 sampless   Data 0.000s (0.007s)    Loss 0.00068 (0.00067)  Accuracy 0.747 (0.758)
+12-10 013339 Epoch [10][150203]     Time 0.443s (0.440s)    Speed 135.6 sampless   Data 0.000s (0.006s)    Loss 0.00070 (0.00067)  Accuracy 0.732 (0.758)
+12-10 013343 Epoch [10][160203]     Time 0.459s (0.440s)    Speed 130.7 sampless   Data 0.000s (0.006s)    Loss 0.00068 (0.00067)  Accuracy 0.748 (0.758)
+12-10 013348 Epoch [10][170203]     Time 0.417s (0.440s)    Speed 143.9 sampless   Data 0.000s (0.006s)    Loss 0.00062 (0.00067)  Accuracy 0.781 (0.758)
+12-10 013352 Epoch [10][180203]     Time 0.404s (0.439s)    Speed 148.6 sampless   Data 0.000s (0.005s)    Loss 0.00070 (0.00067)  Accuracy 0.739 (0.759)
+12-10 013356 Epoch [10][190203]     Time 0.433s (0.438s)    Speed 138.6 sampless   Data 0.000s (0.005s)    Loss 0.00063 (0.00067)  Accuracy 0.791 (0.759)
+12-10 013400 Epoch [10][200203]     Time 0.421s (0.437s)    Speed 142.5 sampless   Data 0.000s (0.005s)    Loss 0.00065 (0.00067)  Accuracy 0.766 (0.759)
+12-10 013402 Test [027]     Time 0.928 (0.928)      Loss 0.0004 (0.0004)    Accuracy 0.911 (0.911)
+12-10 013404 Test [1027]    Time 0.207 (0.273)      Loss 0.0005 (0.0005)    Accuracy 0.889 (0.889)
+12-10 013406 Test [2027]    Time 0.208 (0.242)      Loss 0.0004 (0.0005)    Accuracy 0.906 (0.876)
+12-10 013407              R_Ankle    R_Knee     R_Hip     L_Hip    L_Knee   L_Ankle   R_Wrist   R_ElbowR_ShoulderL_Shoulder   L_Elbow   L_Wrist    Thorax      Head     total
+12-10 013407    pckh0.5      81.0      84.3      79.4      79.2      83.3      76.0      71.6      73.8      84.4      81.4      75.9      70.4      97.6      97.2      81.1
+12-10 013407 = saving checkpoint to workspaceoutputSLP_IR_u12_HRpose_ts1model_dump
+12-10 013410 Epoch [11][0203]       Time 1.425s (1.425s)    Speed 42.1 sampless    Data 0.900s (0.900s)    Loss 0.00068 (0.00068)  Accuracy 0.751 (0.751)
+12-10 013414 Epoch [11][10203]      Time 0.419s (0.508s)    Speed 143.2 sampless   Data 0.000s (0.082s)    Loss 0.00063 (0.00066)  Accuracy 0.773 (0.765)
+12-10 013418 Epoch [11][20203]      Time 0.417s (0.463s)    Speed 143.8 sampless   Data 0.000s (0.043s)    Loss 0.00064 (0.00066)  Accuracy 0.775 (0.767)
+12-10 013422 Epoch [11][30203]      Time 0.414s (0.448s)    Speed 144.9 sampless   Data 0.000s (0.029s)    Loss 0.00065 (0.00066)  Accuracy 0.765 (0.764)
+12-10 013427 Epoch [11][40203]      Time 0.414s (0.440s)    Speed 144.8 sampless   Data 0.000s (0.022s)    Loss 0.00068 (0.00066)  Accuracy 0.760 (0.763)
+12-10 013431 Epoch [11][50203]      Time 0.413s (0.435s)    Speed 145.2 sampless   Data 0.000s (0.018s)    Loss 0.00066 (0.00066)  Accuracy 0.780 (0.763)
+12-10 013435 Epoch [11][60203]      Time 0.412s (0.432s)    Speed 145.5 sampless   Data 0.000s (0.015s)    Loss 0.00065 (0.00065)  Accuracy 0.774 (0.767)
+12-10 013439 Epoch [11][70203]      Time 0.409s (0.429s)    Speed 146.5 sampless   Data 0.000s (0.013s)    Loss 0.00065 (0.00065)  Accuracy 0.775 (0.767)
+12-10 013443 Epoch [11][80203]      Time 0.419s (0.427s)    Speed 143.2 sampless   Data 0.000s (0.011s)    Loss 0.00071 (0.00065)  Accuracy 0.719 (0.768)
+12-10 013447 Epoch [11][90203]      Time 0.414s (0.426s)    Speed 144.9 sampless   Data 0.000s (0.010s)    Loss 0.00063 (0.00066)  Accuracy 0.779 (0.766)
+12-10 013451 Epoch [11][100203]     Time 0.419s (0.425s)    Speed 143.2 sampless   Data 0.000s (0.009s)    Loss 0.00062 (0.00066)  Accuracy 0.797 (0.765)
+12-10 013456 Epoch [11][110203]     Time 0.413s (0.424s)    Speed 145.4 sampless   Data 0.000s (0.008s)    Loss 0.00063 (0.00065)  Accuracy 0.778 (0.767)
+12-10 013500 Epoch [11][120203]     Time 0.417s (0.424s)    Speed 143.8 sampless   Data 0.000s (0.008s)    Loss 0.00071 (0.00065)  Accuracy 0.719 (0.767)
+12-10 013504 Epoch [11][130203]     Time 0.419s (0.423s)    Speed 143.2 sampless   Data 0.000s (0.007s)    Loss 0.00065 (0.00065)  Accuracy 0.780 (0.766)
+12-10 013508 Epoch [11][140203]     Time 0.411s (0.422s)    Speed 146.1 sampless   Data 0.000s (0.007s)    Loss 0.00066 (0.00065)  Accuracy 0.767 (0.766)
+12-10 013512 Epoch [11][150203]     Time 0.409s (0.421s)    Speed 146.6 sampless   Data 0.000s (0.006s)    Loss 0.00058 (0.00065)  Accuracy 0.810 (0.766)
+12-10 013516 Epoch [11][160203]     Time 0.403s (0.421s)    Speed 149.0 sampless   Data 0.000s (0.006s)    Loss 0.00059 (0.00065)  Accuracy 0.807 (0.767)
+12-10 013521 Epoch [11][170203]     Time 0.469s (0.423s)    Speed 128.0 sampless   Data 0.000s (0.006s)    Loss 0.00072 (0.00065)  Accuracy 0.725 (0.766)
+12-10 013525 Epoch [11][180203]     Time 0.410s (0.424s)    Speed 146.4 sampless   Data 0.000s (0.005s)    Loss 0.00062 (0.00065)  Accuracy 0.796 (0.766)
+12-10 013530 Epoch [11][190203]     Time 0.485s (0.427s)    Speed 123.6 sampless   Data 0.000s (0.005s)    Loss 0.00064 (0.00065)  Accuracy 0.769 (0.766)
+12-10 013535 Epoch [11][200203]     Time 0.442s (0.429s)    Speed 135.8 sampless   Data 0.000s (0.005s)    Loss 0.00061 (0.00065)  Accuracy 0.793 (0.767)
+12-10 013536 Test [027]     Time 0.949 (0.949)      Loss 0.0004 (0.0004)    Accuracy 0.907 (0.907)
+12-10 013539 Test [1027]    Time 0.208 (0.275)      Loss 0.0005 (0.0005)    Accuracy 0.886 (0.887)
+12-10 013541 Test [2027]    Time 0.207 (0.243)      Loss 0.0004 (0.0005)    Accuracy 0.926 (0.884)
+12-10 013542              R_Ankle    R_Knee     R_Hip     L_Hip    L_Knee   L_Ankle   R_Wrist   R_ElbowR_ShoulderL_Shoulder   L_Elbow   L_Wrist    Thorax      Head     total
+12-10 013542    pckh0.5      82.5      87.9      80.6      81.5      85.8      81.6      72.3      73.5      81.9      80.0      73.6      72.3      97.3      98.3      82.1
+12-10 013542 = saving checkpoint to workspaceoutputSLP_IR_u12_HRpose_ts1model_dump
+12-10 013544 Epoch [12][0203]       Time 1.511s (1.511s)    Speed 39.7 sampless    Data 0.967s (0.967s)    Loss 0.00063 (0.00063)  Accuracy 0.774 (0.774)
+12-10 013549 Epoch [12][10203]      Time 0.419s (0.520s)    Speed 143.1 sampless   Data 0.000s (0.088s)    Loss 0.00068 (0.00065)  Accuracy 0.739 (0.769)
+12-10 013553 Epoch [12][20203]      Time 0.420s (0.471s)    Speed 142.8 sampless   Data 0.000s (0.046s)    Loss 0.00057 (0.00064)  Accuracy 0.822 (0.771)
+12-10 013557 Epoch [12][30203]      Time 0.419s (0.454s)    Speed 143.3 sampless   Data 0.000s (0.031s)    Loss 0.00060 (0.00064)  Accuracy 0.799 (0.770)
+12-10 013601 Epoch [12][40203]      Time 0.415s (0.444s)    Speed 144.5 sampless   Data 0.000s (0.024s)    Loss 0.00063 (0.00065)  Accuracy 0.775 (0.767)
+12-10 013605 Epoch [12][50203]      Time 0.406s (0.438s)    Speed 147.8 sampless   Data 0.000s (0.019s)    Loss 0.00060 (0.00065)  Accuracy 0.796 (0.766)
+12-10 013609 Epoch [12][60203]      Time 0.413s (0.434s)    Speed 145.3 sampless   Data 0.000s (0.016s)    Loss 0.00061 (0.00065)  Accuracy 0.788 (0.765)
+12-10 013614 Epoch [12][70203]      Time 0.419s (0.432s)    Speed 143.2 sampless   Data 0.000s (0.014s)    Loss 0.00064 (0.00065)  Accuracy 0.762 (0.767)
+12-10 013618 Epoch [12][80203]      Time 0.410s (0.430s)    Speed 146.5 sampless   Data 0.000s (0.012s)    Loss 0.00068 (0.00065)  Accuracy 0.727 (0.767)
+12-10 013622 Epoch [12][90203]      Time 0.418s (0.428s)    Speed 143.6 sampless   Data 0.000s (0.011s)    Loss 0.00059 (0.00064)  Accuracy 0.800 (0.769)
+12-10 013626 Epoch [12][100203]     Time 0.419s (0.427s)    Speed 143.2 sampless   Data 0.000s (0.010s)    Loss 0.00067 (0.00064)  Accuracy 0.767 (0.771)
+12-10 013630 Epoch [12][110203]     Time 0.408s (0.426s)    Speed 146.9 sampless   Data 0.000s (0.009s)    Loss 0.00065 (0.00064)  Accuracy 0.755 (0.771)
+12-10 013634 Epoch [12][120203]     Time 0.417s (0.425s)    Speed 143.8 sampless   Data 0.000s (0.008s)    Loss 0.00066 (0.00064)  Accuracy 0.757 (0.772)
+12-10 013639 Epoch [12][130203]     Time 0.414s (0.424s)    Speed 145.1 sampless   Data 0.000s (0.008s)    Loss 0.00065 (0.00064)  Accuracy 0.779 (0.771)
+12-10 013643 Epoch [12][140203]     Time 0.411s (0.424s)    Speed 145.9 sampless   Data 0.000s (0.007s)    Loss 0.00063 (0.00064)  Accuracy 0.782 (0.772)
+12-10 013647 Epoch [12][150203]     Time 0.413s (0.423s)    Speed 145.1 sampless   Data 0.000s (0.007s)    Loss 0.00062 (0.00064)  Accuracy 0.781 (0.772)
+12-10 013651 Epoch [12][160203]     Time 0.418s (0.422s)    Speed 143.6 sampless   Data 0.000s (0.006s)    Loss 0.00069 (0.00064)  Accuracy 0.734 (0.773)
+12-10 013655 Epoch [12][170203]     Time 0.417s (0.422s)    Speed 143.9 sampless   Data 0.000s (0.006s)    Loss 0.00064 (0.00064)  Accuracy 0.774 (0.773)
+12-10 013659 Epoch [12][180203]     Time 0.410s (0.422s)    Speed 146.5 sampless   Data 0.000s (0.006s)    Loss 0.00064 (0.00064)  Accuracy 0.770 (0.774)
+12-10 013703 Epoch [12][190203]     Time 0.416s (0.421s)    Speed 144.4 sampless   Data 0.000s (0.005s)    Loss 0.00065 (0.00064)  Accuracy 0.757 (0.775)
+12-10 013708 Epoch [12][200203]     Time 0.421s (0.421s)    Speed 142.6 sampless   Data 0.000s (0.005s)    Loss 0.00063 (0.00064)  Accuracy 0.805 (0.775)
+12-10 013709 Test [027]     Time 0.916 (0.916)      Loss 0.0004 (0.0004)    Accuracy 0.926 (0.926)
+12-10 013711 Test [1027]    Time 0.207 (0.272)      Loss 0.0005 (0.0004)    Accuracy 0.889 (0.908)
+12-10 013713 Test [2027]    Time 0.206 (0.241)      Loss 0.0004 (0.0004)    Accuracy 0.934 (0.899)
+12-10 013715              R_Ankle    R_Knee     R_Hip     L_Hip    L_Knee   L_Ankle   R_Wrist   R_ElbowR_ShoulderL_Shoulder   L_Elbow   L_Wrist    Thorax      Head     total
+12-10 013715    pckh0.5      84.8      88.3      82.9      82.0      86.7      82.3      74.7      78.3      84.0      85.6      80.1      74.3      98.0      97.8      84.3
+12-10 013715 = saving checkpoint to workspaceoutputSLP_IR_u12_HRpose_ts1model_dump
+12-10 013717 Epoch [13][0203]       Time 1.456s (1.456s)    Speed 41.2 sampless    Data 0.911s (0.911s)    Loss 0.00058 (0.00058)  Accuracy 0.819 (0.819)
+12-10 013721 Epoch [13][10203]      Time 0.421s (0.512s)    Speed 142.4 sampless   Data 0.000s (0.083s)    Loss 0.00068 (0.00063)  Accuracy 0.754 (0.782)
+12-10 013725 Epoch [13][20203]      Time 0.419s (0.469s)    Speed 143.1 sampless   Data 0.000s (0.044s)    Loss 0.00061 (0.00063)  Accuracy 0.794 (0.781)
+12-10 013730 Epoch [13][30203]      Time 0.409s (0.452s)    Speed 146.5 sampless   Data 0.000s (0.030s)    Loss 0.00059 (0.00063)  Accuracy 0.811 (0.780)
+12-10 013734 Epoch [13][40203]      Time 0.419s (0.443s)    Speed 143.3 sampless   Data 0.000s (0.023s)    Loss 0.00061 (0.00063)  Accuracy 0.772 (0.778)
+12-10 013738 Epoch [13][50203]      Time 0.408s (0.437s)    Speed 146.9 sampless   Data 0.000s (0.018s)    Loss 0.00066 (0.00062)  Accuracy 0.765 (0.781)
+12-10 013742 Epoch [13][60203]      Time 0.411s (0.434s)    Speed 146.1 sampless   Data 0.000s (0.015s)    Loss 0.00064 (0.00062)  Accuracy 0.770 (0.783)
+12-10 013746 Epoch [13][70203]      Time 0.485s (0.434s)    Speed 123.7 sampless   Data 0.000s (0.013s)    Loss 0.00067 (0.00062)  Accuracy 0.761 (0.783)
+12-10 013751 Epoch [13][80203]      Time 0.429s (0.432s)    Speed 139.7 sampless   Data 0.000s (0.012s)    Loss 0.00063 (0.00062)  Accuracy 0.778 (0.782)
+12-10 013755 Epoch [13][90203]      Time 0.413s (0.431s)    Speed 145.4 sampless   Data 0.000s (0.010s)    Loss 0.00059 (0.00062)  Accuracy 0.802 (0.784)
+12-10 013759 Epoch [13][100203]     Time 0.413s (0.431s)    Speed 145.2 sampless   Data 0.000s (0.009s)    Loss 0.00059 (0.00062)  Accuracy 0.828 (0.785)
+12-10 013803 Epoch [13][110203]     Time 0.419s (0.429s)    Speed 143.1 sampless   Data 0.000s (0.009s)    Loss 0.00068 (0.00062)  Accuracy 0.734 (0.785)
+12-10 013807 Epoch [13][120203]     Time 0.415s (0.428s)    Speed 144.4 sampless   Data 0.000s (0.008s)    Loss 0.00061 (0.00062)  Accuracy 0.799 (0.786)
+12-10 013812 Epoch [13][130203]     Time 0.412s (0.427s)    Speed 145.5 sampless   Data 0.000s (0.007s)    Loss 0.00065 (0.00062)  Accuracy 0.744 (0.786)
+12-10 013816 Epoch [13][140203]     Time 0.409s (0.426s)    Speed 146.7 sampless   Data 0.000s (0.007s)    Loss 0.00070 (0.00062)  Accuracy 0.715 (0.786)
+12-10 013820 Epoch [13][150203]     Time 0.411s (0.425s)    Speed 145.9 sampless   Data 0.000s (0.006s)    Loss 0.00053 (0.00061)  Accuracy 0.839 (0.787)
+12-10 013824 Epoch [13][160203]     Time 0.419s (0.425s)    Speed 143.1 sampless   Data 0.000s (0.006s)    Loss 0.00060 (0.00062)  Accuracy 0.798 (0.787)
+12-10 013828 Epoch [13][170203]     Time 0.432s (0.424s)    Speed 139.0 sampless   Data 0.000s (0.006s)    Loss 0.00063 (0.00062)  Accuracy 0.766 (0.786)
+12-10 013832 Epoch [13][180203]     Time 0.416s (0.424s)    Speed 144.3 sampless   Data 0.000s (0.005s)    Loss 0.00065 (0.00062)  Accuracy 0.764 (0.786)
+12-10 013836 Epoch [13][190203]     Time 0.416s (0.423s)    Speed 144.3 sampless   Data 0.000s (0.005s)    Loss 0.00062 (0.00062)  Accuracy 0.781 (0.785)
+12-10 013841 Epoch [13][200203]     Time 0.411s (0.423s)    Speed 146.0 sampless   Data 0.000s (0.005s)    Loss 0.00071 (0.00062)  Accuracy 0.700 (0.784)
+12-10 013842 Test [027]     Time 0.946 (0.946)      Loss 0.0004 (0.0004)    Accuracy 0.894 (0.894)
+12-10 013844 Test [1027]    Time 0.210 (0.276)      Loss 0.0005 (0.0005)    Accuracy 0.899 (0.898)
+12-10 013847 Test [2027]    Time 0.207 (0.244)      Loss 0.0004 (0.0005)    Accuracy 0.942 (0.896)
+12-10 013848              R_Ankle    R_Knee     R_Hip     L_Hip    L_Knee   L_Ankle   R_Wrist   R_ElbowR_ShoulderL_Shoulder   L_Elbow   L_Wrist    Thorax      Head     total
+12-10 013848    pckh0.5      85.2      89.8      81.7      82.1      86.9      84.0      71.0      76.4      86.7      83.3      80.0      73.5      97.7      97.7      84.0
+12-10 013848 = saving checkpoint to workspaceoutputSLP_IR_u12_HRpose_ts1model_dump
+12-10 013850 Epoch [14][0203]       Time 1.331s (1.331s)    Speed 45.1 sampless    Data 0.889s (0.889s)    Loss 0.00065 (0.00065)  Accuracy 0.763 (0.763)
+12-10 013854 Epoch [14][10203]      Time 0.421s (0.506s)    Speed 142.4 sampless   Data 0.000s (0.081s)    Loss 0.00062 (0.00064)  Accuracy 0.788 (0.773)
+12-10 013858 Epoch [14][20203]      Time 0.419s (0.466s)    Speed 143.0 sampless   Data 0.000s (0.043s)    Loss 0.00060 (0.00062)  Accuracy 0.814 (0.783)
+12-10 013902 Epoch [14][30203]      Time 0.407s (0.450s)    Speed 147.5 sampless   Data 0.000s (0.029s)    Loss 0.00060 (0.00061)  Accuracy 0.777 (0.787)
+12-10 013906 Epoch [14][40203]      Time 0.426s (0.443s)    Speed 140.9 sampless   Data 0.000s (0.022s)    Loss 0.00065 (0.00062)  Accuracy 0.763 (0.784)
+12-10 013911 Epoch [14][50203]      Time 0.421s (0.438s)    Speed 142.7 sampless   Data 0.000s (0.018s)    Loss 0.00062 (0.00061)  Accuracy 0.773 (0.786)
+12-10 013915 Epoch [14][60203]      Time 0.414s (0.435s)    Speed 144.8 sampless   Data 0.000s (0.015s)    Loss 0.00063 (0.00062)  Accuracy 0.756 (0.785)
+12-10 013919 Epoch [14][70203]      Time 0.420s (0.432s)    Speed 142.8 sampless   Data 0.000s (0.013s)    Loss 0.00065 (0.00061)  Accuracy 0.782 (0.786)
+12-10 013923 Epoch [14][80203]      Time 0.419s (0.430s)    Speed 143.3 sampless   Data 0.000s (0.011s)    Loss 0.00060 (0.00061)  Accuracy 0.794 (0.787)
+12-10 013927 Epoch [14][90203]      Time 0.412s (0.429s)    Speed 145.7 sampless   Data 0.000s (0.010s)    Loss 0.00053 (0.00061)  Accuracy 0.835 (0.789)
+12-10 013931 Epoch [14][100203]     Time 0.415s (0.427s)    Speed 144.6 sampless   Data 0.000s (0.009s)    Loss 0.00060 (0.00061)  Accuracy 0.795 (0.789)
+12-10 013936 Epoch [14][110203]     Time 0.414s (0.426s)    Speed 144.8 sampless   Data 0.000s (0.008s)    Loss 0.00060 (0.00061)  Accuracy 0.791 (0.789)
+12-10 013940 Epoch [14][120203]     Time 0.418s (0.425s)    Speed 143.7 sampless   Data 0.000s (0.008s)    Loss 0.00065 (0.00061)  Accuracy 0.758 (0.789)
+12-10 013944 Epoch [14][130203]     Time 0.413s (0.424s)    Speed 145.2 sampless   Data 0.000s (0.007s)    Loss 0.00061 (0.00061)  Accuracy 0.783 (0.789)
+12-10 013948 Epoch [14][140203]     Time 0.420s (0.424s)    Speed 142.7 sampless   Data 0.000s (0.007s)    Loss 0.00064 (0.00061)  Accuracy 0.777 (0.790)
+12-10 013952 Epoch [14][150203]     Time 0.408s (0.423s)    Speed 147.2 sampless   Data 0.000s (0.006s)    Loss 0.00065 (0.00061)  Accuracy 0.755 (0.790)
+12-10 013956 Epoch [14][160203]     Time 0.409s (0.423s)    Speed 146.5 sampless   Data 0.000s (0.006s)    Loss 0.00064 (0.00061)  Accuracy 0.761 (0.789)
+12-10 014001 Epoch [14][170203]     Time 0.410s (0.422s)    Speed 146.4 sampless   Data 0.000s (0.006s)    Loss 0.00056 (0.00061)  Accuracy 0.824 (0.789)
+12-10 014005 Epoch [14][180203]     Time 0.416s (0.422s)    Speed 144.1 sampless   Data 0.000s (0.005s)    Loss 0.00058 (0.00061)  Accuracy 0.823 (0.790)
+12-10 014009 Epoch [14][190203]     Time 0.412s (0.421s)    Speed 145.6 sampless   Data 0.000s (0.005s)    Loss 0.00067 (0.00061)  Accuracy 0.737 (0.789)
+12-10 014013 Epoch [14][200203]     Time 0.411s (0.421s)    Speed 146.0 sampless   Data 0.000s (0.005s)    Loss 0.00060 (0.00061)  Accuracy 0.792 (0.789)
+12-10 014015 Test [027]     Time 0.945 (0.945)      Loss 0.0004 (0.0004)    Accuracy 0.931 (0.931)
+12-10 014017 Test [1027]    Time 0.208 (0.275)      Loss 0.0004 (0.0004)    Accuracy 0.914 (0.909)
+12-10 014019 Test [2027]    Time 0.207 (0.243)      Loss 0.0004 (0.0004)    Accuracy 0.928 (0.906)
+12-10 014020              R_Ankle    R_Knee     R_Hip     L_Hip    L_Knee   L_Ankle   R_Wrist   R_ElbowR_ShoulderL_Shoulder   L_Elbow   L_Wrist    Thorax      Head     total
+12-10 014020    pckh0.5      85.8      89.5      80.8      82.1      87.9      83.5      76.4      80.6      87.4      88.6      81.5      73.5      98.3      97.6      85.2
+12-10 014020 = saving checkpoint to workspaceoutputSLP_IR_u12_HRpose_ts1model_dump
+12-10 014022 Epoch [15][0203]       Time 1.431s (1.431s)    Speed 41.9 sampless    Data 0.901s (0.901s)    Loss 0.00064 (0.00064)  Accuracy 0.755 (0.755)
+12-10 014027 Epoch [15][10203]      Time 0.421s (0.508s)    Speed 142.4 sampless   Data 0.000s (0.082s)    Loss 0.00064 (0.00062)  Accuracy 0.766 (0.787)
+12-10 014031 Epoch [15][20203]      Time 0.415s (0.465s)    Speed 144.7 sampless   Data 0.000s (0.043s)    Loss 0.00055 (0.00061)  Accuracy 0.834 (0.791)
+12-10 014035 Epoch [15][30203]      Time 0.420s (0.449s)    Speed 142.8 sampless   Data 0.000s (0.029s)    Loss 0.00057 (0.00060)  Accuracy 0.821 (0.800)
+12-10 014039 Epoch [15][40203]      Time 0.420s (0.441s)    Speed 142.7 sampless   Data 0.000s (0.022s)    Loss 0.00059 (0.00060)  Accuracy 0.786 (0.799)
+12-10 014043 Epoch [15][50203]      Time 0.406s (0.436s)    Speed 147.7 sampless   Data 0.000s (0.018s)    Loss 0.00058 (0.00060)  Accuracy 0.810 (0.798)
+12-10 014047 Epoch [15][60203]      Time 0.403s (0.432s)    Speed 149.0 sampless   Data 0.000s (0.015s)    Loss 0.00063 (0.00060)  Accuracy 0.750 (0.797)
+12-10 014051 Epoch [15][70203]      Time 0.414s (0.430s)    Speed 144.8 sampless   Data 0.000s (0.013s)    Loss 0.00060 (0.00060)  Accuracy 0.802 (0.798)
+12-10 014056 Epoch [15][80203]      Time 0.412s (0.428s)    Speed 145.6 sampless   Data 0.000s (0.011s)    Loss 0.00057 (0.00059)  Accuracy 0.804 (0.800)
+12-10 014100 Epoch [15][90203]      Time 0.419s (0.426s)    Speed 143.3 sampless   Data 0.000s (0.010s)    Loss 0.00059 (0.00059)  Accuracy 0.799 (0.800)
+12-10 014104 Epoch [15][100203]     Time 0.417s (0.425s)    Speed 143.9 sampless   Data 0.000s (0.009s)    Loss 0.00057 (0.00059)  Accuracy 0.829 (0.799)
+12-10 014108 Epoch [15][110203]     Time 0.416s (0.425s)    Speed 144.1 sampless   Data 0.000s (0.008s)    Loss 0.00064 (0.00059)  Accuracy 0.772 (0.798)
+12-10 014112 Epoch [15][120203]     Time 0.419s (0.424s)    Speed 143.4 sampless   Data 0.000s (0.008s)    Loss 0.00059 (0.00060)  Accuracy 0.804 (0.797)
+12-10 014116 Epoch [15][130203]     Time 0.412s (0.423s)    Speed 145.6 sampless   Data 0.000s (0.007s)    Loss 0.00062 (0.00060)  Accuracy 0.785 (0.796)
+12-10 014120 Epoch [15][140203]     Time 0.411s (0.422s)    Speed 145.8 sampless   Data 0.000s (0.007s)    Loss 0.00058 (0.00060)  Accuracy 0.822 (0.796)
+12-10 014125 Epoch [15][150203]     Time 0.413s (0.422s)    Speed 145.4 sampless   Data 0.000s (0.006s)    Loss 0.00060 (0.00060)  Accuracy 0.794 (0.796)
+12-10 014129 Epoch [15][160203]     Time 0.413s (0.421s)    Speed 145.2 sampless   Data 0.000s (0.006s)    Loss 0.00053 (0.00060)  Accuracy 0.827 (0.797)
+12-10 014133 Epoch [15][170203]     Time 0.408s (0.421s)    Speed 146.9 sampless   Data 0.000s (0.006s)    Loss 0.00061 (0.00060)  Accuracy 0.780 (0.797)
+12-10 014137 Epoch [15][180203]     Time 0.415s (0.421s)    Speed 144.6 sampless   Data 0.000s (0.005s)    Loss 0.00059 (0.00059)  Accuracy 0.804 (0.798)
+12-10 014141 Epoch [15][190203]     Time 0.428s (0.420s)    Speed 140.3 sampless   Data 0.000s (0.005s)    Loss 0.00060 (0.00059)  Accuracy 0.775 (0.798)
+12-10 014145 Epoch [15][200203]     Time 0.412s (0.421s)    Speed 145.5 sampless   Data 0.000s (0.005s)    Loss 0.00060 (0.00059)  Accuracy 0.775 (0.797)
+12-10 014147 Test [027]     Time 0.954 (0.954)      Loss 0.0004 (0.0004)    Accuracy 0.946 (0.946)
+12-10 014149 Test [1027]    Time 0.207 (0.276)      Loss 0.0004 (0.0004)    Accuracy 0.905 (0.923)
+12-10 014151 Test [2027]    Time 0.207 (0.243)      Loss 0.0003 (0.0004)    Accuracy 0.936 (0.919)
+12-10 014153              R_Ankle    R_Knee     R_Hip     L_Hip    L_Knee   L_Ankle   R_Wrist   R_ElbowR_ShoulderL_Shoulder   L_Elbow   L_Wrist    Thorax      Head     total
+12-10 014153    pckh0.5      87.5      90.2      82.3      83.0      89.0      86.5      78.3      81.2      88.7      86.2      84.0      77.8      97.8      97.8      86.5
+12-10 014153 = saving checkpoint to workspaceoutputSLP_IR_u12_HRpose_ts1model_dump
+12-10 014155 Epoch [16][0203]       Time 1.496s (1.496s)    Speed 40.1 sampless    Data 0.897s (0.897s)    Loss 0.00060 (0.00060)  Accuracy 0.777 (0.777)
+12-10 014159 Epoch [16][10203]      Time 0.423s (0.514s)    Speed 141.9 sampless   Data 0.000s (0.082s)    Loss 0.00058 (0.00058)  Accuracy 0.799 (0.808)
+12-10 014203 Epoch [16][20203]      Time 0.419s (0.466s)    Speed 143.1 sampless   Data 0.000s (0.043s)    Loss 0.00061 (0.00059)  Accuracy 0.794 (0.799)
+12-10 014207 Epoch [16][30203]      Time 0.410s (0.449s)    Speed 146.5 sampless   Data 0.000s (0.029s)    Loss 0.00057 (0.00058)  Accuracy 0.826 (0.803)
+12-10 014212 Epoch [16][40203]      Time 0.417s (0.440s)    Speed 143.8 sampless   Data 0.000s (0.022s)    Loss 0.00061 (0.00058)  Accuracy 0.793 (0.806)
+12-10 014216 Epoch [16][50203]      Time 0.418s (0.435s)    Speed 143.6 sampless   Data 0.000s (0.018s)    Loss 0.00058 (0.00058)  Accuracy 0.809 (0.805)
+12-10 014220 Epoch [16][60203]      Time 0.421s (0.432s)    Speed 142.4 sampless   Data 0.000s (0.015s)    Loss 0.00056 (0.00058)  Accuracy 0.808 (0.803)
+12-10 014224 Epoch [16][70203]      Time 0.412s (0.430s)    Speed 145.8 sampless   Data 0.000s (0.013s)    Loss 0.00073 (0.00059)  Accuracy 0.708 (0.800)
+12-10 014228 Epoch [16][80203]      Time 0.423s (0.429s)    Speed 141.7 sampless   Data 0.000s (0.011s)    Loss 0.00055 (0.00059)  Accuracy 0.816 (0.800)
+12-10 014232 Epoch [16][90203]      Time 0.415s (0.428s)    Speed 144.7 sampless   Data 0.000s (0.010s)    Loss 0.00058 (0.00059)  Accuracy 0.815 (0.799)
+12-10 014237 Epoch [16][100203]     Time 0.417s (0.427s)    Speed 143.9 sampless   Data 0.000s (0.009s)    Loss 0.00065 (0.00059)  Accuracy 0.762 (0.800)
+12-10 014241 Epoch [16][110203]     Time 0.430s (0.427s)    Speed 139.5 sampless   Data 0.000s (0.008s)    Loss 0.00057 (0.00059)  Accuracy 0.811 (0.801)
+12-10 014245 Epoch [16][120203]     Time 0.419s (0.427s)    Speed 143.2 sampless   Data 0.000s (0.008s)    Loss 0.00056 (0.00059)  Accuracy 0.834 (0.801)
+12-10 014249 Epoch [16][130203]     Time 0.416s (0.426s)    Speed 144.2 sampless   Data 0.000s (0.007s)    Loss 0.00053 (0.00058)  Accuracy 0.829 (0.803)
+12-10 014254 Epoch [16][140203]     Time 0.422s (0.426s)    Speed 142.3 sampless   Data 0.000s (0.007s)    Loss 0.00059 (0.00058)  Accuracy 0.789 (0.803)
+12-10 014258 Epoch [16][150203]     Time 0.424s (0.425s)    Speed 141.7 sampless   Data 0.000s (0.006s)    Loss 0.00064 (0.00058)  Accuracy 0.757 (0.802)
+12-10 014302 Epoch [16][160203]     Time 0.426s (0.425s)    Speed 140.8 sampless   Data 0.000s (0.006s)    Loss 0.00066 (0.00058)  Accuracy 0.764 (0.802)
+12-10 014306 Epoch [16][170203]     Time 0.421s (0.425s)    Speed 142.5 sampless   Data 0.000s (0.006s)    Loss 0.00058 (0.00058)  Accuracy 0.818 (0.803)
+12-10 014311 Epoch [16][180203]     Time 0.421s (0.425s)    Speed 142.7 sampless   Data 0.000s (0.005s)    Loss 0.00056 (0.00058)  Accuracy 0.806 (0.803)
+12-10 014315 Epoch [16][190203]     Time 0.425s (0.425s)    Speed 141.1 sampless   Data 0.000s (0.005s)    Loss 0.00062 (0.00058)  Accuracy 0.773 (0.803)
+12-10 014319 Epoch [16][200203]     Time 0.482s (0.425s)    Speed 124.5 sampless   Data 0.000s (0.005s)    Loss 0.00050 (0.00058)  Accuracy 0.859 (0.804)
+12-10 014321 Test [027]     Time 0.970 (0.970)      Loss 0.0004 (0.0004)    Accuracy 0.923 (0.923)
+12-10 014323 Test [1027]    Time 0.208 (0.279)      Loss 0.0004 (0.0004)    Accuracy 0.924 (0.920)
+12-10 014325 Test [2027]    Time 0.214 (0.246)      Loss 0.0003 (0.0004)    Accuracy 0.950 (0.914)
+12-10 014326              R_Ankle    R_Knee     R_Hip     L_Hip    L_Knee   L_Ankle   R_Wrist   R_ElbowR_ShoulderL_Shoulder   L_Elbow   L_Wrist    Thorax      Head     total
+12-10 014326    pckh0.5      89.1      91.2      84.4      84.1      89.4      87.1      75.8      80.3      85.7      86.8      82.2      74.6      98.5      97.7      86.2
+12-10 014326 = saving checkpoint to workspaceoutputSLP_IR_u12_HRpose_ts1model_dump
+12-10 014328 Epoch [17][0203]       Time 1.291s (1.291s)    Speed 46.5 sampless    Data 0.868s (0.868s)    Loss 0.00058 (0.00058)  Accuracy 0.798 (0.798)
+12-10 014333 Epoch [17][10203]      Time 0.421s (0.513s)    Speed 142.5 sampless   Data 0.000s (0.079s)    Loss 0.00055 (0.00059)  Accuracy 0.810 (0.796)
+12-10 014337 Epoch [17][20203]      Time 0.417s (0.470s)    Speed 143.9 sampless   Data 0.000s (0.042s)    Loss 0.00056 (0.00058)  Accuracy 0.832 (0.804)
+12-10 014341 Epoch [17][30203]      Time 0.411s (0.457s)    Speed 146.1 sampless   Data 0.000s (0.028s)    Loss 0.00057 (0.00058)  Accuracy 0.818 (0.805)
+12-10 014345 Epoch [17][40203]      Time 0.409s (0.446s)    Speed 146.6 sampless   Data 0.000s (0.021s)    Loss 0.00057 (0.00058)  Accuracy 0.807 (0.806)
+12-10 014349 Epoch [17][50203]      Time 0.455s (0.442s)    Speed 132.0 sampless   Data 0.000s (0.017s)    Loss 0.00056 (0.00058)  Accuracy 0.827 (0.804)
+12-10 014354 Epoch [17][60203]      Time 0.420s (0.440s)    Speed 142.9 sampless   Data 0.000s (0.015s)    Loss 0.00055 (0.00058)  Accuracy 0.839 (0.805)
+12-10 014358 Epoch [17][70203]      Time 0.453s (0.438s)    Speed 132.4 sampless   Data 0.000s (0.013s)    Loss 0.00059 (0.00058)  Accuracy 0.792 (0.803)
+12-10 014402 Epoch [17][80203]      Time 0.420s (0.435s)    Speed 142.8 sampless   Data 0.000s (0.011s)    Loss 0.00065 (0.00058)  Accuracy 0.755 (0.803)
+12-10 014407 Epoch [17][90203]      Time 0.465s (0.436s)    Speed 128.9 sampless   Data 0.000s (0.010s)    Loss 0.00055 (0.00058)  Accuracy 0.829 (0.805)
+12-10 014411 Epoch [17][100203]     Time 0.410s (0.435s)    Speed 146.4 sampless   Data 0.000s (0.009s)    Loss 0.00053 (0.00058)  Accuracy 0.831 (0.805)
+12-10 014415 Epoch [17][110203]     Time 0.410s (0.434s)    Speed 146.3 sampless   Data 0.000s (0.008s)    Loss 0.00051 (0.00058)  Accuracy 0.846 (0.807)
+12-10 014419 Epoch [17][120203]     Time 0.444s (0.433s)    Speed 135.2 sampless   Data 0.000s (0.007s)    Loss 0.00061 (0.00058)  Accuracy 0.792 (0.807)
+^CTraceback (most recent call last)
+  File main.py, line 447, in module
+    main()
+  File main.py, line 386, in main
+    rst_trn = train(train_loader, SLP_rd_train, model, criterion, optimizer, epoch, n_iter=n_iter, logger=logger, opts=opts, visualizer=visualizer)
+  File main.py, line 86, in train
+    loss.backward()
+  File usrlocallibpython3.8dist-packagestorch_tensor.py, line 488, in backward
+    torch.autograd.backward(
+  File usrlocallibpython3.8dist-packagestorchautograd__init__.py, line 197, in backward
+    Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+KeyboardInterrupt
+
+root@b92c4fcb1185workspace# ls workspaceoutputSLP_IR_u12_HRpose_ts1model_dump
+checkpoint.pth  model_best.pth
+root@b92c4fcb1185workspace# MPLBACKEND=Agg python main.py --ds_fd data --if_test True
+----------------- Options ---------------
+                   SLP_fd dataSLPdanaLab
+                  SLP_set danaLab
+               batch_size 60
+          batch_size_pGPU 60
+            bbox_3d_shape (2000, 2000, 2000)
+                bone_type A2J
+                 clipMode 01
+                   cov_li ['uncover', 'cover1', 'cover2']
+                depth_dim 64
+              display_env main
+               display_id -1
+            display_ncols 3
+             display_port 8097
+           display_server httplocalhost
+          display_winsize 256
+                    ds_fd data
+                end_epoch 100
+               epoch_step -1
+                  exp_dir workspaceoutputSLP_IR_u12_HRpose_ts1
+                 fc_depth 50.0
+                  gpu_ids [0]
+                   if_adj y
+                    if_bb False
+             if_finalTest n
+              if_flipTest True
+              if_gtRtTest y
+             if_loadPreds n
+                if_pinMem True
+                  if_test True
+             if_test_ckpt n
+                ifb_debug False
+                init_type xavier
+                 input_nc 1
+              input_shape (256, 256)
+                  log_dir workspaceoutputSLP_IR_u12_HRpose_ts1log
+                       lr 0.001
+             lr_dec_epoch [70, 90]
+            lr_dec_factor 0.1
+                lr_policy multi_step
+                  mod_src ['IR']
+                    model HRpose
+                modelConf configHRpose.conf
+                model_dir workspaceoutputSLP_IR_u12_HRpose_ts1model_dump
+               n_layers_D 3
+                 n_thread 10
+                     name SLP_IR_u12_HRpose_ts1
+                   net_BB res50
+                   nmTest SLP-danaLab_exp
+                  no_html False
+                 num_gpus 1
+                optimizer adam
+                  out_shp [64, 64, -1]
+               output_dir workspaceoutput
+               pixel_mean (0.485, 0.456, 0.406)
+                pixel_std (0.229, 0.224, 0.225)
+                     prep jt_hm
+               print_freq 10
+                  rst_dir workspaceoutputSLP_IR_u12_HRpose_ts1result
+                save_step 1
+              start_epoch -1
+          suffix_exp_test exp
+         suffix_exp_train ts1
+          suffix_ptn_test {testset}-{SLP_set}
+         suffix_ptn_train {model}
+               svVis_step 1
+                   sz_pch (256, 256)
+                  testImg None
+                 testIter -1
+                 test_par test
+                  testset SLP
+                trainIter -1
+                 trainset ['SLP']
+         update_html_freq 10
+              use_gt_info True
+                 use_html False
+                  vis_dir workspaceoutputSLP_IR_u12_HRpose_ts1vistest
+             vis_test_dir workspaceoutputSLP_IR_u12_HRpose_ts1vistestSLP_danaLab
+                  web_dir workspaceoutputSLP_IR_u12_HRpose_ts1web
+              yn_flipTest y
+----------------- End -------------------
+initializing SLP 100%████████████████████████████████████████████████████████████████████████████████ 102102 [00030000, 32.31its]
+initializing SLP 100%████████████████████████████████████████████████████████████████████████████████ 102102 [00110000,  9.22its]
+12-10 014535 = loading checkpoint 'workspaceoutputSLP_IR_u12_HRpose_ts1model_dumpcheckpoint.pth'
+12-10 014537 = loaded checkpoint 'workspaceoutputSLP_IR_u12_HRpose_ts1model_dumpcheckpoint.pth' (epoch 17)
+12-10 014537
+Total Parameters 28,534,862
+----------------------------------------------------------------------------------------------------------------------------------
+Total Multiply Adds (For Convolution and Linear Layers only) 9.475341796875 GFLOPs
+----------------------------------------------------------------------------------------------------------------------------------
+Number of Layers
+Conv2d  293 layers   BatchNorm2d  292 layers   ReLU  261 layers   Bottleneck  4 layers   BasicBlock  104 layers   Upsample  28 layers   HighResolutionModule  8 layers
+12-10 014537 ----run final test----
+12-10 014540 Test [027]     Time 2.597 (2.597)      Loss 0.0004 (0.0004)    Accuracy 0.923 (0.923)
+12-10 014542 Test [1027]    Time 0.208 (0.429)      Loss 0.0004 (0.0004)    Accuracy 0.924 (0.920)
+12-10 014544 Test [2027]    Time 0.210 (0.324)      Loss 0.0003 (0.0004)    Accuracy 0.950 (0.914)
+12-10 014545              R_Ankle    R_Knee     R_Hip     L_Hip    L_Knee   L_Ankle   R_Wrist   R_ElbowR_ShoulderL_Shoulder   L_Elbow   L_Wrist    Thorax      Head     total
+12-10 014545    pckh0.5      89.1      91.2      84.4      84.1      89.4      87.1      75.8      80.3      85.7      86.8      82.2      74.6      98.5      97.7      86.2
+root@b92c4fcb1185workspace# wsl$Ubuntuhomestudentseminor-reposession094065SLP-Dataset-and-CodeoutputSLP_IR_u12_HRpose_ts1
+bash wsl$Ubuntuhomestudentseminor-reposession094065SLP-Dataset-and-CodeoutputSLP_IR_u12_HRpose_ts1 command not found
+root@b92c4fcb1185workspace# ls -lh workspaceoutputSLP_IR_u12_HRpose_ts1result workspaceoutputSLP_IR_u12_HRpose_ts1vistestSLP_danaLab
+workspaceoutputSLP_IR_u12_HRpose_ts1result
+total 1.7M
+-rw-r--r-- 1 root root 1.7M Dec 10 0145 SLP-danaLab_exp.json
+
+workspaceoutputSLP_IR_u12_HRpose_ts1vistestSLP_danaLab
+total 4.0K
+drwxr-xr-x 2 root root 4.0K Dec 10 0145 2d-IR
+root@b92c4fcb1185workspace#
