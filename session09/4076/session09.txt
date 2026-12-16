@@ -1,0 +1,921 @@
+Collecting opencv-python
+  Downloading opencv_python-5.1.0.95-cp37-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (72.3 MB)
+Collecting opencv-python==4.5.5.64
+  Downloading opencv_python-4.5.5.64-cp36-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (60.5 MB)
+Collecting scipy==1.7.3
+  Downloading scipy-1.7.3-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (39.3 MB)
+Collecting matplotlib==3.5.3
+  Downloading matplotlib-3.5.3-cp38-cp38-manylinux_2_5_x86_64.manylinux1_x86_64.whl (11.3 MB)
+Collecting yacs==0.1.8
+  Downloading yacs-0.1.8-py3-none-any.whl (14 kB)
+Collecting tqdm==4.64.1
+  Downloading tqdm-4.64.1-py2.py3-none-any.whl (78 kB)
+Collecting tensorboardX==2.5.1
+  Downloading tensorboardX-2.5.1-py2.py3-none-any.whl (125 kB)
+Collecting numpy==1.21.6
+  Downloading numpy-1.21.6-cp38-cp38-manylinux_2_12_x86_64.manylinux2010_x86_64.whl (15.7 MB)
+Requirement already satisfied: pillow>=6.2.0 in /opt/conda/lib/python3.8/site-packages (from matplotlib==3.5.3) (8.1.2)
+Collecting cycler>=0.10
+  Downloading cycler-0.12.1-py3-none-any.whl (8.3 kB)
+Collecting pyparsing>=2.2.1
+  Downloading pyparsing-3.1.4-py3-none-any.whl (104 kB)
+Collecting kiwisolver>=1.0.1
+  Downloading kiwisolver-1.4.7-cp38-cp38-manylinux_2_5_x86_64.manylinux1_x86_64.whl (1.2 MB)
+Collecting python-dateutil>=2.7
+  Downloading python_dateutil-3.0.0-py2.py3-none-any.whl (94 kB)
+Collecting fonttools>=4.22.0
+  Downloading fonttools-4.57.0-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (4.7 MB)
+Collecting packaging>=20.0
+  Downloading packaging-26.2-py3-none-any.whl (100 kB)
+Requirement already satisfied: PyYAML in /opt/conda/lib/python3.8/site-packages (from yacs==0.1.8) (5.4.1)
+Collecting protobuf<=3.20.1,>=3.8.0
+  Downloading protobuf-3.20.1-cp38-cp38-manylinux_2_5_x86_64.manylinux1_x86_64.whl (1.0 MB)
+Requirement already satisfied: six>=1.6 in /opt/conda/lib/python3.8/site-packages (from python-dateutil>=2.7->matplotlib==3.5.3) (1.15.0)
+Collecting tzdata
+  Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Installing collected packages: numpy, opencv-python, scipy, cycler, pyparsing, kiwisolver, tzdata, python-dateutil, fonttools, packaging, matplotlib, yacs, tqdm, protobuf, tensorboardX
+  Attempting uninstall: numpy
+    Found existing installation: numpy 1.19.2
+    Uninstalling numpy-1.19.2:
+      Successfully uninstalled numpy-1.19.2
+  Attempting uninstall: tqdm
+    Found existing installation: tqdm 4.51.0
+    Uninstalling tqdm-4.51.0:
+      Successfully uninstalled tqdm-4.51.0
+Successfully installed cycler-0.12.1 fonttools-4.57.0 kiwisolver-1.4.7 matplotlib-3.5.3 numpy-1.21.6 opencv-python-4.5.5.64 packaging-26.2 protobuf-3.20.1 pyparsing-3.1.4 python-dateutil-3.0.0 scipy-1.7.3 tensorboardX-2.5.1 tqdm-4.64.1 tzdata-2026.6 yacs-0.1.8
+total 132
+drwxrwxrwx  1 1000 1000  512 Sep 24  2021 .
+drwxr-xr-x 11 1000 1000 4096 Dec 10 00:32 ..
+-rwxrwxrwx  1 1000 1000 5239 Sep 24  2021 README.md
+drwxrwxrwx  1 1000 1000  512 Sep 24  2021 danaLab
+drwxrwxrwx  1 1000 1000  512 Sep 24  2021 simLab
+Traceback (most recent call last):
+  File "main.py", line 5, in <module>
+    from data.SLP_RD import SLP_RD
+ModuleNotFoundError: No module named 'data.SLP_RD'
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  libbsd0 libdrm-amdgpu1 libdrm-common libdrm-intel1 libdrm-nouveau2
+  libdrm-radeon1 libdrm2 libedit2 libelf1 libexpat1 libgl1 libgl1-mesa-dri
+  libglapi-mesa libglib2.0-data libglvnd0 libglx-mesa0 libglx0 libicu60
+  libllvm10 libpciaccess0 libsensors4 libx11-6 libx11-data libx11-xcb1 libxau6
+  libxcb-dri2-0 libxcb-dri3-0 libxcb-glx0 libxcb-present0 libxcb-sync1 libxcb1
+  libxdamage1 libxdmcp6 libxext6 libxfixes3 libxml2 libxshmfence1 libxxf86vm1
+  shared-mime-info xdg-user-dirs
+Suggested packages:
+  pciutils lm-sensors
+The following NEW packages will be installed:
+  libbsd0 libdrm-amdgpu1 libdrm-common libdrm-intel1 libdrm-nouveau2
+  libdrm-radeon1 libdrm2 libedit2 libelf1 libexpat1 libgl1 libgl1-mesa-dri
+  libgl1-mesa-glx libglapi-mesa libglib2.0-0 libglib2.0-data libglvnd0
+  libglx-mesa0 libglx0 libicu60 libllvm10 libpciaccess0 libsensors4 libx11-6
+  libx11-data libx11-xcb1 libxau6 libxcb-dri2-0 libxcb-dri3-0 libxcb-glx0
+  libxcb-present0 libxcb-sync1 libxcb1 libxdamage1 libxdmcp6 libxext6
+  libxfixes3 libxml2 libxshmfence1 libxxf86vm1 shared-mime-info xdg-user-dirs
+0 upgraded, 42 newly installed, 0 to remove and 90 not upgraded.
+Need to get 36.7 MB of archives.
+After this operation, 372 MB of additional disk space will be used.
+Get:1 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libxau6 amd64 1:1.0.8-1ubuntu1 [7556 B]
+Get:2 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libbsd0 amd64 0.8.7-1ubuntu0.1 [41.6 kB]
+Get:3 http://archive.ubuntu.com/ubuntu bionic/main amd64 libxdmcp6 amd64 1:1.1.2-3 [10.7 kB]
+Get:4 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libxcb1 amd64 1.13-2~ubuntu18.04 [45.5 kB]
+Get:5 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libx11-data all 2:1.6.4-3ubuntu0.4 [114 kB]
+Get:6 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libx11-6 amd64 2:1.6.4-3ubuntu0.4 [572 kB]
+Get:7 http://archive.ubuntu.com/ubuntu bionic/main amd64 libxext6 amd64 2:1.3.3-1 [29.4 kB]
+Get:8 http://archive.ubuntu.com/ubuntu bionic/main amd64 libxxf86vm1 amd64 1:1.1.4-1 [10.6 kB]
+Get:9 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libelf1 amd64 0.170-0.4ubuntu0.1 [44.8 kB]
+Get:10 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libexpat1 amd64 2.2.5-3ubuntu0.9 [82.8 kB]
+Get:11 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libglib2.0-0 amd64 2.56.4-0ubuntu0.18.04.9 [1169 kB]
+Get:12 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libglib2.0-data all 2.56.4-0ubuntu0.18.04.9 [4728 B]
+Get:13 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libicu60 amd64 60.2-3ubuntu3.2 [8050 kB]
+Get:14 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libxml2 amd64 2.9.4+dfsg1-6.1ubuntu1.9 [663 kB]
+Get:15 http://archive.ubuntu.com/ubuntu bionic/main amd64 shared-mime-info amd64 1.9-2 [426 kB]
+Get:16 http://archive.ubuntu.com/ubuntu bionic/main amd64 xdg-user-dirs amd64 0.17-1ubuntu1 [48.0 kB]
+Get:17 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libdrm-common all 2.4.101-2~18.04.1 [5560 B]
+Get:18 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libdrm2 amd64 2.4.101-2~18.04.1 [32.3 kB]
+Get:19 http://archive.ubuntu.com/ubuntu bionic/main amd64 libedit2 amd64 3.1-20170329-1 [76.9 kB]
+Get:20 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libdrm-amdgpu1 amd64 2.4.101-2~18.04.1 [18.2 kB]
+Get:21 http://archive.ubuntu.com/ubuntu bionic/main amd64 libpciaccess0 amd64 0.14-1 [17.9 kB]
+Get:22 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libdrm-intel1 amd64 2.4.101-2~18.04.1 [60.0 kB]
+Get:23 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libdrm-nouveau2 amd64 2.4.101-2~18.04.1 [16.5 kB]
+Get:24 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libdrm-radeon1 amd64 2.4.101-2~18.04.1 [21.7 kB]
+Get:25 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libglapi-mesa amd64 20.0.8-0ubuntu1~18.04.1 [26.6 kB]
+Get:26 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libllvm10 amd64 1:10.0.0-4ubuntu1~18.04.2 [15.4 MB]
+Get:27 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libsensors4 amd64 1:3.4.0-4ubuntu0.1 [28.3 kB]
+Get:28 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libgl1-mesa-dri amd64 20.0.8-0ubuntu1~18.04.1 [9333 kB]
+Get:29 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libglvnd0 amd64 1.0.0-2ubuntu2.3 [47.0 kB]
+Get:30 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libx11-xcb1 amd64 2:1.6.4-3ubuntu0.4 [9720 B]
+Get:31 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libxcb-dri2-0 amd64 1.13-2~ubuntu18.04 [6920 B]
+Get:32 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libxcb-dri3-0 amd64 1.13-2~ubuntu18.04 [6568 B]
+Get:33 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libxcb-glx0 amd64 1.13-2~ubuntu18.04 [22.1 kB]
+Get:34 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libxcb-present0 amd64 1.13-2~ubuntu18.04 [5552 B]
+Get:35 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libxcb-sync1 amd64 1.13-2~ubuntu18.04 [8808 B]
+Get:36 http://archive.ubuntu.com/ubuntu bionic/main amd64 libxdamage1 amd64 1:1.1.4-3 [6934 B]
+Get:37 http://archive.ubuntu.com/ubuntu bionic/main amd64 libxfixes3 amd64 1:5.0.3-1 [10.8 kB]
+Get:38 http://archive.ubuntu.com/ubuntu bionic/main amd64 libxshmfence1 amd64 1.3-1 [5028 B]
+Get:39 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libglx-mesa0 amd64 20.0.8-0ubuntu1~18.04.1 [139 kB]
+Get:40 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libglx0 amd64 1.0.0-2ubuntu2.3 [28.1 kB]
+Get:41 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libgl1 amd64 1.0.0-2ubuntu2.3 [86.2 kB]
+Get:42 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libgl1-mesa-glx amd64 20.0.8-0ubuntu1~18.04.1 [5532 B]
+debconf: delaying package configuration, since apt-utils is not installed
+Fetched 36.7 MB in 18s (2032 kB/s)
+Selecting previously unselected package libxau6:amd64.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 12446 files and directories currently installed.)
+Preparing to unpack .../00-libxau6_1%3a1.0.8-1ubuntu1_amd64.deb ...
+Unpacking libxau6:amd64 (1:1.0.8-1ubuntu1) ...
+Selecting previously unselected package libbsd0:amd64.
+Preparing to unpack .../01-libbsd0_0.8.7-1ubuntu0.1_amd64.deb ...
+Unpacking libbsd0:amd64 (0.8.7-1ubuntu0.1) ...
+Selecting previously unselected package libxdmcp6:amd64.
+Preparing to unpack .../02-libxdmcp6_1%3a1.1.2-3_amd64.deb ...
+Unpacking libxdmcp6:amd64 (1:1.1.2-3) ...
+Selecting previously unselected package libxcb1:amd64.
+Preparing to unpack .../03-libxcb1_1.13-2~ubuntu18.04_amd64.deb ...
+Unpacking libxcb1:amd64 (1.13-2~ubuntu18.04) ...
+Selecting previously unselected package libx11-data.
+Preparing to unpack .../04-libx11-data_2%3a1.6.4-3ubuntu0.4_all.deb ...
+Unpacking libx11-data (2:1.6.4-3ubuntu0.4) ...
+Selecting previously unselected package libx11-6:amd64.
+Preparing to unpack .../05-libx11-6_2%3a1.6.4-3ubuntu0.4_amd64.deb ...
+Unpacking libx11-6:amd64 (2:1.6.4-3ubuntu0.4) ...
+Selecting previously unselected package libxext6:amd64.
+Preparing to unpack .../06-libxext6_2%3a1.3.3-1_amd64.deb ...
+Unpacking libxext6:amd64 (2:1.3.3-1) ...
+Selecting previously unselected package libxxf86vm1:amd64.
+Preparing to unpack .../07-libxxf86vm1_1%3a1.1.4-1_amd64.deb ...
+Unpacking libxxf86vm1:amd64 (1:1.1.4-1) ...
+Selecting previously unselected package libelf1:amd64.
+Preparing to unpack .../08-libelf1_0.170-0.4ubuntu0.1_amd64.deb ...
+Unpacking libelf1:amd64 (0.170-0.4ubuntu0.1) ...
+Selecting previously unselected package libexpat1:amd64.
+Preparing to unpack .../09-libexpat1_2.2.5-3ubuntu0.9_amd64.deb ...
+Unpacking libexpat1:amd64 (2.2.5-3ubuntu0.9) ...
+Selecting previously unselected package libglib2.0-0:amd64.
+Preparing to unpack .../10-libglib2.0-0_2.56.4-0ubuntu0.18.04.9_amd64.deb ...
+Unpacking libglib2.0-0:amd64 (2.56.4-0ubuntu0.18.04.9) ...
+Selecting previously unselected package libglib2.0-data.
+Preparing to unpack .../11-libglib2.0-data_2.56.4-0ubuntu0.18.04.9_all.deb ...
+Unpacking libglib2.0-data (2.56.4-0ubuntu0.18.04.9) ...
+Selecting previously unselected package libicu60:amd64.
+Preparing to unpack .../12-libicu60_60.2-3ubuntu3.2_amd64.deb ...
+Unpacking libicu60:amd64 (60.2-3ubuntu3.2) ...
+Selecting previously unselected package libxml2:amd64.
+Preparing to unpack .../13-libxml2_2.9.4+dfsg1-6.1ubuntu1.9_amd64.deb ...
+Unpacking libxml2:amd64 (2.9.4+dfsg1-6.1ubuntu1.9) ...
+Selecting previously unselected package shared-mime-info.
+Preparing to unpack .../14-shared-mime-info_1.9-2_amd64.deb ...
+Unpacking shared-mime-info (1.9-2) ...
+Selecting previously unselected package xdg-user-dirs.
+Preparing to unpack .../15-xdg-user-dirs_0.17-1ubuntu1_amd64.deb ...
+Unpacking xdg-user-dirs (0.17-1ubuntu1) ...
+Selecting previously unselected package libdrm-common.
+Preparing to unpack .../16-libdrm-common_2.4.101-2~18.04.1_all.deb ...
+Unpacking libdrm-common (2.4.101-2~18.04.1) ...
+Selecting previously unselected package libdrm2:amd64.
+Preparing to unpack .../17-libdrm2_2.4.101-2~18.04.1_amd64.deb ...
+Unpacking libdrm2:amd64 (2.4.101-2~18.04.1) ...
+Selecting previously unselected package libedit2:amd64.
+Preparing to unpack .../18-libedit2_3.1-20170329-1_amd64.deb ...
+Unpacking libedit2:amd64 (3.1-20170329-1) ...
+Selecting previously unselected package libdrm-amdgpu1:amd64.
+Preparing to unpack .../19-libdrm-amdgpu1_2.4.101-2~18.04.1_amd64.deb ...
+Unpacking libdrm-amdgpu1:amd64 (2.4.101-2~18.04.1) ...
+Selecting previously unselected package libpciaccess0:amd64.
+Preparing to unpack .../20-libpciaccess0_0.14-1_amd64.deb ...
+Unpacking libpciaccess0:amd64 (0.14-1) ...
+Selecting previously unselected package libdrm-intel1:amd64.
+Preparing to unpack .../21-libdrm-intel1_2.4.101-2~18.04.1_amd64.deb ...
+Unpacking libdrm-intel1:amd64 (2.4.101-2~18.04.1) ...
+Selecting previously unselected package libdrm-nouveau2:amd64.
+Preparing to unpack .../22-libdrm-nouveau2_2.4.101-2~18.04.1_amd64.deb ...
+Unpacking libdrm-nouveau2:amd64 (2.4.101-2~18.04.1) ...
+Selecting previously unselected package libdrm-radeon1:amd64.
+Preparing to unpack .../23-libdrm-radeon1_2.4.101-2~18.04.1_amd64.deb ...
+Unpacking libdrm-radeon1:amd64 (2.4.101-2~18.04.1) ...
+Selecting previously unselected package libglapi-mesa:amd64.
+Preparing to unpack .../24-libglapi-mesa_20.0.8-0ubuntu1~18.04.1_amd64.deb ...
+Unpacking libglapi-mesa:amd64 (20.0.8-0ubuntu1~18.04.1) ...
+Selecting previously unselected package libllvm10:amd64.
+Preparing to unpack .../25-libllvm10_1%3a10.0.0-4ubuntu1~18.04.2_amd64.deb ...
+Unpacking libllvm10:amd64 (1:10.0.0-4ubuntu1~18.04.2) ...
+Selecting previously unselected package libsensors4:amd64.
+Preparing to unpack .../26-libsensors4_1%3a3.4.0-4ubuntu0.1_amd64.deb ...
+Unpacking libsensors4:amd64 (1:3.4.0-4ubuntu0.1) ...
+Selecting previously unselected package libgl1-mesa-dri:amd64.
+Preparing to unpack .../27-libgl1-mesa-dri_20.0.8-0ubuntu1~18.04.1_amd64.deb ...
+Unpacking libgl1-mesa-dri:amd64 (20.0.8-0ubuntu1~18.04.1) ...
+Selecting previously unselected package libglvnd0:amd64.
+Preparing to unpack .../28-libglvnd0_1.0.0-2ubuntu2.3_amd64.deb ...
+Unpacking libglvnd0:amd64 (1.0.0-2ubuntu2.3) ...
+Selecting previously unselected package libx11-xcb1:amd64.
+Preparing to unpack .../29-libx11-xcb1_2%3a1.6.4-3ubuntu0.4_amd64.deb ...
+Unpacking libx11-xcb1:amd64 (2:1.6.4-3ubuntu0.4) ...
+Selecting previously unselected package libxcb-dri2-0:amd64.
+Preparing to unpack .../30-libxcb-dri2-0_1.13-2~ubuntu18.04_amd64.deb ...
+Unpacking libxcb-dri2-0:amd64 (1.13-2~ubuntu18.04) ...
+Selecting previously unselected package libxcb-dri3-0:amd64.
+Preparing to unpack .../31-libxcb-dri3-0_1.13-2~ubuntu18.04_amd64.deb ...
+Unpacking libxcb-dri3-0:amd64 (1.13-2~ubuntu18.04) ...
+Selecting previously unselected package libxcb-glx0:amd64.
+Preparing to unpack .../32-libxcb-glx0_1.13-2~ubuntu18.04_amd64.deb ...
+Unpacking libxcb-glx0:amd64 (1.13-2~ubuntu18.04) ...
+Selecting previously unselected package libxcb-present0:amd64.
+Preparing to unpack .../33-libxcb-present0_1.13-2~ubuntu18.04_amd64.deb ...
+Unpacking libxcb-present0:amd64 (1.13-2~ubuntu18.04) ...
+Selecting previously unselected package libxcb-sync1:amd64.
+Preparing to unpack .../34-libxcb-sync1_1.13-2~ubuntu18.04_amd64.deb ...
+Unpacking libxcb-sync1:amd64 (1.13-2~ubuntu18.04) ...
+Selecting previously unselected package libxdamage1:amd64.
+Preparing to unpack .../35-libxdamage1_1%3a1.1.4-3_amd64.deb ...
+Unpacking libxdamage1:amd64 (1:1.1.4-3) ...
+Selecting previously unselected package libxfixes3:amd64.
+Preparing to unpack .../36-libxfixes3_1%3a5.0.3-1_amd64.deb ...
+Unpacking libxfixes3:amd64 (1:5.0.3-1) ...
+Selecting previously unselected package libxshmfence1:amd64.
+Preparing to unpack .../37-libxshmfence1_1.3-1_amd64.deb ...
+Unpacking libxshmfence1:amd64 (1.3-1) ...
+Selecting previously unselected package libglx-mesa0:amd64.
+Preparing to unpack .../38-libglx-mesa0_20.0.8-0ubuntu1~18.04.1_amd64.deb ...
+Unpacking libglx-mesa0:amd64 (20.0.8-0ubuntu1~18.04.1) ...
+Selecting previously unselected package libglx0:amd64.
+Preparing to unpack .../39-libglx0_1.0.0-2ubuntu2.3_amd64.deb ...
+Unpacking libglx0:amd64 (1.0.0-2ubuntu2.3) ...
+Selecting previously unselected package libgl1:amd64.
+Preparing to unpack .../40-libgl1_1.0.0-2ubuntu2.3_amd64.deb ...
+Unpacking libgl1:amd64 (1.0.0-2ubuntu2.3) ...
+Selecting previously unselected package libgl1-mesa-glx:amd64.
+Preparing to unpack .../41-libgl1-mesa-glx_20.0.8-0ubuntu1~18.04.1_amd64.deb ...
+Unpacking libgl1-mesa-glx:amd64 (20.0.8-0ubuntu1~18.04.1) ...
+Setting up libedit2:amd64 (3.1-20170329-1) ...
+Setting up libglvnd0:amd64 (1.0.0-2ubuntu2.3) ...
+Setting up libexpat1:amd64 (2.2.5-3ubuntu0.9) ...
+Setting up libicu60:amd64 (60.2-3ubuntu3.2) ...
+Setting up libllvm10:amd64 (1:10.0.0-4ubuntu1~18.04.2) ...
+Setting up libelf1:amd64 (0.170-0.4ubuntu0.1) ...
+Setting up libglib2.0-0:amd64 (2.56.4-0ubuntu0.18.04.9) ...
+No schema files found: doing nothing.
+Setting up libxshmfence1:amd64 (1.3-1) ...
+Setting up libglapi-mesa:amd64 (20.0.8-0ubuntu1~18.04.1) ...
+Setting up libbsd0:amd64 (0.8.7-1ubuntu0.1) ...
+Setting up libxml2:amd64 (2.9.4+dfsg1-6.1ubuntu1.9) ...
+Setting up libdrm-common (2.4.101-2~18.04.1) ...
+Setting up libx11-xcb1:amd64 (2:1.6.4-3ubuntu0.4) ...
+Setting up libglib2.0-data (2.56.4-0ubuntu0.18.04.9) ...
+Setting up libpciaccess0:amd64 (0.14-1) ...
+Setting up libsensors4:amd64 (1:3.4.0-4ubuntu0.1) ...
+Setting up shared-mime-info (1.9-2) ...
+Setting up libxdmcp6:amd64 (1:1.1.2-3) ...
+Setting up xdg-user-dirs (0.17-1ubuntu1) ...
+Setting up libx11-data (2:1.6.4-3ubuntu0.4) ...
+Setting up libxau6:amd64 (1:1.0.8-1ubuntu1) ...
+Setting up libdrm2:amd64 (2.4.101-2~18.04.1) ...
+Setting up libdrm-intel1:amd64 (2.4.101-2~18.04.1) ...
+Setting up libdrm-radeon1:amd64 (2.4.101-2~18.04.1) ...
+Setting up libdrm-nouveau2:amd64 (2.4.101-2~18.04.1) ...
+Setting up libxcb1:amd64 (1.13-2~ubuntu18.04) ...
+Setting up libxcb-present0:amd64 (1.13-2~ubuntu18.04) ...
+Setting up libxcb-dri2-0:amd64 (1.13-2~ubuntu18.04) ...
+Setting up libxcb-dri3-0:amd64 (1.13-2~ubuntu18.04) ...
+Setting up libxcb-glx0:amd64 (1.13-2~ubuntu18.04) ...
+Setting up libdrm-amdgpu1:amd64 (2.4.101-2~18.04.1) ...
+Setting up libx11-6:amd64 (2:1.6.4-3ubuntu0.4) ...
+Setting up libgl1-mesa-dri:amd64 (20.0.8-0ubuntu1~18.04.1) ...
+Setting up libxcb-sync1:amd64 (1.13-2~ubuntu18.04) ...
+Setting up libxdamage1:amd64 (1:1.1.4-3) ...
+Setting up libxext6:amd64 (2:1.3.3-1) ...
+Setting up libxfixes3:amd64 (1:5.0.3-1) ...
+Setting up libxxf86vm1:amd64 (1:1.1.4-1) ...
+Setting up libglx-mesa0:amd64 (20.0.8-0ubuntu1~18.04.1) ...
+Setting up libglx0:amd64 (1.0.0-2ubuntu2.3) ...
+Setting up libgl1:amd64 (1.0.0-2ubuntu2.3) ...
+Setting up libgl1-mesa-glx:amd64 (20.0.8-0ubuntu1~18.04.1) ...
+Processing triggers for libc-bin (2.27-3ubuntu1.3) ...
+Collecting opencv-python==4.5.5.64
+  Downloading opencv_python-4.5.5.64-cp36-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (60.5 MB)
+Collecting scipy==1.7.3
+  Downloading scipy-1.7.3-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (39.3 MB)
+Collecting matplotlib==3.5.3
+  Downloading matplotlib-3.5.3-cp38-cp38-manylinux_2_5_x86_64.manylinux1_x86_64.whl (11.3 MB)
+Collecting yacs==0.1.8
+  Downloading yacs-0.1.8-py3-none-any.whl (14 kB)
+Collecting tqdm==4.64.1
+  Downloading tqdm-4.64.1-py2.py3-none-any.whl (78 kB)
+Collecting tensorboardX==2.5.1
+  Downloading tensorboardX-2.5.1-py2.py3-none-any.whl (125 kB)
+Collecting numpy==1.21.6
+  Downloading numpy-1.21.6-cp38-cp38-manylinux_2_12_x86_64.manylinux2010_x86_64.whl (15.7 MB)
+Collecting pyparsing>=2.2.1
+  Downloading pyparsing-3.1.4-py3-none-any.whl (104 kB)
+Collecting cycler>=0.10
+  Downloading cycler-0.12.1-py3-none-any.whl (8.3 kB)
+Collecting python-dateutil>=2.7
+  Downloading python_dateutil-3.0.0-py2.py3-none-any.whl (94 kB)
+Collecting fonttools>=4.22.0
+  Downloading fonttools-4.57.0-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (4.7 MB)
+Requirement already satisfied: pillow>=6.2.0 in /opt/conda/lib/python3.8/site-packages (from matplotlib==3.5.3) (8.1.2)
+Collecting kiwisolver>=1.0.1
+  Downloading kiwisolver-1.4.7-cp38-cp38-manylinux_2_5_x86_64.manylinux1_x86_64.whl (1.2 MB)
+Collecting packaging>=20.0
+  Downloading packaging-26.2-py3-none-any.whl (100 kB)
+Requirement already satisfied: PyYAML in /opt/conda/lib/python3.8/site-packages (from yacs==0.1.8) (5.4.1)
+Collecting protobuf<=3.20.1,>=3.8.0
+  Downloading protobuf-3.20.1-cp38-cp38-manylinux_2_5_x86_64.manylinux1_x86_64.whl (1.0 MB)
+Requirement already satisfied: six>=1.6 in /opt/conda/lib/python3.8/site-packages (from python-dateutil>=2.7->matplotlib==3.5.3) (1.15.0)
+Collecting tzdata
+  Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Installing collected packages: numpy, opencv-python, scipy, pyparsing, cycler, tzdata, python-dateutil, fonttools, kiwisolver, packaging, matplotlib, yacs, tqdm, protobuf, tensorboardX
+  Attempting uninstall: numpy
+    Found existing installation: numpy 1.19.2
+    Uninstalling numpy-1.19.2:
+      Successfully uninstalled numpy-1.19.2
+  Attempting uninstall: tqdm
+    Found existing installation: tqdm 4.51.0
+    Uninstalling tqdm-4.51.0:
+      Successfully uninstalled tqdm-4.51.0
+Successfully installed cycler-0.12.1 fonttools-4.57.0 kiwisolver-1.4.7 matplotlib-3.5.3 numpy-1.21.6 opencv-python-4.5.5.64 packaging-26.2 protobuf-3.20.1 pyparsing-3.1.4 python-dateutil-3.0.0 scipy-1.7.3 tensorboardX-2.5.1 tqdm-4.64.1 tzdata-2026.6 yacs-0.1.8
+./data:
+total 36
+drwxr-xr-x  2 1000 1000  4096 Dec  3 01:20 .
+drwxr-xr-x 12 1000 1000  4096 Dec 10 00:41 ..
+-rw-r--r--  1 1000 1000 10648 Dec  3 01:20 SLP_FD.py
+-rw-r--r--  1 1000 1000 13917 Dec  3 01:20 SLP_RD.py
+
+./dataset:
+total 132
+drwxrwxrwx  1 1000 1000  512 Sep 24  2021 .
+drwxr-xr-x 12 1000 1000 4096 Dec 10 00:41 ..
+-rwxrwxrwx  1 1000 1000 5239 Sep 24  2021 README.md
+drwxrwxrwx  1 1000 1000  512 Sep 24  2021 danaLab
+drwxrwxrwx  1 1000 1000  512 Sep 24  2021 simLab
+Traceback (most recent call last):
+  File "main.py", line 5, in <module>
+    from data.SLP_RD import SLP_RD
+  File "/workspace/SLP/data/SLP_RD.py", line 8, in <module>
+    import utils.utils as ut
+  File "/workspace/SLP/utils/utils.py", line 14, in <module>
+    from skimage import io, transform, img_as_ubyte
+ModuleNotFoundError: No module named 'skimage'
+Collecting scikit-image==0.19.3
+  Downloading scikit_image-0.19.3-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (14.0 MB)
+Collecting networkx>=2.2
+  Downloading networkx-3.1-py3-none-any.whl (2.1 MB)
+Collecting tifffile>=2019.7.26
+  Downloading tifffile-2023.7.10-py3-none-any.whl (220 kB)
+Collecting imageio>=2.4.1
+  Downloading imageio-2.35.1-py3-none-any.whl (315 kB)
+Requirement already satisfied: scipy>=1.4.1 in /opt/conda/lib/python3.8/site-packages (from scikit-image==0.19.3) (1.7.3)
+Collecting PyWavelets>=1.1.1
+  Downloading PyWavelets-1.4.1-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (6.9 MB)
+Requirement already satisfied: numpy>=1.17.0 in /opt/conda/lib/python3.8/site-packages (from scikit-image==0.19.3) (1.21.6)
+Requirement already satisfied: packaging>=20.0 in /opt/conda/lib/python3.8/site-packages (from scikit-image==0.19.3) (26.2)
+Requirement already satisfied: pillow!=7.1.0,!=7.1.1,!=8.3.0,>=6.1.0 in /opt/conda/lib/python3.8/site-packages (from scikit-image==0.19.3) (8.1.2)
+Installing collected packages: networkx, tifffile, imageio, PyWavelets, scikit-image
+ERROR: After October 2020 you may experience errors when installing or updating packages. This is because pip will change the way that it resolves dependency conflicts.
+
+We recommend you use --use-feature=2020-resolver to test your packages with the new resolver before it becomes the default.
+
+imageio 2.35.1 requires pillow>=8.3.2, but you'll have pillow 8.1.2 which is incompatible.
+Successfully installed PyWavelets-1.4.1 imageio-2.35.1 networkx-3.1 scikit-image-0.19.3 tifffile-2023.7.10
+Traceback (most recent call last):
+  File "main.py", line 6, in <module>
+    from data.SLP_FD import SLP_FD
+  File "/workspace/SLP/data/SLP_FD.py", line 6, in <module>
+    from utils.utils_ds import *
+  File "/workspace/SLP/utils/utils_ds.py", line 16, in <module>
+    from utils.vis import vis_keypoints
+  File "/workspace/SLP/utils/vis.py", line 16, in <module>
+    import plotly.graph_objects as go
+ModuleNotFoundError: No module named 'plotly'
+./README.md:76:--cov_li: the cover list [uncover|cover1|cover2]. Default use all covers
+./opt.py:30:	parser.add_argument('--cov_li', nargs='+', default=['uncover', 'cover1', 'cover2'], help='the cover conditions')
+./opt.py:128:	if 'cover1' in opts.cov_li:
+./data/SLP_RD.py:18:cov_dict={'uncover': 0, 'cover1': 1, 'cover2': 2}
+Binary file ./data/__pycache__/SLP_RD.cpython-38.pyc matches
+14:	parser.add_argument('--ds_fd', default='/scratch/liu.shu/datasets',
+16:	parser.add_argument('--output_dir', default='output', help='default output dirs')  # code local.
+18:	parser.add_argument('--ifb_debug', action='store_true')
+19:	parser.add_argument('--suffix_ptn_train', default='{model}')
+20:	parser.add_argument('--suffix_exp_train', default='ts1', help='the manually given suffix for specific test')
+21:	parser.add_argument('--suffix_ptn_test', default='{testset}-{SLP_set}',
+23:	parser.add_argument('--suffix_exp_test', default='exp', help='mannualy added suffix for test result')
+26:	parser.add_argument('--prep', default='SLP_A2J', help='data preparation method')
+27:	parser.add_argument('--SLP_set', default='danaLab', help='[danaLab|simLab] for SLP section')
+28:	parser.add_argument('--mod_src', nargs='+', default=['IR'],
+30:	parser.add_argument('--cov_li', nargs='+', default=['uncover', 'cover1', 'cover2'], help='the cover conditions')
+31:	parser.add_argument('--fc_depth', type=float, default=50., help='the depth factor to pixel level')
+32:	parser.add_argument('--if_bb', action='store_true', help='if use bounding box')
+34:	parser.add_argument('--model', default='HRpose', help='model name [MPPE3D|A2J|HRpose|')   # the model to use
+35:	parser.add_argument('--n_layers_D', type=int, default=3,
+37:	parser.add_argument('--net_BB', default='res50',
+39:	parser.add_argument('--out_shp', default=(64, 64, -1), type=int, nargs='+',
+43:	parser.add_argument('--trainset', nargs='+', default=['SLP'],
+45:	# parser.add_argument('--if_D', default='y', help='if use discriminator, if single ds, then automatically set to n')
+46:	parser.add_argument('--sz_pch', nargs='+', default=(256, 256), type=int, help='input image size, model 288, pix2pix 256')
+47:	parser.add_argument('--end_epoch', default=100, type=int,
+49:	parser.add_argument('--epoch_step', default=-1, type=int,
+51:	parser.add_argument('--trainIter', default=-1, type=int,
+53:	parser.add_argument('--optimizer', default='adam', help='[adam|nadam]')
+54:	parser.add_argument('--lr', default=1e-3, type=float)
+55:	parser.add_argument('--lr_policy', default='multi_step', help='[step|plateau|multi_step|cosine]')
+56:	parser.add_argument('--lr_dec_epoch', nargs='+', type=int, default=[70, 90],
+58:	parser.add_argument('--lr_dec_factor', default=0.1, type=float)
+59:	parser.add_argument('--batch_size_pGPU', default=60, type=int, help='batch size per gpu')
+62:	parser.add_argument('--gpu_ids', nargs='+', default=[0], type=int, help='the ids of the gpu')
+63:	# parser.add_argument('--if_coninue', default='y', help='if continue to train')
+64:	parser.add_argument('--start_epoch', default=-1, type=int,
+66:	parser.add_argument('--init_type', default='xavier', help='weight initialization mode, gain 0.02 fixed in')
+67:	parser.add_argument('--n_thread', default=10, type=int, help='how many threads')
+68:	parser.add_argument('--save_step', default=1, type=int, help='how many steps to save model')
+69:	parser.add_argument('--if_pinMem', action='store_false', help='if pin memory to accelerate. Not working on windows')
+70:	parser.add_argument('--if_finalTest', default='n',
+74:	parser.add_argument('--display_id', type=int, default=-1, help='window id of the web display')
+75:	parser.add_argument('--display_server', type=str, default="http://localhost",
+77:	parser.add_argument('--display_env', type=str, default='main',
+79:	parser.add_argument('--display_port', type=int, default=8097, help='visdom port of the web display')
+80:	parser.add_argument('--use_html', action='store_true', help='if use html')
+81:	parser.add_argument('--display_winsize', type=int, default=256, help='display window size for both visdom and HTML')
+82:	parser.add_argument('--display_ncols', type=int, default=3,
+84:	parser.add_argument('--update_html_freq', type=int, default=10,
+86:	parser.add_argument('--print_freq', type=int, default=10,
+88:	parser.add_argument('--no_html', action='store_true',
+92:	parser.add_argument('--if_test', action='store_true')
+93:	parser.add_argument('--testset', default='SLP',
+95:	parser.add_argument('--testIter', type=int, default=-1,
+97:	parser.add_argument('--yn_flipTest', default='y')
+98:	parser.add_argument('--if_gtRtTest', default='y', help='if use gt distance for root')
+99:	parser.add_argument('--if_adj', default='y', help='if adjust the root location to adapt different dataset')
+100:	parser.add_argument('--testImg', default=None,
+102:	parser.add_argument('--bone_type', default='A2J',
+104:	parser.add_argument('--if_loadPreds', default='n',
+106:	parser.add_argument('--if_test_ckpt', default='n', help='if check intermediate checkpoint')
+107:	parser.add_argument('--svVis_step', default=1, type=int, help='step to save visuals')
+108:	parser.add_argument('--test_par', default='test',
+./README.md:47:2. point `opt.ds_fd` to the path where SLP is kept.
+./config/env_local.conf:2:ds_fd = S:\ACLab\datasets
+./opt.py:14:	parser.add_argument('--ds_fd', default='/scratch/liu.shu/datasets',
+./opt.py:123:	opts.SLP_fd = os.path.join(opts.ds_fd, 'SLP', opts.SLP_set) # SLP folder [danaLab|simLab]
+./session09.txt:396:14:	parser.add_argument('--ds_fd', default='/scratch/liu.shu/datasets',
+Traceback (most recent call last):
+  File "main.py", line 6, in <module>
+    from data.SLP_FD import SLP_FD
+  File "/workspace/SLP/data/SLP_FD.py", line 6, in <module>
+    from utils.utils_ds import *
+  File "/workspace/SLP/utils/utils_ds.py", line 16, in <module>
+    from utils.vis import vis_keypoints
+  File "/workspace/SLP/utils/vis.py", line 16, in <module>
+    import plotly.graph_objects as go
+ModuleNotFoundError: No module named 'plotly'
+Collecting plotly==5.18.0
+  Downloading plotly-5.18.0-py3-none-any.whl (15.6 MB)
+Collecting tenacity>=6.2.0
+  Downloading tenacity-9.0.0-py3-none-any.whl (28 kB)
+Requirement already satisfied: packaging in /opt/conda/lib/python3.8/site-packages (from plotly==5.18.0) (26.2)
+Installing collected packages: tenacity, plotly
+Successfully installed plotly-5.18.0 tenacity-9.0.0
+Traceback (most recent call last):
+  File "main.py", line 10, in <module>
+    import opt
+  File "/workspace/SLP/opt.py", line 6, in <module>
+    import configargparse
+ModuleNotFoundError: No module named 'configargparse'
+WARNING: The candidate selected for download or install is a yanked version: 'configargparse' candidate (version 1.5.5 at https://files.pythonhosted.org/packages/0b/85/798783fa1f6dcb09f87f6ba519a46a86d69d0716b685065a733e850e715f/ConfigArgParse-1.5.5-py3-none-any.whl#sha256=541360ddc1b15c517f95c0d02d1fca4591266628f3667acdc5d13dccc78884ca (from https://pypi.org/simple/configargparse/) (requires-python:>=2.7, !=3.0.*, !=3.1.*, !=3.2.*, !=3.3.*, !=3.4.*))
+Reason for being yanked: incorrect metadata related to supported python versions
+Collecting configargparse==1.5.5
+  Downloading ConfigArgParse-1.5.5-py3-none-any.whl (25 kB)
+Installing collected packages: configargparse
+Successfully installed configargparse-1.5.5
+Traceback (most recent call last):
+  File "main.py", line 23, in <module>
+    from utils.visualizer import Visualizer
+  File "/workspace/SLP/utils/visualizer.py", line 6, in <module>
+    from . import utils, html, utils_PM
+  File "/workspace/SLP/utils/html.py", line 1, in <module>
+    import dominate
+ModuleNotFoundError: No module named 'dominate'
+Collecting dominate==2.7.0
+  Downloading dominate-2.7.0-py2.py3-none-any.whl (29 kB)
+Installing collected packages: dominate
+Successfully installed dominate-2.7.0
+/workspace/SLP/model/HRpose.py:492: SyntaxWarning: "is" with a literal. Did you mean "=="?
+  or self.pretrained_layers[0] is '*':
+----------------- Options ---------------
+                   SLP_fd: ./dataset/SLP/danaLab         
+                  SLP_set: danaLab                       
+               batch_size: 60                            
+          batch_size_pGPU: 60                            
+            bbox_3d_shape: (2000, 2000, 2000)            
+                bone_type: A2J                           
+                 clipMode: 01                            
+                   cov_li: ['cover1']                    
+                depth_dim: 64                            
+              display_env: main                          
+               display_id: -1                            
+            display_ncols: 3                             
+             display_port: 8097                          
+           display_server: http://localhost              
+          display_winsize: 256                           
+                    ds_fd: ./dataset                     
+                end_epoch: 100                           
+               epoch_step: -1                            
+                  exp_dir: /workspace/SLP/output/SLP_IR_1_HRpose_ts1
+                 fc_depth: 50.0                          
+                  gpu_ids: [0]                           
+                   if_adj: y                             
+                    if_bb: False                         
+             if_finalTest: n                             
+              if_flipTest: True                          
+              if_gtRtTest: y                             
+             if_loadPreds: n                             
+                if_pinMem: True                          
+                  if_test: False                         
+             if_test_ckpt: n                             
+                ifb_debug: True                          
+                init_type: xavier                        
+                 input_nc: 1                             
+              input_shape: (256, 256)                    
+                  log_dir: /workspace/SLP/output/SLP_IR_1_HRpose_ts1/log
+                       lr: 0.001                         
+             lr_dec_epoch: [70, 90]                      
+            lr_dec_factor: 0.1                           
+                lr_policy: multi_step                    
+                  mod_src: ['IR']                        
+                    model: HRpose                        
+                modelConf: config/HRpose.conf            
+                model_dir: /workspace/SLP/output/SLP_IR_1_HRpose_ts1/model_dump
+               n_layers_D: 3                             
+                 n_thread: 10                            
+                     name: SLP_IR_1_HRpose_ts1           
+                   net_BB: res50                         
+                   nmTest: SLP-danaLab_exp               
+                  no_html: False                         
+                 num_gpus: 1                             
+                optimizer: adam                          
+                  out_shp: [64, 64, -1]                  
+               output_dir: /workspace/SLP/output         
+               pixel_mean: (0.485, 0.456, 0.406)         
+                pixel_std: (0.229, 0.224, 0.225)         
+                     prep: jt_hm                         
+               print_freq: 10                            
+                  rst_dir: /workspace/SLP/output/SLP_IR_1_HRpose_ts1/result
+                save_step: 1                             
+              start_epoch: -1                            
+          suffix_exp_test: exp                           
+         suffix_exp_train: ts1                           
+          suffix_ptn_test: {testset}-{SLP_set}           
+         suffix_ptn_train: {model}                       
+               svVis_step: 1                             
+                   sz_pch: (256, 256)                    
+                  testImg: None                          
+                 testIter: -1                            
+                 test_par: test                          
+                  testset: SLP                           
+                trainIter: -1                            
+                 trainset: ['SLP']                       
+         update_html_freq: 10                            
+              use_gt_info: True                          
+                 use_html: False                         
+                  vis_dir: /workspace/SLP/output/SLP_IR_1_HRpose_ts1/vis/test
+             vis_test_dir: /workspace/SLP/output/SLP_IR_1_HRpose_ts1/vis/test/SLP_danaLab
+                  web_dir: /workspace/SLP/output/SLP_IR_1_HRpose_ts1/web
+              yn_flipTest: y                             
+----------------- End -------------------
+Traceback (most recent call last):
+  File "main.py", line 447, in <module>
+    main()
+  File "main.py", line 324, in main
+    SLP_rd_train = SLP_RD(opts, phase='train')  # all test result
+  File "/workspace/SLP/data/SLP_RD.py", line 185, in __init__
+    self.dct_li_PTr = genPTr_dict(idxs_subj_all, ['RGB', 'IR', 'depth', 'PM'], dsFd)
+  File "/workspace/SLP/data/SLP_RD.py", line 75, in genPTr_dict
+    PTr = np.load(pth_PTr)
+  File "/opt/conda/lib/python3.8/site-packages/numpy/lib/npyio.py", line 417, in load
+    fid = stack.enter_context(open(os_fspath(file), "rb"))
+FileNotFoundError: [Errno 2] No such file or directory: './dataset/SLP/danaLab/00001/align_PTr_RGB.npy'
+----------------- Options ---------------
+                   SLP_fd: ./dataset/SLP/danaLab         
+                  SLP_set: danaLab                       
+               batch_size: 60                            
+          batch_size_pGPU: 60                            
+            bbox_3d_shape: (2000, 2000, 2000)            
+                bone_type: A2J                           
+                 clipMode: 01                            
+                   cov_li: ['cover1']                    
+                depth_dim: 64                            
+              display_env: main                          
+               display_id: -1                            
+            display_ncols: 3                             
+             display_port: 8097                          
+           display_server: http://localhost              
+          display_winsize: 256                           
+                    ds_fd: ./dataset                     
+                end_epoch: 100                           
+               epoch_step: -1                            
+                  exp_dir: /workspace/SLP/output/SLP_IR_1_HRpose_ts1
+                 fc_depth: 50.0                          
+                  gpu_ids: [0]                           
+                   if_adj: y                             
+                    if_bb: False                         
+             if_finalTest: n                             
+              if_flipTest: True                          
+              if_gtRtTest: y                             
+             if_loadPreds: n                             
+                if_pinMem: True                          
+                  if_test: False                         
+             if_test_ckpt: n                             
+                ifb_debug: True                          
+                init_type: xavier                        
+                 input_nc: 1                             
+              input_shape: (256, 256)                    
+                  log_dir: /workspace/SLP/output/SLP_IR_1_HRpose_ts1/log
+                       lr: 0.001                         
+             lr_dec_epoch: [70, 90]                      
+            lr_dec_factor: 0.1                           
+                lr_policy: multi_step                    
+                  mod_src: ['IR']                        
+                    model: HRpose                        
+                modelConf: config/HRpose.conf            
+                model_dir: /workspace/SLP/output/SLP_IR_1_HRpose_ts1/model_dump
+               n_layers_D: 3                             
+                 n_thread: 10                            
+                     name: SLP_IR_1_HRpose_ts1           
+                   net_BB: res50                         
+                   nmTest: SLP-danaLab_exp               
+                  no_html: False                         
+                 num_gpus: 1                             
+                optimizer: adam                          
+                  out_shp: [64, 64, -1]                  
+               output_dir: /workspace/SLP/output         
+               pixel_mean: (0.485, 0.456, 0.406)         
+                pixel_std: (0.229, 0.224, 0.225)         
+                     prep: jt_hm                         
+               print_freq: 10                            
+                  rst_dir: /workspace/SLP/output/SLP_IR_1_HRpose_ts1/result
+                save_step: 1                             
+              start_epoch: -1                            
+          suffix_exp_test: exp                           
+         suffix_exp_train: ts1                           
+          suffix_ptn_test: {testset}-{SLP_set}           
+         suffix_ptn_train: {model}                       
+               svVis_step: 1                             
+                   sz_pch: (256, 256)                    
+                  testImg: None                          
+                 testIter: -1                            
+                 test_par: test                          
+                  testset: SLP                           
+                trainIter: -1                            
+                 trainset: ['SLP']                       
+         update_html_freq: 10                            
+              use_gt_info: True                          
+                 use_html: False                         
+                  vis_dir: /workspace/SLP/output/SLP_IR_1_HRpose_ts1/vis/test
+             vis_test_dir: /workspace/SLP/output/SLP_IR_1_HRpose_ts1/vis/test/SLP_danaLab
+                  web_dir: /workspace/SLP/output/SLP_IR_1_HRpose_ts1/web
+              yn_flipTest: y                             
+----------------- End -------------------
+Traceback (most recent call last):
+  File "main.py", line 447, in <module>
+    main()
+  File "main.py", line 324, in main
+    SLP_rd_train = SLP_RD(opts, phase='train')  # all test result
+  File "/workspace/SLP/data/SLP_RD.py", line 185, in __init__
+    self.dct_li_PTr = genPTr_dict(idxs_subj_all, ['RGB', 'IR', 'depth', 'PM'], dsFd)
+  File "/workspace/SLP/data/SLP_RD.py", line 75, in genPTr_dict
+    PTr = np.load(pth_PTr)
+  File "/opt/conda/lib/python3.8/site-packages/numpy/lib/npyio.py", line 417, in load
+    fid = stack.enter_context(open(os_fspath(file), "rb"))
+FileNotFoundError: [Errno 2] No such file or directory: './dataset/SLP/danaLab/00001/align_PTr_RGB.npy'
+----------------- Options ---------------
+                   SLP_fd: /tmp/datasets/SLP/danaLab     
+                  SLP_set: danaLab                       
+               batch_size: 60                            
+          batch_size_pGPU: 60                            
+            bbox_3d_shape: (2000, 2000, 2000)            
+                bone_type: A2J                           
+                 clipMode: 01                            
+                   cov_li: ['cover1']                    
+                depth_dim: 64                            
+              display_env: main                          
+               display_id: -1                            
+            display_ncols: 3                             
+             display_port: 8097                          
+           display_server: http://localhost              
+          display_winsize: 256                           
+                    ds_fd: /tmp/datasets                 
+                end_epoch: 100                           
+               epoch_step: -1                            
+                  exp_dir: /workspace/SLP/output/SLP_IR_1_HRpose_ts1
+                 fc_depth: 50.0                          
+                  gpu_ids: [0]                           
+                   if_adj: y                             
+                    if_bb: False                         
+             if_finalTest: n                             
+              if_flipTest: True                          
+              if_gtRtTest: y                             
+             if_loadPreds: n                             
+                if_pinMem: True                          
+                  if_test: False                         
+             if_test_ckpt: n                             
+                ifb_debug: True                          
+                init_type: xavier                        
+                 input_nc: 1                             
+              input_shape: (256, 256)                    
+                  log_dir: /workspace/SLP/output/SLP_IR_1_HRpose_ts1/log
+                       lr: 0.001                         
+             lr_dec_epoch: [70, 90]                      
+            lr_dec_factor: 0.1                           
+                lr_policy: multi_step                    
+                  mod_src: ['IR']                        
+                    model: HRpose                        
+                modelConf: config/HRpose.conf            
+                model_dir: /workspace/SLP/output/SLP_IR_1_HRpose_ts1/model_dump
+               n_layers_D: 3                             
+                 n_thread: 10                            
+                     name: SLP_IR_1_HRpose_ts1           
+                   net_BB: res50                         
+                   nmTest: SLP-danaLab_exp               
+                  no_html: False                         
+                 num_gpus: 1                             
+                optimizer: adam                          
+                  out_shp: [64, 64, -1]                  
+               output_dir: /workspace/SLP/output         
+               pixel_mean: (0.485, 0.456, 0.406)         
+                pixel_std: (0.229, 0.224, 0.225)         
+                     prep: jt_hm                         
+               print_freq: 10                            
+                  rst_dir: /workspace/SLP/output/SLP_IR_1_HRpose_ts1/result
+                save_step: 1                             
+              start_epoch: -1                            
+          suffix_exp_test: exp                           
+         suffix_exp_train: ts1                           
+          suffix_ptn_test: {testset}-{SLP_set}           
+         suffix_ptn_train: {model}                       
+               svVis_step: 1                             
+                   sz_pch: (256, 256)                    
+                  testImg: None                          
+                 testIter: -1                            
+                 test_par: test                          
+                  testset: SLP                           
+                trainIter: -1                            
+                 trainset: ['SLP']                       
+         update_html_freq: 10                            
+              use_gt_info: True                          
+                 use_html: False                         
+                  vis_dir: /workspace/SLP/output/SLP_IR_1_HRpose_ts1/vis/test
+             vis_test_dir: /workspace/SLP/output/SLP_IR_1_HRpose_ts1/vis/test/SLP_danaLab
+                  web_dir: /workspace/SLP/output/SLP_IR_1_HRpose_ts1/web
+              yn_flipTest: y                             
+----------------- End -------------------
+initializing SLP:   0%|          | 0/102 [00:00<?, ?it/s]initializing SLP:   9%|▉         | 9/102 [00:00<00:01, 82.41it/s]initializing SLP:  18%|█▊        | 18/102 [00:00<00:01, 83.12it/s]initializing SLP:  26%|██▋       | 27/102 [00:00<00:01, 67.12it/s]initializing SLP:  34%|███▍      | 35/102 [00:00<00:01, 52.96it/s]initializing SLP:  40%|████      | 41/102 [00:00<00:01, 47.41it/s]initializing SLP:  46%|████▌     | 47/102 [00:00<00:01, 42.02it/s]initializing SLP:  51%|█████     | 52/102 [00:01<00:01, 40.67it/s]initializing SLP:  56%|█████▌    | 57/102 [00:01<00:01, 40.62it/s]initializing SLP:  61%|██████    | 62/102 [00:01<00:01, 39.68it/s]initializing SLP:  66%|██████▌   | 67/102 [00:01<00:00, 39.64it/s]initializing SLP:  71%|███████   | 72/102 [00:01<00:00, 39.78it/s]initializing SLP:  75%|███████▌  | 77/102 [00:01<00:00, 39.92it/s]initializing SLP:  80%|████████  | 82/102 [00:01<00:00, 39.47it/s]initializing SLP:  84%|████████▍ | 86/102 [00:01<00:00, 39.00it/s]initializing SLP:  88%|████████▊ | 90/102 [00:02<00:00, 38.19it/s]initializing SLP:  92%|█████████▏| 94/102 [00:02<00:00, 38.42it/s]initializing SLP:  96%|█████████▌| 98/102 [00:02<00:00, 38.14it/s]initializing SLP: 100%|██████████| 102/102 [00:02<00:00, 38.65it/s]initializing SLP: 100%|██████████| 102/102 [00:02<00:00, 43.32it/s]
+initializing SLP:   0%|          | 0/102 [00:00<?, ?it/s]initializing SLP:   7%|▋         | 7/102 [00:00<00:01, 63.88it/s]initializing SLP:  16%|█▌        | 16/102 [00:00<00:01, 75.12it/s]initializing SLP:  25%|██▍       | 25/102 [00:00<00:00, 78.66it/s]initializing SLP:  33%|███▎      | 34/102 [00:00<00:00, 79.84it/s]initializing SLP:  42%|████▏     | 43/102 [00:00<00:00, 80.97it/s]initializing SLP:  51%|█████     | 52/102 [00:00<00:00, 81.45it/s]initializing SLP:  60%|█████▉    | 61/102 [00:00<00:00, 82.10it/s]initializing SLP:  69%|██████▊   | 70/102 [00:00<00:00, 82.28it/s]initializing SLP:  77%|███████▋  | 79/102 [00:00<00:00, 82.42it/s]initializing SLP:  86%|████████▋ | 88/102 [00:01<00:00, 79.17it/s]initializing SLP:  95%|█████████▌| 97/102 [00:01<00:00, 79.98it/s]initializing SLP: 100%|██████████| 102/102 [00:01<00:00, 80.09it/s]
+[92m12-10 01:09:38[0m 
+Total Parameters: 28,534,862
+----------------------------------------------------------------------------------------------------------------------------------
+Total Multiply Adds (For Convolution and Linear Layers only): 9.475341796875 GFLOPs
+----------------------------------------------------------------------------------------------------------------------------------
+Number of Layers
+Conv2d : 293 layers   BatchNorm2d : 292 layers   ReLU : 261 layers   Bottleneck : 4 layers   BasicBlock : 104 layers   Upsample : 28 layers   HighResolutionModule : 8 layers   
+Traceback (most recent call last):
+  File "main.py", line 447, in <module>
+    main()
+  File "main.py", line 378, in main
+    model = torch.nn.DataParallel(model, device_ids=opts.gpu_ids).cuda()
+  File "/opt/conda/lib/python3.8/site-packages/torch/nn/modules/module.py", line 491, in cuda
+    return self._apply(lambda t: t.cuda(device))
+  File "/opt/conda/lib/python3.8/site-packages/torch/nn/modules/module.py", line 387, in _apply
+    module._apply(fn)
+  File "/opt/conda/lib/python3.8/site-packages/torch/nn/modules/module.py", line 387, in _apply
+    module._apply(fn)
+  File "/opt/conda/lib/python3.8/site-packages/torch/nn/modules/module.py", line 409, in _apply
+    param_applied = fn(param)
+  File "/opt/conda/lib/python3.8/site-packages/torch/nn/modules/module.py", line 491, in <lambda>
+    return self._apply(lambda t: t.cuda(device))
+  File "/opt/conda/lib/python3.8/site-packages/torch/cuda/__init__.py", line 170, in _lazy_init
+    torch._C._cuda_init()
+RuntimeError: Found no NVIDIA driver on your system. Please check that you have an NVIDIA GPU and installed a driver from http://www.nvidia.com/Download/index.aspx
+----------------- Options ---------------
+                   SLP_fd: /tmp/datasets/SLP/danaLab     
+                  SLP_set: danaLab                       
+               batch_size: 60                            
+          batch_size_pGPU: 60                            
+            bbox_3d_shape: (2000, 2000, 2000)            
+                bone_type: A2J                           
+                 clipMode: 01                            
+                   cov_li: ['cover1']                    
+                depth_dim: 64                            
+              display_env: main                          
+               display_id: -1                            
+            display_ncols: 3                             
+             display_port: 8097                          
+           display_server: http://localhost              
+          display_winsize: 256                           
+                    ds_fd: /tmp/datasets                 
+                end_epoch: 100                           
+               epoch_step: -1                            
+                  exp_dir: /workspace/SLP/output/SLP_IR_1_HRpose_ts1
+                 fc_depth: 50.0                          
+                  gpu_ids: [0]                           
+                   if_adj: y                             
+                    if_bb: False                         
+             if_finalTest: n                             
+              if_flipTest: True                          
+              if_gtRtTest: y                             
+             if_loadPreds: n                             
+                if_pinMem: True                          
+                  if_test: False                         
+             if_test_ckpt: n                             
+                ifb_debug: True                          
+                init_type: xavier                        
+                 input_nc: 1                             
+              input_shape: (256, 256)                    
+                  log_dir: /workspace/SLP/output/SLP_IR_1_HRpose_ts1/log
+                       lr: 0.001                         
+             lr_dec_epoch: [70, 90]                      
+            lr_dec_factor: 0.1                           
+                lr_policy: multi_step                    
+                  mod_src: ['IR']                        
+                    model: HRpose                        
+                modelConf: config/HRpose.conf            
+                model_dir: /workspace/SLP/output/SLP_IR_1_HRpose_ts1/model_dump
+               n_layers_D: 3                             
+                 n_thread: 10                            
+                     name: SLP_IR_1_HRpose_ts1           
+                   net_BB: res50                         
+                   nmTest: SLP-danaLab_exp               
+                  no_html: False                         
+                 num_gpus: 1                             
+                optimizer: adam                          
+                  out_shp: [64, 64, -1]                  
+               output_dir: /workspace/SLP/output         
+               pixel_mean: (0.485, 0.456, 0.406)         
+                pixel_std: (0.229, 0.224, 0.225)         
+                     prep: jt_hm                         
+               print_freq: 10                            
+                  rst_dir: /workspace/SLP/output/SLP_IR_1_HRpose_ts1/result
+                save_step: 1                             
+              start_epoch: -1                            
+          suffix_exp_test: exp                           
+         suffix_exp_train: ts1                           
+          suffix_ptn_test: {testset}-{SLP_set}           
+         suffix_ptn_train: {model}                       
+               svVis_step: 1                             
+                   sz_pch: (256, 256)                    
+                  testImg: None                          
+                 testIter: -1                            
+                 test_par: test                          
+                  testset: SLP                           
+                trainIter: -1                            
+                 trainset: ['SLP']                       
+         update_html_freq: 10                            
+              use_gt_info: True                          
+                 use_html: False                         
+                  vis_dir: /workspace/SLP/output/SLP_IR_1_HRpose_ts1/vis/test
+             vis_test_dir: /workspace/SLP/output/SLP_IR_1_HRpose_ts1/vis/test/SLP_danaLab
+                  web_dir: /workspace/SLP/output/SLP_IR_1_HRpose_ts1/web
+              yn_flipTest: y                             
+----------------- End -------------------
+initializing SLP:   0%|          | 0/102 [00:00<?, ?it/s]initializing SLP:   8%|▊         | 8/102 [00:00<00:01, 79.58it/s]initializing SLP:  17%|█▋        | 17/102 [00:00<00:01, 81.28it/s]initializing SLP:  25%|██▌       | 26/102 [00:00<00:00, 82.34it/s]initializing SLP:  34%|███▍      | 35/102 [00:00<00:00, 82.61it/s]initializing SLP:  43%|████▎     | 44/102 [00:00<00:00, 82.56it/s]initializing SLP:  52%|█████▏    | 53/102 [00:00<00:00, 82.88it/s]initializing SLP:  61%|██████    | 62/102 [00:00<00:00, 82.94it/s]initializing SLP:  70%|██████▉   | 71/102 [00:00<00:00, 83.24it/s]initializing SLP:  78%|███████▊  | 80/102 [00:00<00:00, 83.24it/s]initializing SLP:  87%|████████▋ | 89/102 [00:01<00:00, 82.67it/s]initializing SLP:  96%|█████████▌| 98/102 [00:01<00:00, 78.10it/s]initializing SLP: 100%|██████████| 102/102 [00:01<00:00, 81.31it/s]
+initializing SLP:   0%|          | 0/102 [00:00<?, ?it/s]initializing SLP:   9%|▉         | 9/102 [00:00<00:01, 83.05it/s]initializing SLP:  18%|█▊        | 18/102 [00:00<00:01, 83.33it/s]initializing SLP:  26%|██▋       | 27/102 [00:00<00:00, 83.37it/s]initializing SLP:  35%|███▌      | 36/102 [00:00<00:00, 82.59it/s]initializing SLP:  44%|████▍     | 45/102 [00:00<00:00, 82.65it/s]initializing SLP:  53%|█████▎    | 54/102 [00:00<00:00, 82.55it/s]initializing SLP:  62%|██████▏   | 63/102 [00:00<00:00, 82.59it/s]initializing SLP:  71%|███████   | 72/102 [00:00<00:00, 82.76it/s]initializing SLP:  79%|███████▉  | 81/102 [00:00<00:00, 82.79it/s]initializing SLP:  88%|████████▊ | 90/102 [00:01<00:00, 82.76it/s]initializing SLP:  97%|█████████▋| 99/102 [00:01<00:00, 82.63it/s]initializing SLP: 100%|██████████| 102/102 [00:01<00:00, 82.74it/s]
+[92m12-10 01:18:12[0m 
+Total Parameters: 28,534,862
+----------------------------------------------------------------------------------------------------------------------------------
+Total Multiply Adds (For Convolution and Linear Layers only): 9.475341796875 GFLOPs
+----------------------------------------------------------------------------------------------------------------------------------
+Number of Layers
+Conv2d : 293 layers   BatchNorm2d : 292 layers   ReLU : 261 layers   Bottleneck : 4 layers   BasicBlock : 104 layers   Upsample : 28 layers   HighResolutionModule : 8 layers   
+[92m12-10 01:18:33[0m Epoch: [0][0/68]	Time 14.639s (14.639s)	Speed 4.1 samples/s	Data 1.439s (1.439s)	Loss 0.00199 (0.00199)	Accuracy 0.026 (0.026)
+[92m12-10 01:20:15[0m Epoch: [0][10/68]	Time 9.994s (10.630s)	Speed 6.0 samples/s	Data 0.000s (0.131s)	Loss 0.00271 (0.00970)	Accuracy 0.001 (0.013)
+[92m12-10 01:21:56[0m Epoch: [0][20/68]	Time 10.003s (10.372s)	Speed 6.0 samples/s	Data 0.000s (0.069s)	Loss 0.00152 (0.00599)	Accuracy 0.024 (0.012)
+[92m12-10 01:23:42[0m Epoch: [0][30/68]	Time 12.790s (10.440s)	Speed 4.7 samples/s	Data 0.000s (0.047s)	Loss 0.00147 (0.00455)	Accuracy 0.030 (0.019)
+[92m12-10 01:25:26[0m Epoch: [0][40/68]	Time 9.976s (10.436s)	Speed 6.0 samples/s	Data 0.000s (0.035s)	Loss 0.00147 (0.00380)	Accuracy 0.053 (0.029)
+[92m12-10 01:27:07[0m Epoch: [0][50/68]	Time 9.990s (10.364s)	Speed 6.0 samples/s	Data 0.000s (0.028s)	Loss 0.00146 (0.00334)	Accuracy 0.098 (0.041)
+[92m12-10 01:28:49[0m Epoch: [0][60/68]	Time 11.180s (10.347s)	Speed 5.4 samples/s	Data 0.000s (0.024s)	Loss 0.00145 (0.00303)	Accuracy 0.132 (0.054)
+[92m12-10 01:30:06[0m Test: [0/9]	Time 2.130 (2.130)	Loss 0.0014 (0.0014)	Accuracy 0.154 (0.154)
+[92m12-10 01:30:12[0m              R_Ankle    R_Knee     R_Hip     L_Hip    L_Knee   L_Ankle   R_Wrist   R_ElbowR_ShoulderL_Shoulder   L_Elbow   L_Wrist    Thorax      Head     total
+[92m12-10 01:30:12[0m    pckh0.5       0.0       1.5       8.5      10.4       0.9       0.0       4.8       0.6      17.2      24.6       1.1       5.0      59.3       9.3      10.2
+[92m12-10 01:30:12[0m => saving checkpoint to /workspace/SLP/output/SLP_IR_1_HRpose_ts1/model_dump
+[92m12-10 01:30:25[0m Epoch: [1][0/68]	Time 12.115s (12.115s)	Speed 5.0 samples/s	Data 1.072s (1.072s)	Loss 0.00144 (0.00144)	Accuracy 0.111 (0.111)
+[92m12-10 01:32:09[0m Epoch: [1][10/68]	Time 10.347s (10.599s)	Speed 5.8 samples/s	Data 0.000s (0.098s)	Loss 0.00139 (0.00141)	Accuracy 0.154 (0.145)
+[92m12-10 01:33:55[0m Epoch: [1][20/68]	Time 10.280s (10.600s)	Speed 5.8 samples/s	Data 0.000s (0.051s)	Loss 0.00140 (0.00140)	Accuracy 0.143 (0.153)
+[92m12-10 01:35:38[0m Epoch: [1][30/68]	Time 10.265s (10.491s)	Speed 5.8 samples/s	Data 0.000s (0.035s)	Loss 0.00132 (0.00138)	Accuracy 0.185 (0.160)
+[92m12-10 01:37:20[0m Epoch: [1][40/68]	Time 10.265s (10.426s)	Speed 5.8 samples/s	Data 0.000s (0.026s)	Loss 0.00131 (0.00137)	Accuracy 0.218 (0.168)
+[92m12-10 01:39:03[0m Epoch: [1][50/68]	Time 10.303s (10.390s)	Speed 5.8 samples/s	Data 0.000s (0.021s)	Loss 0.00131 (0.00136)	Accuracy 0.223 (0.176)
+[92m12-10 01:40:46[0m Epoch: [1][60/68]	Time 10.283s (10.376s)	Speed 5.8 samples/s	Data 0.000s (0.018s)	Loss 0.00129 (0.00135)	Accuracy 0.231 (0.186)
+[92m12-10 01:42:00[0m Test: [0/9]	Time 1.865 (1.865)	Loss 0.0012 (0.0012)	Accuracy 0.304 (0.304)
+[92m12-10 01:42:06[0m              R_Ankle    R_Knee     R_Hip     L_Hip    L_Knee   L_Ankle   R_Wrist   R_ElbowR_ShoulderL_Shoulder   L_Elbow   L_Wrist    Thorax      Head     total
+[92m12-10 01:42:06[0m    pckh0.5       7.4      15.0      28.1      25.6      15.0       6.9       7.8       0.9      17.6      33.0       0.2       7.8      86.7      42.0      21.0
+[92m12-10 01:42:06[0m => saving checkpoint to /workspace/SLP/output/SLP_IR_1_HRpose_ts1/model_dump
+[92m12-10 01:42:19[0m Epoch: [2][0/68]	Time 12.084s (12.084s)	Speed 5.0 samples/s	Data 1.139s (1.139s)	Loss 0.00129 (0.00129)	Accuracy 0.263 (0.263)
+[92m12-10 01:44:02[0m Epoch: [2][10/68]	Time 10.285s (10.458s)	Speed 5.8 samples/s	Data 0.000s (0.104s)	Loss 0.00125 (0.00127)	Accuracy 0.280 (0.267)
+[92m12-10 01:45:46[0m Epoch: [2][20/68]	Time 10.380s (10.431s)	Speed 5.8 samples/s	Data 0.000s (0.054s)	Loss 0.00122 (0.00125)	Accuracy 0.309 (0.280)
+[92m12-10 01:47:33[0m Epoch: [2][30/68]	Time 10.286s (10.504s)	Speed 5.8 samples/s	Data 0.000s (0.037s)	Loss 0.00126 (0.00125)	Accuracy 0.263 (0.281)
+[92m12-10 01:49:18[0m Epoch: [2][40/68]	Time 11.277s (10.502s)	Speed 5.3 samples/s	Data 0.000s (0.028s)	Loss 0.00122 (0.00124)	Accuracy 0.304 (0.282)
+[92m12-10 01:51:01[0m Epoch: [2][50/68]	Time 10.318s (10.470s)	Speed 5.8 samples/s	Data 0.000s (0.023s)	Loss 0.00119 (0.00123)	Accuracy 0.333 (0.288)
+[92m12-10 01:52:43[0m Epoch: [2][60/68]	Time 10.283s (10.431s)	Speed 5.8 samples/s	Data 0.000s (0.019s)	Loss 0.00119 (0.00123)	Accuracy 0.336 (0.294)
+[92m12-10 01:53:57[0m Test: [0/9]	Time 1.830 (1.830)	Loss 0.0011 (0.0011)	Accuracy 0.413 (0.413)
+[92m12-10 01:54:03[0m              R_Ankle    R_Knee     R_Hip     L_Hip    L_Knee   L_Ankle   R_Wrist   R_ElbowR_ShoulderL_Shoulder   L_Elbow   L_Wrist    Thorax      Head     total
+[92m12-10 01:54:03[0m    pckh0.5      15.6      16.9      37.2      32.8      18.1      15.9       3.9      13.5      30.0      39.1      11.9       4.8      88.0      82.8      29.3
+[92m12-10 01:54:03[0m => saving checkpoint to /workspace/SLP/output/SLP_IR_1_HRpose_ts1/model_dump
+[92m12-10 01:54:16[0m Epoch: [3][0/68]	Time 12.013s (12.013s)	Speed 5.0 samples/s	Data 1.104s (1.104s)	Loss 0.00119 (0.00119)	Accuracy 0.351 (0.351)
+[92m12-10 01:56:03[0m Epoch: [3][10/68]	Time 11.759s (10.735s)	Speed 5.1 samples/s	Data 0.000s (0.101s)	Loss 0.00118 (0.00119)	Accuracy 0.331 (0.337)
