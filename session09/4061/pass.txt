@@ -1,0 +1,52 @@
+=== Ubuntu (WSL2) コマンド履歴 ===
+  388  git push origin 4061
+  389  git config --global user.name "4061"
+  390  git config --global user.email "288525195+csso24061@users.noreply.github.com"
+  391  git commit -m "Dockerの環境構築とSLPベースコード"
+  392  git push origin 4061
+  393  git checkout 4061
+  394  git merge 4061-session08
+  395  git push origin 4061
+  396  git branch -d 4061-session08
+  397  pwd
+  398  pwd | tee pass.txt
+  399  ls
+  400  cat pass.txt
+  401  ls /mnt/d/SLP
+  402  sudo mount -t drvfs D: /mnt/d
+  403  ls /mnt/d/SLP
+  404  ls
+  405  cd ~/workspace/seminor-repo/session08/4061
+  406  docker compose start
+  407  docker compose exec slp-dev bash
+  408  pwd | pass.txt
+  409  pwd | tee pass.txt
+  410  pwd | tee -a pass.txt
+  411  sudo chown -R $USER:$USER ~/workspace/seminor-repo/session08/4061
+  412  rm -rf output/SLP_IR_u12_HRpose_exp1 output/SLP_IR_u12_HRpose_ts1
+  413  cat pass.txt
+  414  docker compose up -d
+  415  docker compose exec slp-gpu bash -c "cat ~/.bash_history 2>/dev/null || history" > history_docker.txt
+  416  cd ~/workspace/seminor-repo/session08/4061
+  417  {   echo "=== Ubuntu (WSL2) コマンド履歴 ===";   history | tail -n 30;   echo "";   echo "=== Docker コンテナ内 コマンド履歴 ===";   cat history_docker.txt;   echo "";   echo "=== 環境・データ確認コマンドと出力結果 ===";   echo "$ pwd";   pwd;   echo "";   echo "$ git branch";   git branch;   echo "";   echo "$ ls -la /mnt/d/SLP";   ls -la /mnt/d/SLP;   echo "";   echo "$ docker compose exec slp-gpu ls -la /workspace/datasets/danaLab /workspace/datasets/simLab";   docker compose exec slp-gpu ls -la /workspace/datasets/danaLab /workspace/datasets/simLab; } > pass.txt
+
+=== Docker コンテナ内 コマンド履歴 ===
+
+=== 環境・データ確認コマンドと出力結果 ===
+$ pwd
+/home/student/workspace/seminor-repo/session08/4061
+
+$ git branch
+* 4061
+  4061-session08-slp
+  main
+
+$ ls -la /mnt/d/SLP
+total 128
+drwxrwxrwx 1 root root  512 Sep 24  2021 .
+drwxrwxrwx 1 root root  512 Jan  1  1980 ..
+-rwxrwxrwx 1 root root 5239 Sep 24  2021 README.md
+drwxrwxrwx 1 root root  512 Sep 24  2021 danaLab
+drwxrwxrwx 1 root root  512 Sep 24  2021 simLab
+
+$ docker compose exec slp-gpu ls -la /workspace/datasets/danaLab /workspace/datasets/simLab
