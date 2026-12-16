@@ -1,0 +1,100 @@
+----------------- Options ---------------
+                   SLP_fd: /workspace/dataset/SLP/danaLab
+                  SLP_set: danaLab                       
+               batch_size: 60                            
+          batch_size_pGPU: 60                            
+            bbox_3d_shape: (2000, 2000, 2000)            
+                bone_type: A2J                           
+                 clipMode: 01                            
+                   cov_li: ['uncover', 'cover1', 'cover2']
+                depth_dim: 64                            
+              display_env: main                          
+               display_id: -1                            
+            display_ncols: 3                             
+             display_port: 8097                          
+           display_server: http://localhost              
+          display_winsize: 256                           
+                    ds_fd: /workspace/dataset            
+                end_epoch: 2                             
+               epoch_step: -1                            
+                  exp_dir: /workspace/output/SLP_IR_u12_RESpose_ts1
+                 fc_depth: 50.0                          
+                  gpu_ids: [0]                           
+                   if_adj: y                             
+                    if_bb: False                         
+             if_finalTest: n                             
+              if_flipTest: True                          
+              if_gtRtTest: y                             
+             if_loadPreds: n                             
+                if_pinMem: True                          
+                  if_test: False                         
+             if_test_ckpt: n                             
+                ifb_debug: False                         
+                init_type: xavier                        
+                 input_nc: 1                             
+              input_shape: (256, 256)                    
+                  log_dir: /workspace/output/SLP_IR_u12_RESpose_ts1/log
+                       lr: 0.001                         
+             lr_dec_epoch: [70, 90]                      
+            lr_dec_factor: 0.1                           
+                lr_policy: multi_step                    
+                  mod_src: ['IR']                        
+                    model: RESpose                       
+                modelConf: config/RESpose.conf           
+                model_dir: /workspace/output/SLP_IR_u12_RESpose_ts1/model_dump
+               n_layers_D: 3                             
+                 n_thread: 10                            
+                     name: SLP_IR_u12_RESpose_ts1        
+                   net_BB: res50                         
+                   nmTest: SLP-danaLab_exp               
+                  no_html: False                         
+                 num_gpus: 1                             
+                optimizer: adam                          
+                  out_shp: [64, 64, -1]                  
+               output_dir: /workspace/output             
+               pixel_mean: (0.485, 0.456, 0.406)         
+                pixel_std: (0.229, 0.224, 0.225)         
+                     prep: jt_hm                         
+               print_freq: 10                            
+                  rst_dir: /workspace/output/SLP_IR_u12_RESpose_ts1/result
+                save_step: 1                             
+              start_epoch: -1                            
+          suffix_exp_test: exp                           
+         suffix_exp_train: ts1                           
+          suffix_ptn_test: {testset}-{SLP_set}           
+         suffix_ptn_train: {model}                       
+               svVis_step: 1                             
+                   sz_pch: (256, 256)                    
+                  testImg: None                          
+                 testIter: 10                            
+                 test_par: test                          
+                  testset: SLP                           
+                trainIter: 20                            
+                 trainset: ['SLP']                       
+         update_html_freq: 10                            
+              use_gt_info: True                          
+                 use_html: False                         
+                  vis_dir: /workspace/output/SLP_IR_u12_RESpose_ts1/vis/test
+             vis_test_dir: /workspace/output/SLP_IR_u12_RESpose_ts1/vis/test/SLP_danaLab
+                  web_dir: /workspace/output/SLP_IR_u12_RESpose_ts1/web
+              yn_flipTest: y                             
+----------------- End -------------------
+initializing SLP:   0%|          | 0/102 [00:00<?, ?it/s]initializing SLP:   6%|▌         | 6/102 [00:00<00:01, 57.64it/s]initializing SLP:  13%|█▎        | 13/102 [00:00<00:01, 60.86it/s]initializing SLP:  20%|█▉        | 20/102 [00:00<00:01, 57.62it/s]initializing SLP:  25%|██▌       | 26/102 [00:00<00:01, 57.97it/s]initializing SLP:  32%|███▏      | 33/102 [00:00<00:01, 59.10it/s]initializing SLP:  38%|███▊      | 39/102 [00:00<00:01, 58.55it/s]initializing SLP:  44%|████▍     | 45/102 [00:00<00:01, 56.62it/s]initializing SLP:  50%|█████     | 51/102 [00:00<00:00, 57.50it/s]initializing SLP:  56%|█████▌    | 57/102 [00:00<00:00, 55.35it/s]initializing SLP:  62%|██████▏   | 63/102 [00:01<00:00, 50.60it/s]initializing SLP:  69%|██████▊   | 70/102 [00:01<00:00, 55.15it/s]initializing SLP:  75%|███████▌  | 77/102 [00:01<00:00, 57.80it/s]initializing SLP:  81%|████████▏ | 83/102 [00:01<00:00, 58.41it/s]initializing SLP:  87%|████████▋ | 89/102 [00:01<00:00, 57.76it/s]initializing SLP:  94%|█████████▍| 96/102 [00:01<00:00, 59.09it/s]initializing SLP: 100%|██████████| 102/102 [00:01<00:00, 58.09it/s]initializing SLP: 100%|██████████| 102/102 [00:01<00:00, 57.30it/s]
+initializing SLP:   0%|          | 0/102 [00:00<?, ?it/s]initializing SLP:  13%|█▎        | 13/102 [00:00<00:00, 129.90it/s]initializing SLP:  26%|██▋       | 27/102 [00:00<00:00, 132.71it/s]initializing SLP:  40%|████      | 41/102 [00:00<00:00, 133.23it/s]initializing SLP:  54%|█████▍    | 55/102 [00:00<00:00, 133.32it/s]initializing SLP:  68%|██████▊   | 69/102 [00:00<00:00, 133.36it/s]initializing SLP:  81%|████████▏ | 83/102 [00:00<00:00, 131.65it/s]initializing SLP:  95%|█████████▌| 97/102 [00:00<00:00, 131.52it/s]initializing SLP: 100%|██████████| 102/102 [00:00<00:00, 132.00it/s]
+[92m12-10 01:36:21[0m => loading checkpoint '/workspace/output/SLP_IR_u12_RESpose_ts1/model_dump/checkpoint.pth'
+/workspace/main.py:351: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(checkpoint_file)
+[92m12-10 01:36:22[0m => loaded checkpoint '/workspace/output/SLP_IR_u12_RESpose_ts1/model_dump/checkpoint.pth' (epoch 16)
+[92m12-10 01:36:22[0m 
+Total Parameters: 52,984,782
+----------------------------------------------------------------------------------------------------------------------------------
+Total Multiply Adds (For Convolution and Linear Layers only): 16.4052734375 GFLOPs
+----------------------------------------------------------------------------------------------------------------------------------
+Number of Layers
+Conv2d : 105 layers   BatchNorm2d : 107 layers   ReLU : 103 layers   MaxPool2d : 1 layers   Bottleneck : 33 layers   ConvTranspose2d : 3 layers   
+[92m12-10 01:36:22[0m => saving final model state to /workspace/output/SLP_IR_u12_RESpose_ts1/model_dump/final_state.pth
+[92m12-10 01:36:22[0m ----run final test----
+[92m12-10 01:36:24[0m Test: [0/27]	Time 1.503 (1.503)	Loss 0.0004 (0.0004)	Accuracy 0.900 (0.900)
+[92m12-10 01:36:25[0m Test: [10/27]	Time 0.178 (0.299)	Loss 0.0005 (0.0005)	Accuracy 0.883 (0.896)
+[92m12-10 01:36:27[0m              R_Ankle    R_Knee     R_Hip     L_Hip    L_Knee   L_Ankle   R_Wrist   R_ElbowR_ShoulderL_Shoulder   L_Elbow   L_Wrist    Thorax      Head     total
+[92m12-10 01:36:27[0m    pckh0.5      79.2      85.3      81.0      81.5      82.7      73.1      69.6      76.0      88.5      84.8      78.8      71.1      96.9      98.3      81.9
